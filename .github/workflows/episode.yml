@@ -44,7 +44,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: video/.whisper
-          key: whisper-1.5.5-small.en-v1
+          key: whisper-1.5.5-small.en-v2
 
       - name: Prepare audio, word timing and props
         run: node engine/prepare.mjs "${{ inputs.episode }}"

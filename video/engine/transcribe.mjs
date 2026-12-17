@@ -11,7 +11,8 @@ import path from "node:path";
 import {downloadWhisperModel, installWhisperCpp, toCaptions, transcribe} from "@remotion/install-whisper-cpp";
 
 const [, , audioPath, storyboardPath, outPath] = process.argv;
-const WHISPER_DIR = path.resolve(".whisper");
+const WHISPER_DIR = path.resolve(".whisper/cpp"); // must not exist before installWhisperCpp builds it
+const MODEL_DIR = path.resolve(".whisper/models");
 const MODEL = "small.en";
 
 const ONES = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"];
@@ -46,16 +47,17 @@ const storyboard = JSON.parse(fs.readFileSync(storyboardPath, "utf8"));
 const scriptWords = storyboard.narration.split(/\s+/).filter(Boolean);
 
 // 1. transcribe
-fs.mkdirSync(WHISPER_DIR, {recursive: true});
+fs.mkdirSync(MODEL_DIR, {recursive: true});
 await installWhisperCpp({to: WHISPER_DIR, version: "1.5.5", printOutput: false});
-await downloadWhisperModel({model: MODEL, folder: WHISPER_DIR, printOutput: false});
-const wav = path.resolve(".whisper/input.wav");
+await downloadWhisperModel({model: MODEL, folder: MODEL_DIR, printOutput: false});
+const wav = path.resolve(".whisper/models/input.wav");
 execSync(`ffmpeg -y -loglevel error -i "${audioPath}" -ar 16000 -ac 1 -c:a pcm_s16le "${wav}"`);
 const whisper = await transcribe({
   inputPath: wav,
   whisperPath: WHISPER_DIR,
   whisperCppVersion: "1.5.5",
   model: MODEL,
+  modelFolder: MODEL_DIR,
   tokenLevelTimestamps: true,
   splitOnWord: true,
   printOutput: false,
