@@ -2,9 +2,9 @@
 
 What it does:
   1. Searches YouTube Shorts (uploaded this month) for every query in scout/config.json.
-  2. For every channel that shows up, reads its Shorts tab to get the channel's median views.
-  3. Scores each video: outlier = views / channel median, plus weighted virality
-     ln(views/subs) * ln(subs) when the subscriber count is known.
+  2. Reads full metadata for the 150 strongest (upload date, subscribers, likes, comments).
+  3. Scores each video: weighted virality ln(views/subs) * ln(subs), views per subscriber,
+     views per day since upload.
   4. Tries TikTok watchlist accounts too (yt-dlp; TikTok sometimes blocks this: failures are logged, not fatal).
   5. Writes scout/data/<date>.json, sorted by outlier score.
 
@@ -17,7 +17,7 @@ from concurrent.futures import ThreadPoolExecutor
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(ROOT, "config.json")))
 MAX = int(sys.argv[sys.argv.index("--max-per-query") + 1]) if "--max-per-query" in sys.argv else 40
-SP_MONTH_SHORT = "EgQIBBgB"  # search filter: uploaded this month + under 4 minutes
+SP = "CAMSBAgEEAk%3D"  # search filter: sort by views, uploaded this month, type Shorts
 
 
 def ytdlp(url, extra=()):
@@ -31,7 +31,7 @@ def ytdlp(url, extra=()):
 
 
 def search(q):
-    url = "https://www.youtube.com/results?search_query=" + q.replace(" ", "+") + "&sp=" + SP_MONTH_SHORT
+    url = "https://www.youtube.com/results?search_query=" + q.replace(" ", "+") + "&sp=" + SP
     data = ytdlp(url, ["--playlist-end", str(MAX)])
     rows = []
     for e in (data or {}).get("entries", []) or []:
@@ -51,15 +51,17 @@ def search(q):
     return rows
 
 
-def channel_stats(channel_url):
-    if not channel_url:
+def video_meta(vid):
+    """Full metadata for one Short: upload date, subscribers, likes, comments."""
+    cmd = ["yt-dlp", "-J", "--skip-download", "--no-warnings", f"https://www.youtube.com/shorts/{vid}"]
+    try:
+        out = subprocess.run(cmd, capture_output=True, text=True, timeout=90)
+        d = json.loads(out.stdout) if out.stdout.strip() else None
+    except Exception:  # noqa: BLE001
         return None
-    data = ytdlp(channel_url.rstrip("/") + "/shorts", ["--playlist-end", "30"])
-    if not data:
+    if not d:
         return None
-    views = [e.get("view_count") for e in data.get("entries") or [] if e and e.get("view_count")]
-    subs = data.get("channel_follower_count")
-    return {"median": statistics.median(views) if views else None, "n": len(views), "subs": subs}
+    return {k: d.get(k) for k in ("upload_date", "channel_follower_count", "like_count", "comment_count", "view_count", "duration", "description", "tags")}
 
 
 def tiktok_account(handle):
@@ -96,17 +98,33 @@ def main():
             if r["duration"] and r["duration"] > 180:
                 continue
             videos.setdefault(r["id"], r)
-    channels = {v["channel_url"] for v in videos.values() if v.get("channel_url")}
-    print(f"{len(videos)} shorts from {len(channels)} channels across {len(CFG['queries'])} queries")
-    with ThreadPoolExecutor(6) as ex:
-        stats = dict(zip(channels, ex.map(channel_stats, channels)))
-    for v in videos.values():
-        s = stats.get(v.get("channel_url")) or {}
-        v["channel_median"] = s.get("median")
-        v["subs"] = s.get("subs")
-        v["outlier"] = round(v["views"] / s["median"], 2) if s.get("median") else None
+    per_query = {}
+    for rows in results:
+        for r in rows:
+            per_query[r["query"]] = per_query.get(r["query"], 0) + 1
+    print(f"{len(videos)} shorts across {len(CFG['queries'])} queries; per query: {per_query}")
+    # full metadata for the strongest candidates only (keeps the run short and polite)
+    cand = sorted(videos.values(), key=lambda v: v["views"] or 0, reverse=True)[:150]
+    with ThreadPoolExecutor(8) as ex:
+        metas = list(ex.map(lambda v: video_meta(v["id"]), cand))
+    today = datetime.date.today()
+    for v, m in zip(cand, metas):
+        if not m:
+            continue
+        v["subs"] = m["channel_follower_count"]
+        v["likes"], v["comments"] = m["like_count"], m["comment_count"]
+        v["views"] = m["view_count"] or v["views"]
+        v["duration"] = m["duration"] or v["duration"]
+        v["tags"] = (m["tags"] or [])[:12]
+        v["description"] = (m["description"] or "")[:300]
+        if m["upload_date"]:
+            up = datetime.datetime.strptime(m["upload_date"], "%Y%m%d").date()
+            v["upload_date"] = up.isoformat()
+            v["views_per_day"] = round(v["views"] / max(1, (today - up).days), 0)
         if v["subs"] and v["subs"] > 1 and v["views"] > v["subs"]:
             v["virality"] = round(math.log(v["views"] / v["subs"]) * math.log(v["subs"]), 1)
+        if v["subs"]:
+            v["outlier"] = round(v["views"] / max(1, v["subs"]), 2)  # views per subscriber
     tiktok, tiktok_errors = [], []
     for h in CFG.get("tiktok_watchlist", []):
         rows = tiktok_account(h)
@@ -114,16 +132,15 @@ def main():
     out = {
         "date": datetime.date.today().isoformat(),
         "niche": CFG["niche"],
-        "youtube": sorted(videos.values(), key=lambda v: (v.get("outlier") or 0), reverse=True),
+        "youtube": sorted(videos.values(), key=lambda v: (v.get("virality") or 0, v.get("views") or 0), reverse=True),
         "tiktok": sorted(tiktok, key=lambda v: (v.get("outlier") or 0), reverse=True),
         "tiktok_unreachable": tiktok_errors,
     }
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
     path = os.path.join(ROOT, "data", f"{out['date']}.json")
     json.dump(out, open(path, "w"), indent=1)
-    top = [v for v in out["youtube"] if v.get("outlier")][:15]
-    for v in top:
-        print(f"{v['outlier']:>7}x {v['views']:>10,}  {v['channel'][:24]:<24} {v['title'][:70]}")
+    for v in out["youtube"][:20]:
+        print(f"{v.get('virality') or '-':>6} {v['views']:>11,} {str(v.get('subs')):>9} {v.get('upload_date') or '':<10} {(v['channel'] or '')[:20]:<20} {(v['title'] or '')[:60]}")
     print(f"tiktok rows: {len(tiktok)}; unreachable: {tiktok_errors}")
     print("wrote", path)
 
