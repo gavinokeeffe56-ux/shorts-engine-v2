@@ -1,6 +1,6 @@
 ---
 name: history-shorts-scout
-description: Find history topics and formats that are blowing up on TikTok and YouTube Shorts right now, and turn them into a ranked queue of original video ideas for the Upload Knowledge history Shorts engine.
+description: Find history topics and formats blowing up on TikTok and YouTube Shorts and turn them into a ranked queue of original video ideas for the Upload Knowledge history Shorts engine.
 ---
 
 # History Shorts scout

@@ -1,6 +1,6 @@
 ---
 name: history-shorts-editor
-description: Turn a history Shorts storyboard into a finished, QA-checked video - build or reuse animated scenes in Remotion, design the sound, render on GitHub Actions and fix until it passes - for the Upload Knowledge history Shorts engine.
+description: Turn a history Shorts storyboard into a finished, QA-checked video (Remotion scenes, sound design, GitHub Actions render, fix loop) for the Upload Knowledge history Shorts engine.
 ---
 
 # History Shorts editor
@@ -31,6 +31,8 @@ AI slop because every shot is designed. Hold that bar.
 - Safe zones: keep faces and key action between y 300 and y 1150; captions own y 1220-1400;
   the bottom 300 px and the right 120 px are covered by the app's buttons.
 - One shot per sentence or clause, 2-4 seconds. Cut on the word.
+- The engine adds a punch-in zoom on every gold keyword, a flash on whip cuts and a light grade.
+  Don't fight them inside scenes (no extra zoom on the same word).
 
 ## 1. Build the scenes
 
@@ -79,7 +81,7 @@ off-model, illegible behind a caption, or dull. Repeat until every shot would ho
 
 1. Commit and push, then render:
    `gh api -X POST repos/gavinokeeffe56-ux/shorts-engine-v2/actions/workflows/episode.yml/dispatches -f ref=main -f 'inputs[episode]=<slug>' -f 'inputs[output_name]=<slug>-v1'`
-   (about 12 minutes; whisper word timing is computed there).
+   (about 10-12 minutes; whisper word timing is computed there).
 2. Fetch: `git fetch --depth 1 origin +renders:refs/remotes/origin/renders`, then
    `git show origin/renders:video/out/<name>.mp4 > /tmp/<name>.mp4` (same for `words.json`).
 3. Run `python video/engine/qa.py /tmp/<name>.mp4 /tmp/words.json`. It checks duration
