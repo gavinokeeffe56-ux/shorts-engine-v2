@@ -23,7 +23,13 @@
       "posts": [
         {
           "network": "tiktok",
-          "metricool_id": 472273429,
+          "metricool_id": 473537187,
+          "scheduled": "2026-12-17T18:00:00-08:00",
+          "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6777569399453955784"
+        },
+        {
+          "network": "youtube",
+          "metricool_id": 473537187,
           "scheduled": "2026-12-17T18:00:00-08:00",
           "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6777569399453955784"
         }
