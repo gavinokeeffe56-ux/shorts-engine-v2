@@ -53,13 +53,19 @@
       "posts": [
         {
           "network": "tiktok",
-          "metricool_id": 473365297,
+          "metricool_id": 473535389,
+          "scheduled": "2026-12-18T18:00:00-08:00",
+          "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6027008422837402111"
+        },
+        {
+          "network": "youtube",
+          "metricool_id": 473535389,
           "scheduled": "2026-12-18T18:00:00-08:00",
           "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6027008422837402111"
         }
       ],
       "stats_72h": null,
-      "networks_note": "TikTok only: the brand's connected YouTube channel is the excluded one; no Instagram connected."
+      "networks_note": "TikTok and YouTube Shorts (owner approved the connected YouTube channel for this episode); no Instagram connected."
     }
   ]
 }
