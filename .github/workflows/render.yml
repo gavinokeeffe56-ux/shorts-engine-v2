@@ -1,0 +1,90 @@
+name: Render video
+
+# Renders one composition. The voiceover is downloaded here (GitHub runners have open
+# internet; the Claude workspace does not), sped up, loudness-normalised and mixed in.
+# Output goes to a GitHub release (public URL for Metricool) and to the `renders`
+# branch (so Claude can fetch it with git for QA).
+
+on:
+  workflow_dispatch:
+    inputs:
+      composition:
+        description: Composition id
+        default: StyleTest
+      audio_url:
+        description: Voiceover MP3 URL (optional)
+        default: ""
+      tempo:
+        description: Voice speed-up factor
+        default: "1.08"
+      output_name:
+        description: Output file name (no extension)
+        default: style-test
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: video
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: video/package-lock.json
+
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Prepare voiceover
+        id: vo
+        run: |
+          PROPS='{}'
+          if [ -n "${{ inputs.audio_url }}" ]; then
+            curl -fsSL -o public/vo_raw.mp3 "${{ inputs.audio_url }}"
+            ffmpeg -y -loglevel error -i public/vo_raw.mp3 \
+              -filter:a "atempo=${{ inputs.tempo }},loudnorm=I=-14:TP=-1.5:LRA=11" \
+              -ar 48000 public/vo.mp3
+            PROPS='{"audioSrc":"vo.mp3","audioRate":1}'
+          fi
+          echo "props=$PROPS" >> "$GITHUB_OUTPUT"
+
+      - name: Render
+        run: |
+          mkdir -p out
+          npx remotion render "${{ inputs.composition }}" "out/${{ inputs.output_name }}.mp4" \
+            --props='${{ steps.vo.outputs.props }}' --concurrency=4 --crf=18 --log=info
+
+      - name: Contact sheet for QA (one frame every 1.5 s)
+        run: |
+          ffmpeg -y -loglevel error -i "out/${{ inputs.output_name }}.mp4" \
+            -vf "fps=2/3,scale=270:-1,tile=8x1" -frames:v 1 "out/${{ inputs.output_name }}-sheet.jpg"
+
+      - name: Publish as release asset (public URL)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="render-${{ github.run_id }}"
+          gh release create "$TAG" "out/${{ inputs.output_name }}.mp4" "out/${{ inputs.output_name }}-sheet.jpg" \
+            --title "${{ inputs.output_name }}" --notes "Rendered by run ${{ github.run_id }}" --prerelease
+          echo "URL: https://github.com/${{ github.repository }}/releases/download/$TAG/${{ inputs.output_name }}.mp4"
+
+      - name: Push to renders branch (for Claude QA)
+        run: |
+          git config user.name "shorts-engine-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout --orphan renders-tmp
+          git rm -rq --cached . || true
+          git add -f "out/${{ inputs.output_name }}.mp4" "out/${{ inputs.output_name }}-sheet.jpg"
+          git commit -qm "render ${{ inputs.output_name }} (${{ github.run_id }})"
+          git push -fq origin HEAD:renders
