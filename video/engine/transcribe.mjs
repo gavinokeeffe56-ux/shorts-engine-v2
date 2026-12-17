@@ -8,6 +8,7 @@
 import {execSync} from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
+import {snapToPauses} from "./snap.mjs";
 import {downloadWhisperModel, installWhisperCpp, toCaptions, transcribe} from "@remotion/install-whisper-cpp";
 
 const [, , audioPath, storyboardPath, outPath] = process.argv;
@@ -137,55 +138,28 @@ for (let i = 0; i < n; i++) {
   i = b - 1;
 }
 
-// 3b. snap to real pauses: whisper tends to stretch a word across the silence before it
-const sil = [];
-const det = execSync(`ffmpeg -hide_banner -i "${wav}" -af silencedetect=n=-35dB:d=0.18 -f null - 2>&1`).toString();
-let s0 = null;
-for (const line of det.split("\n")) {
-  const a = line.match(/silence_start: ([\d.]+)/);
-  const b = line.match(/silence_end: ([\d.]+)/);
-  if (a) s0 = parseFloat(a[1]);
-  if (b && s0 !== null) {
-    sil.push([s0, parseFloat(b[1])]);
-    s0 = null;
-  }
-}
-const pad = 0.03;
-for (const [a, b] of sil) {
-  for (const t of times) {
-    if (t.start >= a - pad && t.start < b) t.start = b; // word begins inside a pause -> starts when speech resumes
-    if (t.end > a && t.end <= b + pad && t.start < a) t.end = a; // word runs into a pause -> ends when speech stops
-  }
-}
-// repair collapsed words: share each run of too-short words with its neighbour by letter count
-const MIN = 0.08;
-for (let i = 0; i < n; i++) {
-  if (times[i].end < times[i].start) times[i].end = times[i].start;
-  if (i && times[i].start < times[i - 1].end) times[i].start = times[i - 1].end;
-}
-for (let i = 0; i < n; i++) {
-  if (times[i].end - times[i].start >= MIN) continue;
-  let j = i;
-  while (j < n && times[j].end - times[j].start < MIN) j++;
-  const lo = i, hi = Math.min(n - 1, j); // include the next healthy unit as donor
-  const t0 = times[lo].start, t1 = times[hi].end;
-  const w = S.slice(lo, hi + 1).map((u) => 1 + u.w.length);
-  const tot = w.reduce((a, b) => a + b, 0);
-  let acc = t0;
-  for (let k = lo; k <= hi; k++) {
-    const d = ((t1 - t0) * w[k - lo]) / tot;
-    times[k] = {start: acc, end: acc + d};
-    acc += d;
-  }
-  i = hi;
-}
-console.log(`pauses found: ${sil.length}`);
-
 // 4. back to script words
 const out = scriptWords.map((text, wi) => {
   const us = S.map((s, k) => ({...s, k})).filter((s) => s.wi === wi);
   return {text, start: +times[us[0].k].start.toFixed(3), end: +times[us[us.length - 1].k].end.toFixed(3)};
 });
 const matched = match.filter(Boolean).length;
-fs.writeFileSync(outPath, JSON.stringify(out, null, 1));
-console.log(`aligned ${matched}/${n} units (${Math.round((100 * matched) / n)}%), ${out.length} words, ends at ${out[out.length - 1].end}s`);
+
+// 5. snap to the pauses measured in the voiceover itself
+const pauses = [];
+const det = execSync(`ffmpeg -hide_banner -i "${wav}" -af silencedetect=n=-32dB:d=0.15 -f null - 2>&1`).toString();
+let s0 = null;
+for (const line of det.split("\n")) {
+  const a = line.match(/silence_start: (-?[\d.]+)/);
+  const b = line.match(/silence_end: ([\d.]+)/);
+  if (a) s0 = Math.max(0, parseFloat(a[1]));
+  if (b && s0 !== null) {
+    pauses.push([s0, parseFloat(b[1])]);
+    s0 = null;
+  }
+}
+fs.writeFileSync(outPath.replace(/\.json$/, "-raw.json"), JSON.stringify({words: out, pauses}, null, 1));
+const snapped = snapToPauses(out, pauses);
+fs.writeFileSync(outPath, JSON.stringify(snapped, null, 1));
+console.log(`pauses found: ${pauses.length}`);
+console.log(`aligned ${matched}/${n} units (${Math.round((100 * matched) / n)}%), ${out.length} words, ends at ${snapped[snapped.length - 1].end}s`);
