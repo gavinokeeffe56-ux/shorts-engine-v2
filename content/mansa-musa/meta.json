@@ -1,0 +1,25 @@
+{
+ "title": "Gold got cheap in Cairo. The cause was one visitor",
+ "tiktok_title": "Gold got cheap in Cairo for about 12 years. The cause was one visitor",
+ "caption": "In 1324 a king passed through Cairo on his way to Mecca, and gold was never quite the same there for years. #history #mansamusa #mali #medievalhistory #learnontiktok",
+ "first_comment": "Around 50 years later, the Catalan Atlas of 1375 still showed him on a throne holding a gold nugget. If you had his gold for a day, what would you buy first?",
+ "hook_options": [
+  "In 1324, gold suddenly got cheap in Cairo. And it stayed cheap for about twelve years.",
+  "One visitor made gold cheap in Cairo for twelve years.",
+  "He flooded Cairo with so much gold, its price fell. Then he had to borrow money."
+ ],
+ "hook_scores": {
+  "In 1324, gold suddenly got cheap in Cairo...": "spec 5, gap 5, stakes 4, clear 5, picture 4 = 23",
+  "One visitor made gold cheap in Cairo for twelve years": "spec 4, gap 5, stakes 4, clear 5, picture 3 = 21",
+  "He flooded Cairo with so much gold...then had to borrow": "spec 3, gap 3, stakes 4, clear 4, picture 4 = 18 (gives the twist away)",
+  "Gold was once cheaper than you think in Cairo": "vague = 12",
+  "The king who broke Cairo's gold market": "spec 3, gap 4, stakes 3, clear 4, picture 3 = 17",
+  "Imagine every official in Cairo getting a sack of gold": "spec 3, gap 3, stakes 3, clear 4, picture 5 = 18",
+  "A tourist in 1324 changed the price of gold": "spec 4, gap 4, stakes 3, clear 4, picture 3 = 18 (tourist is loose)",
+  "Twelve years of cheap gold, thanks to one caravan": "spec 4, gap 4, stakes 3, clear 3, picture 4 = 18",
+  "Gold fell from 25 silver coins to 22 in Cairo": "spec 5, gap 2, stakes 2, clear 3, picture 3 = 15",
+  "Why was gold cheap in medieval Cairo?": "spec 3, gap 4, stakes 3, clear 5, picture 3 = 18"
+ },
+ "word_count": 186,
+ "est_seconds": 66.5
+}

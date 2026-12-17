@@ -17,8 +17,8 @@ export type Expression =
   | "laugh"
   | "thinking";
 
-export type Hat = "none" | "morion" | "tudorCap" | "tricorn" | "crown" | "captain" | "plumed" | "sailorCap";
-export type Holding = "none" | "torch" | "axe" | "spyglass" | "barrel" | "hourglass";
+export type Hat = "none" | "morion" | "tudorCap" | "tricorn" | "crown" | "captain" | "plumed" | "sailorCap" | "turban" | "kufi";
+export type Holding = "none" | "torch" | "axe" | "spyglass" | "barrel" | "hourglass" | "staff" | "quill" | "coin";
 export type Beard = "none" | "pointed" | "full" | "mustache";
 
 export type Pose = {
@@ -219,6 +219,22 @@ const HatShape: React.FC<{hat: Hat; color: string}> = ({hat, color}) => {
           <path d="M 30 -120 Q 90 -170 130 -120 Q 96 -138 60 -112 Z" fill={palette.white} {...s} />
         </g>
       );
+    case "turban": // wrapped turban with a jewel
+      return (
+        <g>
+          <path d="M -74 -30 Q -86 -96 0 -104 Q 86 -96 74 -30 Q 40 -50 0 -48 Q -40 -50 -74 -30 Z" fill={color} {...s} />
+          <path d="M -70 -50 Q 0 -86 70 -62" stroke={INK} strokeWidth={4} fill="none" opacity={0.5} />
+          <path d="M -74 -72 Q 0 -104 66 -84" stroke={INK} strokeWidth={4} fill="none" opacity={0.5} />
+          <circle cx={0} cy={-58} r={9} fill={palette.crimson} stroke={INK} strokeWidth={3} />
+        </g>
+      );
+    case "kufi": // round brimless cap
+      return (
+        <g>
+          <path d="M -60 -40 Q -62 -92 0 -94 Q 62 -92 60 -40 Z" fill={color} {...s} />
+          <path d="M -58 -54 L 58 -54" stroke={palette.gold} strokeWidth={6} />
+        </g>
+      );
     case "sailorCap": // knitted Monmouth cap
       return (
         <g>
@@ -270,6 +286,28 @@ const HeldProp: React.FC<{kind: Holding; x: number; y: number; angle: number; fr
           <rect x={-34} y={48} width={68} height={10} rx={4} fill="#6A4426" {...s} />
           <path d="M -26 -48 Q -26 -8 -4 0 Q -26 8 -26 48 L 26 48 Q 26 8 4 0 Q 26 -8 26 -48 Z" fill="#EAF4FA" fillOpacity={0.8} {...s} />
           <path d="M -16 48 Q 0 24 16 48 Z" fill={palette.amber} />
+        </g>
+      );
+    case "staff": // royal gold staff
+      return (
+        <g transform={`translate(${x} ${y})`}>
+          <rect x={-8} y={-190} width={16} height={260} rx={6} fill={palette.gold} {...s} />
+          <circle cx={0} cy={-200} r={22} fill={palette.gold} {...s} />
+          <circle cx={-6} cy={-206} r={6} fill="#FFFFFF" opacity={0.7} />
+        </g>
+      );
+    case "quill":
+      return (
+        <g transform={`translate(${x} ${y}) rotate(${rot - 150})`}>
+          <path d="M 0 0 L 0 -40 Q 30 -100 6 -160 Q -24 -100 -6 -40 Z" fill={palette.white} {...s} strokeWidth={4} />
+          <path d="M 0 0 L 0 -130" stroke={INK} strokeWidth={3} />
+        </g>
+      );
+    case "coin":
+      return (
+        <g transform={`translate(${x} ${y - 14})`}>
+          <circle r={24} fill={palette.amber} {...s} />
+          <circle r={16} fill={palette.gold} />
         </g>
       );
     case "barrel":

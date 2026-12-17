@@ -5,8 +5,10 @@ import type React from "react";
 import type {SceneProps} from "./armada/kit";
 import * as ArmadaA from "./armada/ScenesA";
 import * as ArmadaB from "./armada/ScenesB";
+import * as MansaMusaA from "./mansa-musa/ScenesA";
+import * as MansaMusaB from "./mansa-musa/ScenesB";
 
-const modules: Record<string, unknown>[] = [ArmadaA, ArmadaB];
+const modules: Record<string, unknown>[] = [ArmadaA, ArmadaB, MansaMusaA, MansaMusaB];
 
 export const SCENES: Record<string, React.FC<SceneProps>> = Object.assign(
   {},

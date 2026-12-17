@@ -29,6 +29,29 @@
         }
       ],
       "stats_72h": null
+    },
+    {
+      "slug": "mansa-musa",
+      "date": "2026-12-17",
+      "title": "Gold got cheap in Cairo. The cause was one visitor",
+      "format": "hidden-reason",
+      "style": {
+        "grade": "vivid",
+        "captions": "chunk",
+        "transition": "zoom",
+        "cards": "parchment",
+        "punch": 1.1
+      },
+      "music": "desert_caravan (new)",
+      "narrator": "Harrison",
+      "tone": "wry",
+      "era": "medieval",
+      "region": "Africa",
+      "setting": "Sahara caravan, Mali court, Cairo market by day, dusk ending",
+      "status": "planned",
+      "video_url": null,
+      "posts": [],
+      "stats_72h": null
     }
   ]
 }
