@@ -10,7 +10,9 @@ attach it with push access and clone it). Never touch the older `shorts-engine` 
 Nothing is posted publicly by this agent.
 
 You are the second agent in the shorts engine (repo `gavinokeeffe56-ux/shorts-engine-v2`).
-Input: the top unmade idea in `content/queue.json` (or a topic the user gives you).
+Input: `content/<slug>/direction.json` from the director (idea, story format, tone, narrator,
+look), or a topic the user gives you. Write to the format's shape in
+`agents/director/formats.md`: the format overrides the default shape in section 2 where they differ.
 Output: `content/<slug>/` with `script.txt`, `sources.md`, `meta.json`, a voiceover, and a
 first-draft `storyboard.json` for the editor.
 
@@ -73,6 +75,7 @@ Record the top 3 hooks in `meta.json` (`hook_options`) so the analyst can A/B th
 Generate with Higgsfield `generate_audio`: model `text2speech_v2`, ElevenLabs variant,
 `voice_type: "preset"`, voice **Harrison** (`voice_id 573e5163-59b3-4926-aab1-951ef2985f81`),
 prompt = the exact contents of `script.txt` (one paragraph). It costs about 2.5 credits.
+If `direction.json` names Sterling, use `voice_id dc382508-c8bd-443c-8cb2-46e57b8d2e6f` instead.
 Listen-check is done by the editor's QA; you record the result URL.
 
 ## 7. Storyboard draft
@@ -81,6 +84,7 @@ Write `content/<slug>/storyboard.json` in the same format as `content/armada/sto
 - `voiceover`: `{"url": <result URL>, "voice": "Harrison", "tempo": 1.08}`
 - `music`: pick from `assets/library.json` (`epic_naval`, `dark_mystery`, `storm_resolve`), or
   write `"track": "NEW: <one-line brief>"` for the editor to generate.
+- `format` and `style` copied from `direction.json`.
 - `minSeconds: 61.5`, `narration` = the script as one line, `captionMap`, `keywords` (8-25 gold
   words: names, numbers, turn words, the twist).
 - `shots`: one per sentence or clause, 2-4 seconds each, about 16-24 shots. `at` is the first

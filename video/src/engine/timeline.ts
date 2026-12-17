@@ -4,8 +4,19 @@
 
 export type Word = {text: string; start: number; end: number};
 
+// Per-episode look, chosen by the director agent. Every field is optional; defaults = the Armada look.
+export type EpisodeStyle = {
+  grade?: "classic" | "noir" | "sepia" | "vivid" | "dusk";
+  captions?: "pop" | "chunk" | "boxed";
+  transition?: "whip" | "cut" | "zoom" | "slide";
+  cards?: "gold" | "parchment" | "stamp";
+  punch?: number; // 0..1.5 strength of the keyword punch-in (default 1)
+};
+
 export type Storyboard = {
   id: string;
+  format?: string;
+  style?: EpisodeStyle;
   title: string;
   voiceover: {url: string; voice?: string; tempo?: number};
   music?: {track: string; volume?: number; endVolume?: number};
@@ -71,7 +82,7 @@ export type ResolvedShot = {
   beats: Record<string, number>; // seconds relative to shot start
 };
 export type ResolvedCue = {id: string; time: number; volume: number};
-export type CaptionToken = {text: string; start: number; end: number; key?: boolean};
+export type CaptionToken = {text: string; start: number; end: number; key?: boolean; parts?: {text: string; key: boolean}[]};
 
 export const resolveTimeline = (sb: Storyboard, rawWords: Word[] | null) => {
   const words = (rawWords ?? estimateWords(sb.narration)).map((w) => ({...w, start: w.start + VO_OFFSET, end: w.end + VO_OFFSET}));
@@ -125,8 +136,31 @@ export const resolveTimeline = (sb: Storyboard, rawWords: Word[] | null) => {
       i += m.len - 1;
     } else raw.push({text: words[i].text, start: words[i].start, end: words[i].end});
   }
+  const isKey = (t: string) => keys.has(t.toLowerCase());
+  const chunked = (sb.style?.captions ?? "pop") !== "pop";
   const tokens: CaptionToken[] = [];
-  for (let i = 0; i < raw.length; i++) {
+  if (chunked) {
+    // 2-3 words per caption, broken at punctuation, max ~16 characters
+    let cur: CaptionToken[] = [];
+    const flush = () => {
+      if (!cur.length) return;
+      tokens.push({
+        text: cur.map((c) => c.text).join(" "),
+        start: cur[0].start,
+        end: cur[cur.length - 1].end,
+        parts: cur.map((c) => ({text: c.text, key: isKey(c.text)})),
+      });
+      cur = [];
+    };
+    for (const t of raw) {
+      const len = cur.reduce((a, c) => a + c.text.length + 1, 0) + t.text.length;
+      if (cur.length && (cur.length >= 3 || len > 16)) flush();
+      cur.push(t);
+      if (/[.,!?:]$/.test(t.text) || /\.\.\.$/.test(t.text)) flush();
+    }
+    flush();
+  }
+  for (let i = 0; !chunked && i < raw.length; i++) {
     const t = raw[i];
     const bare = t.text.replace(/[^a-z0-9]/gi, "");
     const next = raw[i + 1];
@@ -139,7 +173,7 @@ export const resolveTimeline = (sb: Storyboard, rawWords: Word[] | null) => {
   tokens.forEach((t, i) => {
     const n = tokens[i + 1];
     t.end = n ? Math.min(n.start, t.end + 0.6) : t.end + 0.8;
-    t.key = keys.has(t.text.toLowerCase()) || keys.has(t.text.split(" ").pop()!.toLowerCase());
+    t.key = t.parts ? t.parts.some((p) => p.key) : keys.has(t.text.toLowerCase()) || keys.has(t.text.split(" ").pop()!.toLowerCase());
   });
 
   return {words, shots, cues, tokens, total, speechEnd};

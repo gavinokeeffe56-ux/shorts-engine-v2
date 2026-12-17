@@ -34,6 +34,15 @@ AI slop because every shot is designed. Hold that bar.
 - The engine adds a punch-in zoom on every gold keyword, a flash on whip cuts and a light grade.
   Don't fight them inside scenes (no extra zoom on the same word).
 
+## 0. Follow the director
+
+`content/<slug>/direction.json` sets this episode's look (`style` in the storyboard: grade,
+captions, transition, cards, punch), music, tone and **setting palette**. The engine applies the
+look automatically; your job is the world. Build the setting it names (era, region, time of
+day, weather) and make it feel different from the last few episodes in `content/history.json`:
+new places, new lighting, new props, new characters' outfits. Reusing a scene from another
+episode is fine only when it genuinely fits; never reuse the same opening shot type twice running.
+
 ## 1. Build the scenes
 
 1. Read the storyboard. For each shot whose `scene` names an existing component in

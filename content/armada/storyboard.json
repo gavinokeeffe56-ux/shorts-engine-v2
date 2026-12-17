@@ -345,5 +345,13 @@
    "at": "He blew",
    "volume": 0.6
   }
- ]
+ ],
+ "format": "paradox",
+ "style": {
+  "grade": "classic",
+  "captions": "pop",
+  "transition": "whip",
+  "cards": "gold",
+  "punch": 1
+ }
 }

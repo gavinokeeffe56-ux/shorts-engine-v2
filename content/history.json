@@ -1,0 +1,34 @@
+{
+  "episodes": [
+    {
+      "slug": "armada",
+      "date": "2026-12-17",
+      "title": "The Spanish Armada lost to 8 burning ships and the weather",
+      "format": "paradox",
+      "style": {
+        "grade": "classic",
+        "captions": "pop",
+        "transition": "whip",
+        "cards": "gold",
+        "punch": 1
+      },
+      "music": "epic_naval",
+      "narrator": "Harrison",
+      "tone": "dramatic",
+      "era": "early modern",
+      "region": "Europe",
+      "setting": "night sea, storms, parchment maps",
+      "status": "scheduled",
+      "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-49976868977/armada-v5.mp4",
+      "posts": [
+        {
+          "network": "tiktok",
+          "metricool_id": 472273429,
+          "scheduled": "2026-12-17T18:00:00-08:00",
+          "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6777569399453955784"
+        }
+      ],
+      "stats_72h": null
+    }
+  ]
+}
