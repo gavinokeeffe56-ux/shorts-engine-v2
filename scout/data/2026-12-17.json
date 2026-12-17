@@ -1,7 +1,31 @@
 {
  "date": "2026-12-17",
  "niche": "History explained in short animated stories: surprising turning points, battles, empires, inventions and weird historical facts, told in 60 seconds.",
- "youtube": [],
+ "youtube_watchlist": [],
+ "youtube": [
+  {
+   "platform": "youtube",
+   "id": "mxc_n_-20RE",
+   "url": "https://www.youtube.com/shorts/mxc_n_-20RE",
+   "title": "The Fall of Empires 2 | Countryballs Edit",
+   "views": 62026,
+   "duration": 25,
+   "channel": "Wahyu1039",
+   "channel_url": "https://www.youtube.com/channel/UC-K9-Dut7WBOEUwFZKKWPSw",
+   "query": "empire collapse"
+  },
+  {
+   "platform": "youtube",
+   "id": "6B5i428hkXg",
+   "url": "https://www.youtube.com/shorts/6B5i428hkXg",
+   "title": "Anarkali Tomb Lahore | Prince Salim\u2019s Love Story, Akbar\u2019s Legend & Historical Mystery ",
+   "views": 3594,
+   "duration": 34,
+   "channel": "Travel Pro ",
+   "channel_url": "https://www.youtube.com/channel/UCcTOQ63vS1WYh1s-zsav0bg",
+   "query": "historical mystery"
+  }
+ ],
  "tiktok": [
   {
    "platform": "tiktok",
@@ -56,7 +80,7 @@
    "id": "7718075346163223830",
    "url": "https://www.tiktok.com/@historyhit/video/7718075346163223830",
    "title": "Where did the legend of King Arthur begin? \ud83c\udfac The Legend of King Arthu...",
-   "views": 2866,
+   "views": 2867,
    "duration": 24,
    "channel": "historyhit",
    "channel_median": 1470.5,
