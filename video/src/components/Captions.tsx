@@ -50,7 +50,7 @@ export const Captions: React.FC<{tokens: CaptionToken[]; top?: number}> = ({toke
 };
 
 // Small diagram card at the top of frame for numbers, dates and comparisons.
-export const TopCard: React.FC<{lines: [string, string?]; from: number; dur: number}> = ({lines, from, dur}) => {
+export const TopCard: React.FC<{lines: string[]; from: number; dur: number}> = ({lines, from, dur}) => {
   const frame = useCurrentFrame() - from;
   if (frame < 0 || frame > dur) return null;
   const inOut = interpolate(frame, [0, 7, dur - 6, dur], [0, 1, 1, 0], {
@@ -74,9 +74,9 @@ export const TopCard: React.FC<{lines: [string, string?]; from: number; dur: num
         boxShadow: "0 14px 40px rgba(0,0,0,0.5)",
       }}
     >
-      <div style={{fontFamily: fonts.label, fontWeight: 900, fontSize: 64, color: palette.gold, letterSpacing: 3}}>{lines[0]}</div>
+      <div style={{fontFamily: fonts.label, fontWeight: 900, fontSize: Math.min(lines[0].length <= 3 ? 150 : 64, Math.floor(880 / (lines[0].length * 0.8))), lineHeight: 1.1, color: palette.gold, letterSpacing: 3, whiteSpace: "nowrap"}}>{lines[0]}</div>
       {lines[1] && (
-        <div style={{fontFamily: fonts.caption, fontWeight: 800, fontSize: 34, color: palette.white, marginTop: 6, letterSpacing: 2}}>
+        <div style={{fontFamily: fonts.caption, fontWeight: 800, fontSize: Math.min(34, Math.floor(900 / (lines[1].length * 0.72))), color: palette.white, marginTop: 6, letterSpacing: 2, whiteSpace: "nowrap"}}>
           {lines[1]}
         </div>
       )}

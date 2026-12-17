@@ -3,3 +3,5 @@ video/out/
 video/public/vo*.mp3
 .DS_Store
 .env
+.whisper/
+video/.whisper/

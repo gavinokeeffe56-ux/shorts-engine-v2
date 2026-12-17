@@ -9,6 +9,8 @@ type LonLat = [number, number];
 
 export type MapLabel = {text: string; at: LonLat; size?: number; italic?: boolean};
 export type MapPin = {at: LonLat; label?: string; appearAt?: number};
+export type MapArrow = {from: LonLat; to: LonLat; progress: number; bend?: number};
+export type MapIcon = {at: LonLat; kind: "storm" | "army" | "wreck"; t: number};
 
 // Genius History-style parchment map: real coastlines (Natural Earth 1:50m),
 // ink outlines, an animated red dotted route with a moving fleet marker, and pins.
@@ -21,7 +23,10 @@ export const ParchmentMap: React.FC<{
   labels?: MapLabel[];
   pins?: MapPin[];
   pinProgress?: number;
-}> = ({width, height, bounds, route = [], progress = 0, labels = [], pins = [], pinProgress = 1}) => {
+  arrows?: MapArrow[];
+  icons?: MapIcon[];
+  frame?: number;
+}> = ({width, height, bounds, route = [], progress = 0, labels = [], pins = [], pinProgress = 1, arrows = [], icons = [], frame = 0}) => {
   const {pathD, project} = useMemo(() => {
     const topo = land50 as unknown as Topology;
     const landGeo = feature(topo, topo.objects.land as GeometryCollection);
@@ -132,6 +137,60 @@ export const ParchmentMap: React.FC<{
           ))}
         </g>
       )}
+      {/* arrows (invasion, movement) drawn on progressively */}
+      {arrows.map((a, i) => {
+        const [x1, y1] = project(a.from);
+        const [x2, y2] = project(a.to);
+        const mx = (x1 + x2) / 2 - (y2 - y1) * (a.bend ?? 0.25);
+        const my = (y1 + y2) / 2 + (x2 - x1) * (a.bend ?? 0.25);
+        const len = Math.hypot(x2 - x1, y2 - y1) * 1.15;
+        const p = Math.max(0, Math.min(1, a.progress));
+        if (p <= 0) return null;
+        const ang = (Math.atan2(y2 - my, x2 - mx) * 180) / Math.PI;
+        return (
+          <g key={i}>
+            <path d={`M ${x1} ${y1} Q ${mx} ${my} ${x2} ${y2}`} fill="none" stroke={INK} strokeWidth={30} strokeLinecap="round" strokeDasharray={`${len * p} ${len}`} opacity={0.9} />
+            <path d={`M ${x1} ${y1} Q ${mx} ${my} ${x2} ${y2}`} fill="none" stroke={palette.crimson} strokeWidth={18} strokeLinecap="round" strokeDasharray={`${len * p} ${len}`} />
+            {p > 0.97 && (
+              <path d="M 0 0 L -52 -34 L -40 0 L -52 34 Z" transform={`translate(${x2} ${y2}) rotate(${ang})`} fill={palette.crimson} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+            )}
+          </g>
+        );
+      })}
+      {/* icons */}
+      {icons.map((ic, i) => {
+        const [x, y] = project(ic.at);
+        const k = Math.max(0, Math.min(1, ic.t));
+        if (k <= 0) return null;
+        const pop = k < 1 ? 0.6 + 0.5 * Math.sin(k * Math.PI * 0.75) : 1;
+        if (ic.kind === "storm") {
+          const bolt = Math.sin(frame / 3 + i) > 0.6;
+          return (
+            <g key={i} transform={`translate(${x} ${y}) scale(${pop})`} opacity={k}>
+              <ellipse cx={0} cy={-10} rx={62} ry={30} fill="#5C6670" stroke={INK} strokeWidth={5} />
+              <ellipse cx={-30} cy={-26} rx={36} ry={26} fill="#6E7882" stroke={INK} strokeWidth={5} />
+              <ellipse cx={22} cy={-32} rx={40} ry={30} fill="#6E7882" stroke={INK} strokeWidth={5} />
+              <path d="M 4 10 L -12 42 L 4 42 L -10 76" stroke={bolt ? "#FFE66A" : "#E0B040"} strokeWidth={8} fill="none" strokeLinejoin="round" />
+            </g>
+          );
+        }
+        if (ic.kind === "wreck") {
+          return (
+            <g key={i} transform={`translate(${x} ${y}) scale(${pop})`} opacity={k}>
+              <path d="M -26 -26 L 26 26 M 26 -26 L -26 26" stroke={palette.crimson} strokeWidth={12} strokeLinecap="round" />
+              <path d="M -26 -26 L 26 26 M 26 -26 L -26 26" stroke={INK} strokeWidth={4} strokeLinecap="round" opacity={0.5} />
+            </g>
+          );
+        }
+        // army: a block of soldiers (red squares)
+        return (
+          <g key={i} transform={`translate(${x} ${y}) scale(${pop})`} opacity={k}>
+            {[0, 1, 2].map((r) =>
+              [0, 1, 2, 3].map((c) => <rect key={`${r}${c}`} x={-56 + c * 28} y={-40 + r * 26} width={22} height={20} rx={3} fill="#7A1F1A" stroke={INK} strokeWidth={4} />),
+            )}
+          </g>
+        );
+      })}
       {/* compass rose */}
       <g transform={`translate(${width - 140} ${height - 220})`} opacity={0.8}>
         <circle r={70} fill="none" stroke={palette.inkBrown} strokeWidth={4} />

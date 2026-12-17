@@ -1,0 +1,19 @@
+{
+  "_note": "Reusable sound library, generated once on Higgsfield (ElevenLabs Music v2.5 and Mirelo SFX). The render workflow downloads what a storyboard uses into video/public/lib/.",
+  "music": {
+    "epic_naval": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_031703_a5731f0f-090d-4c2e-92e4-01db4db1bff1.mp3",
+    "dark_mystery": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_031702_479f5fae-bf81-4658-88f2-094306278532.mp3",
+    "storm_resolve": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_031703_d9d01148-4a8e-4fe2-b36b-4230f83f1947.mp3"
+  },
+  "sfx": {
+    "whoosh": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_031702_a92d06c5-a813-4b58-a17a-b9be7887cdca.mp3",
+    "impact": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_031703_d9f56c71-3fa6-4f2f-8c26-7cc8719f506f.mp3",
+    "ignite": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_031703_bf455148-fec7-4cf4-bf96-1b5b235be683.mp3",
+    "fire_loop": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_031808_6ed411b2-ddb8-41fd-99fc-aef4b6491907.mp3",
+    "waves": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_031808_25522f30-b638-408d-bbfd-375217b86a44.mp3",
+    "thunder": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_031808_a9716d12-7573-4064-9de8-bd3938887274.mp3",
+    "cannon": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_031809_c3465692-d6ab-42e5-8f96-c09eeba0329e.mp3",
+    "rope_chop": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_031807_05f26722-adc1-470b-bae6-03e562e57eb8.mp3",
+    "wind": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_031808_5bb29f14-c8a3-42c4-bc2d-9aaed06e77c2.mp3"
+  }
+}

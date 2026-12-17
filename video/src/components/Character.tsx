@@ -17,7 +17,8 @@ export type Expression =
   | "laugh"
   | "thinking";
 
-export type Hat = "none" | "morion" | "tudorCap" | "tricorn" | "crown" | "captain";
+export type Hat = "none" | "morion" | "tudorCap" | "tricorn" | "crown" | "captain" | "plumed" | "sailorCap";
+export type Holding = "none" | "torch" | "axe" | "spyglass" | "barrel" | "hourglass";
 export type Beard = "none" | "pointed" | "full" | "mustache";
 
 export type Pose = {
@@ -57,6 +58,8 @@ export type CharacterProps = {
   look?: number; // -1..1 horizontal pupil offset
   pose?: Pose;
   outfit?: Outfit;
+  holding?: Holding;
+  frame?: number; // drives animated props (torch flame)
 };
 
 const deg = (d: number) => (d * Math.PI) / 180;
@@ -207,6 +210,79 @@ const HatShape: React.FC<{hat: Hat; color: string}> = ({hat, color}) => {
           <circle cx={0} cy={-84} r={8} fill={palette.gold} stroke={INK} strokeWidth={3} />
         </g>
       );
+    case "plumed": // Spanish noble's tall hat with a feather
+      return (
+        <g>
+          <ellipse cx={0} cy={-56} rx={92} ry={18} fill={color} {...s} />
+          <path d="M -50 -60 L -42 -134 Q 0 -150 42 -134 L 50 -60 Z" fill={color} {...s} />
+          <rect x={-46} y={-80} width={92} height={14} fill={palette.gold} stroke={INK} strokeWidth={3} />
+          <path d="M 30 -120 Q 90 -170 130 -120 Q 96 -138 60 -112 Z" fill={palette.white} {...s} />
+        </g>
+      );
+    case "sailorCap": // knitted Monmouth cap
+      return (
+        <g>
+          <path d="M -66 -40 Q -70 -96 0 -98 Q 58 -100 84 -70 Q 70 -60 66 -40 Z" fill={color} {...s} />
+          <path d="M -68 -44 L 68 -44" stroke={INK} strokeWidth={10} strokeLinecap="round" />
+        </g>
+      );
+    default:
+      return null;
+  }
+};
+
+const HeldProp: React.FC<{kind: Holding; x: number; y: number; angle: number; frame: number}> = ({kind, x, y, angle, frame}) => {
+  const s = {stroke: INK, strokeWidth: 5, strokeLinejoin: "round" as const};
+  // angle: direction of the forearm, degrees from straight down (positive toward facing)
+  const rot = -angle;
+  switch (kind) {
+    case "torch": {
+      const fl = Math.sin(frame / 2.3) * 4;
+      return (
+        <g transform={`translate(${x} ${y}) rotate(${rot})`}>
+          <rect x={-7} y={-70} width={14} height={110} rx={5} fill="#6A4426" {...s} />
+          <g transform={`rotate(${-rot} 0 -70)`}>
+            <path d={`M -22 -70 Q -26 -110 ${fl} -150 Q 26 -110 22 -70 Z`} fill={palette.ember} {...s} />
+            <path d={`M -12 -72 Q -12 -100 ${fl * 0.6} -124 Q 12 -100 12 -72 Z`} fill={palette.fire} />
+            <ellipse cx={0} cy={-80} rx={7} ry={10} fill="#FFF5D0" />
+          </g>
+        </g>
+      );
+    }
+    case "axe":
+      return (
+        <g transform={`translate(${x} ${y}) rotate(${rot})`}>
+          <rect x={-7} y={-20} width={14} height={150} rx={5} fill="#7A5230" {...s} />
+          <path d="M -6 100 Q -60 90 -70 140 Q -30 132 -6 136 Z" fill="#B8C0C4" {...s} />
+        </g>
+      );
+    case "spyglass":
+      return (
+        <g transform={`translate(${x} ${y}) rotate(${rot})`}>
+          <rect x={-10} y={-10} width={20} height={110} rx={6} fill={palette.amber} {...s} />
+          <rect x={-13} y={70} width={26} height={44} rx={6} fill="#8A6A2A" {...s} />
+        </g>
+      );
+    case "hourglass":
+      return (
+        <g transform={`translate(${x} ${y - 30})`}>
+          <rect x={-34} y={-58} width={68} height={10} rx={4} fill="#6A4426" {...s} />
+          <rect x={-34} y={48} width={68} height={10} rx={4} fill="#6A4426" {...s} />
+          <path d="M -26 -48 Q -26 -8 -4 0 Q -26 8 -26 48 L 26 48 Q 26 8 4 0 Q 26 -8 26 -48 Z" fill="#EAF4FA" fillOpacity={0.8} {...s} />
+          <path d="M -16 48 Q 0 24 16 48 Z" fill={palette.amber} />
+        </g>
+      );
+    case "barrel":
+      return (
+        <g transform={`translate(${x + 10} ${y - 10})`}>
+          <path d="M -56 -70 Q -66 0 -56 70 L 56 70 Q 66 0 56 -70 Z" fill="#7A5230" {...s} />
+          <line x1={-60} y1={-34} x2={60} y2={-34} stroke={INK} strokeWidth={7} />
+          <line x1={-60} y1={34} x2={60} y2={34} stroke={INK} strokeWidth={7} />
+          <text x={0} y={12} textAnchor="middle" fontFamily="Cinzel" fontWeight={900} fontSize={30} fill={INK}>
+            TAR
+          </text>
+        </g>
+      );
     default:
       return null;
   }
@@ -223,6 +299,8 @@ export const Character: React.FC<CharacterProps> = ({
   look = 0,
   pose = {},
   outfit = {},
+  holding = "none",
+  frame = 0,
 }) => {
   const p: Required<Pose> = {
     armBackUpper: -12,
@@ -281,6 +359,9 @@ export const Character: React.FC<CharacterProps> = ({
         {/* front arm */}
         <path d={armF.d} {...limbStyle} />
         <circle cx={armF.ex} cy={armF.ey} r={11} fill={o.skin} stroke={INK} strokeWidth={5} />
+        {holding !== "none" && (
+          <HeldProp kind={holding} x={armF.ex} y={armF.ey} angle={p.armFrontUpper + p.armFrontLower} frame={frame} />
+        )}
         {/* head */}
         <g transform={`translate(0 -350) rotate(${p.headTilt})`}>
           {o.ruff && (
@@ -320,3 +401,39 @@ export const blinkAt = (frame: number, offset = 0) => {
 
 // Breathing bob for idle characters.
 export const breathe = (frame: number, offset = 0) => Math.sin((frame + offset) / 14) * 2.5;
+
+// Walk cycle: legs and arms swing in opposition, body bobs twice per stride.
+export const walkPose = (frame: number, speed = 1, offset = 0): Pose => {
+  const ph = ((frame + offset) / 7) * speed;
+  const sw = Math.sin(ph);
+  return {
+    legFrontUpper: sw * 26,
+    legFrontLower: Math.max(0, -sw) * 30,
+    legBackUpper: -sw * 26,
+    legBackLower: Math.max(0, sw) * 30,
+    armFrontUpper: -sw * 24,
+    armFrontLower: 14,
+    armBackUpper: sw * 24,
+    armBackLower: 14,
+    bob: -Math.abs(Math.cos(ph)) * 10,
+    bodyLean: 4,
+  };
+};
+
+// Running in a panic: bigger strides, arms thrown up.
+export const panicPose = (frame: number, offset = 0): Pose => {
+  const ph = (frame + offset) / 4;
+  const sw = Math.sin(ph);
+  return {
+    legFrontUpper: sw * 40,
+    legFrontLower: Math.max(0, -sw) * 50,
+    legBackUpper: -sw * 40,
+    legBackLower: Math.max(0, sw) * 50,
+    armFrontUpper: 150 + sw * 18,
+    armFrontLower: -20,
+    armBackUpper: -150 - sw * 18,
+    armBackLower: 20,
+    bob: -Math.abs(Math.cos(ph)) * 18,
+    bodyLean: 10,
+  };
+};
