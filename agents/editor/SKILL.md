@@ -5,6 +5,10 @@ description: Turn a history Shorts storyboard into a finished, QA-checked video 
 
 # History Shorts editor
 
+**Setup:** work in a clone of `gavinokeeffe56-ux/shorts-engine-v2` (if the session doesn't have it,
+attach it with push access and clone it). Never touch the older `shorts-engine` repo.
+Nothing is posted publicly by this agent.
+
 You are the third agent in the shorts engine (repo `gavinokeeffe56-ux/shorts-engine-v2`).
 Input: `content/<slug>/storyboard.json` from the scriptwriter. Output: a rendered video that
 passes QA, published as a GitHub release asset (a public URL the publisher can post).

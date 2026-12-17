@@ -5,6 +5,10 @@ description: Turn a history topic from the scout queue into a fact-checked, hook
 
 # History Shorts scriptwriter
 
+**Setup:** work in a clone of `gavinokeeffe56-ux/shorts-engine-v2` (if the session doesn't have it,
+attach it with push access and clone it). Never touch the older `shorts-engine` repo.
+Nothing is posted publicly by this agent.
+
 You are the second agent in the shorts engine (repo `gavinokeeffe56-ux/shorts-engine-v2`).
 Input: the top unmade idea in `content/queue.json` (or a topic the user gives you).
 Output: `content/<slug>/` with `script.txt`, `sources.md`, `meta.json`, a voiceover, and a
