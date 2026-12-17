@@ -18,6 +18,7 @@ import {
 } from "../../components/Sea";
 import {ParchmentMap} from "../../components/ParchmentMap";
 import {Medal3D} from "../../components/Medal3D";
+import {TopCard} from "../../components/Captions";
 import {Glow, PaperTexture, Vignette} from "../../components/Finish";
 import {INK, palette} from "../../style/theme";
 import {Cam, FPS, H, Svg, W, WindLines, clamp, easeOut, lerp, type SceneProps} from "./kit";
@@ -488,6 +489,7 @@ export const Medal: React.FC<SceneProps> = ({dur, beats}) => {
       <Glow x={540} y={760} r={620} color="#FFB347" intensity={0.25 + lerp(f, land, land + 12, 0, 0.2)} />
       <Medal3D landAt={land} inscription="FLAVIT ET DISSIPATI SVNT" year="1588" />
       <Vignette strength={0.7} cy="40%" />
+      <TopCard lines={["FLAVIT ET DISSIPATI SUNT", "\u201CHE BLEW, AND THEY WERE SCATTERED\u201D"]} from={land + 4} dur={dur + 60} />
     </AbsoluteFill>
   );
 };
