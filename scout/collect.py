@@ -88,6 +88,18 @@ def video_meta(vid):
     return {k: d.get(k) for k in ("upload_date", "channel_follower_count", "like_count", "comment_count", "view_count", "duration", "description", "tags", "title", "channel", "channel_url")}
 
 
+def tiktok_tag(tag):
+    """Top posts of a TikTok hashtag page (used to discover accounts for the watchlist)."""
+    data = ytdlp(f"https://www.tiktok.com/tag/{tag}", ["--playlist-end", "40"])
+    rows = []
+    for e in (data or {}).get("entries") or []:
+        if not e:
+            continue
+        rows.append({"platform": "tiktok", "id": e.get("id"), "url": e.get("url") or e.get("webpage_url"), "title": e.get("title") or e.get("description"),
+                     "views": e.get("view_count") or 0, "channel": e.get("uploader") or e.get("channel"), "timestamp": e.get("timestamp"), "tag": tag})
+    return rows
+
+
 def tiktok_account(handle):
     data = ytdlp(f"https://www.tiktok.com/@{handle}", ["--playlist-end", "30"])
     if not data:
@@ -172,6 +184,16 @@ def main():
     for h in CFG.get("tiktok_watchlist", []):
         rows = tiktok_account(h)
         (tiktok.extend(rows) if rows else tiktok_errors.append(h))
+    tag_rows = []
+    for t in CFG.get("tiktok_tags", []):
+        rows = tiktok_tag(t)
+        print(f"tag #{t}: {len(rows)} posts")
+        tag_rows.extend(rows)
+    authors = {}
+    for r in tag_rows:
+        if r["channel"]:
+            authors.setdefault(r["channel"], []).append(r["views"])
+    discovered = sorted(((a, max(v), len(v)) for a, v in authors.items()), key=lambda x: -x[1])[:40]
     out = {
         "date": datetime.date.today().isoformat(),
         "niche": CFG["niche"],
@@ -179,6 +201,8 @@ def main():
         "youtube": sorted(videos.values(), key=lambda v: (v.get("virality") or 0, v.get("views") or 0), reverse=True),
         "tiktok": sorted(tiktok, key=lambda v: (v.get("outlier") or 0), reverse=True),
         "tiktok_unreachable": tiktok_errors,
+        "tiktok_tags": sorted(tag_rows, key=lambda v: v["views"], reverse=True),
+        "tiktok_discovered_accounts": [{"handle": a, "best_views": b, "posts_in_tags": n} for a, b, n in discovered],
     }
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
     path = os.path.join(ROOT, "data", f"{out['date']}.json")
