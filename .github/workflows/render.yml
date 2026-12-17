@@ -49,6 +49,7 @@ jobs:
       - name: Prepare voiceover
         id: vo
         run: |
+          mkdir -p public
           PROPS='{}'
           if [ -n "${{ inputs.audio_url }}" ]; then
             curl -fsSL -o public/vo_raw.mp3 "${{ inputs.audio_url }}"
