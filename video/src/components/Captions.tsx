@@ -32,11 +32,12 @@ export const Captions: React.FC<{tokens: CaptionToken[]; top?: number}> = ({toke
           WebkitTextStroke: "16px #0B0B0B",
           paintOrder: "stroke fill",
           textShadow: "0 10px 0 rgba(0,0,0,0.45)",
-          scale: interpolate(local, [0, 4], [0.82, 1], {
+          scale: interpolate(local, [0, tok.key ? 5 : 4], [tok.key ? 1.4 : 0.82, 1], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
             easing: Easing.bezier(0.2, 1.6, 0.4, 1),
           }),
+          rotate: tok.key ? `${interpolate(local, [0, 6], [-4, 0], {extrapolateLeft: "clamp", extrapolateRight: "clamp"})}deg` : "0deg",
           translate: interpolate(local, [0, 4], ["0px 18px", "0px 0px"], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",

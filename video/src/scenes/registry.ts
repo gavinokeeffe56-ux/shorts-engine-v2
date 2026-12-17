@@ -1,0 +1,14 @@
+// Every scene an episode can use, by name. Each episode's scenes live in their own
+// folder (scenes/<episode>/) and are added here with one import line; scenes are
+// reusable across episodes (a storyboard can use any name below).
+import type React from "react";
+import type {SceneProps} from "./armada/kit";
+import * as ArmadaA from "./armada/ScenesA";
+import * as ArmadaB from "./armada/ScenesB";
+
+const modules: Record<string, unknown>[] = [ArmadaA, ArmadaB];
+
+export const SCENES: Record<string, React.FC<SceneProps>> = Object.assign(
+  {},
+  ...modules.map((m) => Object.fromEntries(Object.entries(m).filter(([k, v]) => typeof v === "function" && /^[A-Z]/.test(k)))),
+);
