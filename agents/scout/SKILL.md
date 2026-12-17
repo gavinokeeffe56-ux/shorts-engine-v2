@@ -17,13 +17,15 @@ same subject with a fresher angle, or the same mechanism applied to a different 
 
 Use every source you have, cheapest first. Say in the output which ones you used.
 
-1. **Free collector (always).** Trigger the `Scout trends` workflow
+1. **Free collector (always, but narrow).** Trigger the `Scout trends` workflow
    (`gh api -X POST repos/gavinokeeffe56-ux/shorts-engine-v2/actions/workflows/scout.yml/dispatches -f ref=main`),
-   wait for it (about 5 to 10 minutes), `git pull`, and read the newest `scout/data/<date>.json`.
-   It holds YouTube Shorts from this month (views, subscribers, upload date, virality) and the
-   recent posts of every TikTok account in `scout/config.json` → `tiktok_watchlist`, each with
-   its outlier score (views ÷ that account's median).
-2. **Virlo, if connected** (check `get_credit_balance` first; report the cost before paid calls):
+   wait for it (about 3 minutes), `git pull`, and read the newest `scout/data/<date>.json`.
+   What it can and can't see (tested Dec 2026): it reads the recent posts of every TikTok account
+   in `scout/config.json` → `tiktok_watchlist`, each with an outlier score (views ÷ that account's
+   median). It **cannot** discover new accounts or read YouTube Shorts: from GitHub's servers
+   YouTube blocks per-video metadata and TikTok hashtag pages don't load. So it tracks accounts
+   you already know about; discovery comes from Virlo or vidIQ below.
+2. **Virlo: the main discovery source** (check `get_credit_balance` first; report the cost before paid calls):
    `get_content_trends` for formats, `get_trends_digest` for subjects, `search_keywords` with a
    one-sentence intent such as "Find short-form videos that tell one surprising history story in
    under 90 seconds, excluding politics, war footage and compilations". Rank by weighted virality.
@@ -31,6 +33,8 @@ Use every source you have, cheapest first. Say in the output which ones you used
    `vidiq_instagram_tiktok_outlier_search` with `query` = the niche, `audienceQuery` =
    `Culture/Region: English-speaking; Global: true; Demographics: 16-40, curious, casual history fans;`,
    and `vidiq_outliers` with `contentType: "short"`.
+   If neither Virlo nor vidIQ is available, say so plainly in the output and rank only what the
+   collector saw. Never invent trend evidence.
 4. **Grow the watchlist.** When a TikTok or YouTube history account shows up with two or more
    outliers, add its handle to `scout/config.json` (`tiktok_watchlist`) so the free collector
    tracks it from then on. Keep the list to about 30 accounts and drop ones that go quiet.
