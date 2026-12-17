@@ -17,7 +17,7 @@ from concurrent.futures import ThreadPoolExecutor
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(ROOT, "config.json")))
 MAX = int(sys.argv[sys.argv.index("--max-per-query") + 1]) if "--max-per-query" in sys.argv else 40
-SP = "CAMSBAgEEAk%3D"  # search filter: sort by views, uploaded this month, type Shorts
+SP = "CAMSAggE"  # search filter: sort by views, uploaded this month (Shorts are kept by duration)
 
 
 def ytdlp(url, extra=()):
@@ -51,6 +51,26 @@ def search(q):
     return rows
 
 
+def channel_shorts(channel_url, n=15):
+    """Recent Shorts of one channel, with full metadata, and each one's outlier vs the channel median."""
+    data = ytdlp(channel_url.rstrip("/") + "/shorts", ["--playlist-end", str(n)])
+    ids = [e["id"] for e in (data or {}).get("entries") or [] if e and e.get("id")]
+    with ThreadPoolExecutor(6) as ex:
+        metas = list(ex.map(video_meta, ids))
+    rows = []
+    for vid, m in zip(ids, metas):
+        if not m or not m.get("view_count"):
+            continue
+        rows.append({"platform": "youtube", "id": vid, "url": f"https://www.youtube.com/shorts/{vid}", "title": m.get("title"),
+                     "views": m["view_count"], "duration": m.get("duration"), "channel": m.get("channel"), "channel_url": channel_url,
+                     "subs": m.get("channel_follower_count"), "upload_date": m.get("upload_date"), "likes": m.get("like_count"),
+                     "comments": m.get("comment_count"), "tags": (m.get("tags") or [])[:12], "source": "watchlist"})
+    med = statistics.median([r["views"] for r in rows]) if rows else None
+    for r in rows:
+        r["outlier"] = round(r["views"] / med, 2) if med else None
+    return rows
+
+
 def video_meta(vid):
     """Full metadata for one Short: upload date, subscribers, likes, comments."""
     cmd = ["yt-dlp", "-J", "--skip-download", "--no-warnings", f"https://www.youtube.com/shorts/{vid}"]
@@ -61,7 +81,7 @@ def video_meta(vid):
         return None
     if not d:
         return None
-    return {k: d.get(k) for k in ("upload_date", "channel_follower_count", "like_count", "comment_count", "view_count", "duration", "description", "tags")}
+    return {k: d.get(k) for k in ("upload_date", "channel_follower_count", "like_count", "comment_count", "view_count", "duration", "description", "tags", "title", "channel", "channel_url")}
 
 
 def tiktok_account(handle):
@@ -95,7 +115,7 @@ def main():
     videos = {}
     for rows in results:
         for r in rows:
-            if r["duration"] and r["duration"] > 180:
+            if not r["duration"] or r["duration"] > 90:
                 continue
             videos.setdefault(r["id"], r)
     per_query = {}
@@ -125,6 +145,23 @@ def main():
             v["virality"] = round(math.log(v["views"] / v["subs"]) * math.log(v["subs"]), 1)
         if v["subs"]:
             v["outlier"] = round(v["views"] / max(1, v["subs"]), 2)  # views per subscriber
+    # watchlist channels (seeded from reference videos), each Short scored against its own channel
+    watch = list(CFG.get("youtube_watchlist", []))
+    with ThreadPoolExecutor(4) as ex:
+        for m in ex.map(video_meta, [u.split("/")[-1].split("v=")[-1] for u in CFG.get("youtube_seed_videos", [])]):
+            if m and m.get("channel_url") and m["channel_url"] not in watch:
+                watch.append(m["channel_url"])
+    print("youtube watchlist:", watch)
+    watch_rows = []
+    for ch in watch:
+        watch_rows.extend(channel_shorts(ch))
+    for r in watch_rows:
+        if r.get("upload_date") and len(r["upload_date"]) == 8:
+            up = datetime.datetime.strptime(r["upload_date"], "%Y%m%d").date()
+            r["upload_date"] = up.isoformat()
+            r["views_per_day"] = round(r["views"] / max(1, (today - up).days))
+        if r.get("subs") and r["subs"] > 1 and r["views"] > r["subs"]:
+            r["virality"] = round(math.log(r["views"] / r["subs"]) * math.log(r["subs"]), 1)
     tiktok, tiktok_errors = [], []
     for h in CFG.get("tiktok_watchlist", []):
         rows = tiktok_account(h)
@@ -132,6 +169,7 @@ def main():
     out = {
         "date": datetime.date.today().isoformat(),
         "niche": CFG["niche"],
+        "youtube_watchlist": sorted(watch_rows, key=lambda v: (v.get("outlier") or 0), reverse=True),
         "youtube": sorted(videos.values(), key=lambda v: (v.get("virality") or 0, v.get("views") or 0), reverse=True),
         "tiktok": sorted(tiktok, key=lambda v: (v.get("outlier") or 0), reverse=True),
         "tiktok_unreachable": tiktok_errors,
@@ -141,6 +179,9 @@ def main():
     json.dump(out, open(path, "w"), indent=1)
     for v in out["youtube"][:20]:
         print(f"{v.get('virality') or '-':>6} {v['views']:>11,} {str(v.get('subs')):>9} {v.get('upload_date') or '':<10} {(v['channel'] or '')[:20]:<20} {(v['title'] or '')[:60]}")
+    print("-- watchlist outliers")
+    for v in out["youtube_watchlist"][:15]:
+        print(f"{v.get('outlier')}x {v['views']:>11,} {v.get('upload_date') or '':<10} {(v['channel'] or '')[:20]:<20} {(v['title'] or '')[:60]}")
     print(f"tiktok rows: {len(tiktok)}; unreachable: {tiktok_errors}")
     print("wrote", path)
 
