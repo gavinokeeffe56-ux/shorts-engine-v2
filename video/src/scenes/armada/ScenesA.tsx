@@ -252,14 +252,14 @@ export const MapPlan: React.FC<SceneProps> = ({dur, beats}) => {
   const progress = interpolate(f, [4, flanders], [0, 1], {...clamp, easing: easeOut});
   return (
     <AbsoluteFill style={{background: palette.parchment}}>
-      <Cam dur={dur} from={1} to={1.45} origin="58% 40%">
+      <Cam dur={dur} from={1} to={1.28} origin="50% 38%">
         <ParchmentMap
           width={W}
           height={H}
           frame={f}
           bounds={[
-            [-10, 42.8],
-            [6.2, 56],
+            [-9.2, 42.8],
+            [8.2, 56],
           ]}
           route={[
             [-8.4, 43.4],
@@ -277,11 +277,11 @@ export const MapPlan: React.FC<SceneProps> = ({dur, beats}) => {
             {text: "ENGLAND", at: [-1.7, 52.7]},
             {text: "FRANCE", at: [2.4, 47.6]},
             {text: "SPAIN", at: [-5, 43.3]},
-            {text: "FLANDERS", at: [3.7, 51.8], size: 34},
+            {text: "FLANDERS", at: [4.1, 51.75], size: 34},
             {text: "Channel", at: [-2.6, 49.75], size: 36, italic: true},
           ]}
-          icons={[{at: [3.4, 50.45], kind: "army", t: interpolate(f, [flanders, flanders + 8], [0, 1], clamp)}]}
-          arrows={[{from: [2.9, 50.85], to: [0.6, 51.5], progress: interpolate(f, [invade, invade + 12], [0, 1], {...clamp, easing: easeOut}), bend: -0.35}]}
+          icons={[{at: [3.7, 50.3], kind: "army", t: interpolate(f, [flanders, flanders + 8], [0, 1], clamp)}]}
+          arrows={[{from: [3.2, 50.75], to: [0.7, 51.45], progress: interpolate(f, [invade, invade + 12], [0, 1], {...clamp, easing: easeOut}), bend: -0.35}]}
         />
       </Cam>
       <PaperTexture opacity={0.22} seed={7} />
