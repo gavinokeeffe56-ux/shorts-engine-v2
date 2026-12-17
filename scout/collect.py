@@ -17,6 +17,7 @@ from concurrent.futures import ThreadPoolExecutor
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(ROOT, "config.json")))
 MAX = int(sys.argv[sys.argv.index("--max-per-query") + 1]) if "--max-per-query" in sys.argv else 40
+META_ERRORS = []
 SP = "CAMSAggE"  # search filter: sort by views, uploaded this month (Shorts are kept by duration)
 
 
@@ -77,7 +78,10 @@ def video_meta(vid):
     try:
         out = subprocess.run(cmd, capture_output=True, text=True, timeout=90)
         d = json.loads(out.stdout) if out.stdout.strip() else None
-    except Exception:  # noqa: BLE001
+        if not d:
+            META_ERRORS.append(out.stderr.strip()[-200:])
+    except Exception as e:  # noqa: BLE001
+        META_ERRORS.append(str(e)[:200])
         return None
     if not d:
         return None
@@ -115,13 +119,15 @@ def main():
     videos = {}
     for rows in results:
         for r in rows:
-            if not r["duration"] or r["duration"] > 90:
+            if r["duration"] and r["duration"] > 90:
                 continue
             videos.setdefault(r["id"], r)
     per_query = {}
     for rows in results:
         for r in rows:
             per_query[r["query"]] = per_query.get(r["query"], 0) + 1
+    sample = next(iter(results[0]), None) if results and results[0] else None
+    print("sample search entry:", json.dumps(sample)[:400] if sample else None)
     print(f"{len(videos)} shorts across {len(CFG['queries'])} queries; per query: {per_query}")
     # full metadata for the strongest candidates only (keeps the run short and polite)
     cand = sorted(videos.values(), key=lambda v: v["views"] or 0, reverse=True)[:150]
@@ -182,6 +188,7 @@ def main():
     print("-- watchlist outliers")
     for v in out["youtube_watchlist"][:15]:
         print(f"{v.get('outlier')}x {v['views']:>11,} {v.get('upload_date') or '':<10} {(v['channel'] or '')[:20]:<20} {(v['title'] or '')[:60]}")
+    print(f"metadata failures: {len(META_ERRORS)}; first: {META_ERRORS[:2]}")
     print(f"tiktok rows: {len(tiktok)}; unreachable: {tiktok_errors}")
     print("wrote", path)
 
