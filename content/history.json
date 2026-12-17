@@ -33,7 +33,7 @@
     {
       "slug": "mansa-musa",
       "date": "2026-12-17",
-      "title": "Gold got cheap in Cairo. The cause was one visitor",
+      "title": "Gold got cheap in Cairo for about 12 years. The cause was one visitor",
       "format": "hidden-reason",
       "style": {
         "grade": "vivid",
@@ -48,10 +48,18 @@
       "era": "medieval",
       "region": "Africa",
       "setting": "Sahara caravan, Mali court, Cairo market by day, dusk ending",
-      "status": "planned",
-      "video_url": null,
-      "posts": [],
-      "stats_72h": null
+      "status": "scheduled",
+      "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-50133264503/mansa-musa-v1.mp4",
+      "posts": [
+        {
+          "network": "tiktok",
+          "metricool_id": 473365297,
+          "scheduled": "2026-12-18T18:00:00-08:00",
+          "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6027008422837402111"
+        }
+      ],
+      "stats_72h": null,
+      "networks_note": "TikTok only: the brand's connected YouTube channel is the excluded one; no Instagram connected."
     }
   ]
 }

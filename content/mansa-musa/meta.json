@@ -21,5 +21,26 @@
   "Why was gold cheap in medieval Cairo?": "spec 3, gap 4, stakes 3, clear 5, picture 3 = 18"
  },
  "word_count": 186,
- "est_seconds": 66.5
+ "est_seconds": 66.5,
+ "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-50133264503/mansa-musa-v1.mp4",
+ "render_run": 50133264503,
+ "duration": 68.7,
+ "qa": {
+  "pass": true,
+  "fails": [],
+  "notes": [
+   "duration 68.70s",
+   "loudness -13.9 LUFS",
+   "true peak -1.5 dBTP",
+   "black stretches: none",
+   "frozen picture at: none",
+   "caption words starting inside pauses: none"
+  ],
+  "contact_sheet": "checked by eye: pass"
+ },
+ "credits": {
+  "higgsfield": 14.33,
+  "vidiq": 0,
+  "virlo": 0
+ }
 }
