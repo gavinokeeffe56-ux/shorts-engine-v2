@@ -62,7 +62,7 @@ const FleetShot: React.FC = () => {
         {/* lantern glow on the hero ship */}
         <Glow x={360} y={1360} r={140} color="#F6C15E" intensity={0.55} />
       </AbsoluteFill>
-      <TopCard lines={["1588", "THE SPANISH ARMADA"]} from={10} dur={80} />
+      <TopCard lines={["1588", "THE SPANISH ARMADA"]} from={10} dur={105} />
     </AbsoluteFill>
   );
 };
@@ -70,7 +70,7 @@ const FleetShot: React.FC = () => {
 // ---------- Shot 2: the route on the map ----------
 const MapShot: React.FC = () => {
   const f = useCurrentFrame();
-  const progress = interpolate(f, [4, 44], [0, 1], {...clamp, easing: Easing.bezier(0.45, 0, 0.55, 1)});
+  const progress = interpolate(f, [3, 34], [0, 1], {...clamp, easing: Easing.bezier(0.45, 0, 0.55, 1)});
   return (
     <AbsoluteFill style={{background: palette.parchment}}>
       <AbsoluteFill
@@ -144,7 +144,7 @@ const FireShot: React.FC = () => {
 // ---------- Shot 4: the admiral's cabin, storm outside ----------
 const CabinShot: React.FC = () => {
   const f = useCurrentFrame();
-  const strike = 18; // lightning on "WEATHER"
+  const strike = 15; // lightning on "WEATHER"
   const flash = interpolate(f, [strike, strike + 2, strike + 5, strike + 8, strike + 14], [0, 1, 0.2, 0.7, 0], clamp);
   const shocked = f >= strike;
   const swing = Math.sin(f / 9) * (shocked ? 9 : 4);
@@ -213,36 +213,37 @@ const CabinShot: React.FC = () => {
   );
 };
 
-// Approximate word timing for Harrison's take, sped up 8%.
+// Word timing measured from Harrison's take (sped up 8%), in seconds of video time.
+// In production these come from whisper.cpp word timestamps.
 const AUDIO_OFFSET = 0.25;
 const words: CaptionToken[] = [
-  ["IN", 0.0, 0.2],
-  ["1588,", 0.2, 1.05, true],
-  ["THE BIGGEST", 1.05, 1.55],
-  ["FLEET", 1.55, 1.95, true],
-  ["EUROPE", 1.95, 2.4],
-  ["HAD EVER SEEN", 2.4, 3.1],
-  ["SAILED", 3.1, 3.5],
-  ["FOR ENGLAND.", 3.5, 4.4, true],
-  ["IT LOST", 4.4, 4.95],
-  ["TO EIGHT", 4.95, 5.4, true],
-  ["BURNING SHIPS...", 5.4, 6.6],
-  ["AND THE", 6.6, 7.2],
-  ["WEATHER.", 7.2, 8.6, true],
-].map(([text, s, e, key]) => ({text: text as string, start: (s as number) + AUDIO_OFFSET, end: (e as number) + AUDIO_OFFSET, key: Boolean(key)}));
+  ["IN", 0.3, 0.42],
+  ["1588,", 0.42, 1.8, true],
+  ["THE BIGGEST", 1.8, 2.46],
+  ["FLEET", 2.46, 2.68, true],
+  ["EUROPE", 2.68, 3.12],
+  ["HAD EVER SEEN", 3.12, 3.98],
+  ["SAILED", 3.98, 4.2],
+  ["FOR ENGLAND.", 4.2, 5.26, true],
+  ["IT LOST", 5.26, 5.82],
+  ["TO EIGHT", 5.82, 6.38, true],
+  ["BURNING SHIPS...", 6.38, 7.58],
+  ["AND THE", 7.58, 8.08],
+  ["WEATHER.", 8.08, 9.7, true],
+].map(([text, s, e, key]) => ({text: text as string, start: s as number, end: e as number, key: Boolean(key)}));
 
 export const StyleTest: React.FC<{audioSrc?: string; audioRate?: number}> = ({audioSrc, audioRate = 1}) => (
   <AbsoluteFill style={{background: "#000"}}>
-    <Shot from={0} dur={100} whip={false}>
+    <Shot from={0} dur={122} whip={false}>
       <FleetShot />
     </Shot>
-    <Shot from={93} dur={55}>
+    <Shot from={119} dur={42}>
       <MapShot />
     </Shot>
-    <Shot from={141} dur={72}>
+    <Shot from={158} dur={72}>
       <FireShot />
     </Shot>
-    <Shot from={206} dur={94}>
+    <Shot from={227} dur={73}>
       <CabinShot />
     </Shot>
     <Grain opacity={0.1} />
