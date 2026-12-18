@@ -35,17 +35,36 @@ await download(sb.voiceover.url, "public/vo_raw.mp3");
 // Optional voiceover.maxPause (seconds, after tempo): every pause longer than this is cut down to it
 // (from its middle), for takes where the narrator leaves long gaps between sentences.
 ffmpeg("-i", "public/vo_raw.mp3", "-filter:a", `atempo=${sb.voiceover.tempo ?? 1}`, "-ar", "48000", "public/vo_t.wav");
-let pauseCut = "";
+let voIn = "public/vo_t.wav";
 if (sb.voiceover.maxPause) {
   const max = sb.voiceover.maxPause;
+  const before = probe("public/vo_t.wav");
   const log = spawnSync("ffmpeg", ["-hide_banner", "-i", "public/vo_t.wav", "-af", `silencedetect=noise=-40dB:d=${max}`, "-f", "null", "-"], {encoding: "utf8"}).stderr;
   const starts = [...log.matchAll(/silence_start: ([\d.]+)/g)].map((m) => parseFloat(m[1]));
   const ends = [...log.matchAll(/silence_end: ([\d.]+)/g)].map((m) => parseFloat(m[1]));
-  const cuts = ends.map((e, i) => [starts[i] + max / 2, e - max / 2]).filter(([a, b]) => b - a > 0.02);
-  if (cuts.length) pauseCut = `aselect='not(${cuts.map(([a, b]) => `between(t,${a.toFixed(3)},${b.toFixed(3)})`).join("+")})',asetpts=N/SR/TB,`;
-  console.log(`pauses capped at ${max}s: ${cuts.length} cut, ${cuts.reduce((t, [a, b]) => t + b - a, 0).toFixed(2)}s removed`);
+  const cuts = ends.map((e, i) => [starts[i] + max / 2, e - max / 2]).filter(([x, y]) => y - x > 0.02);
+  if (cuts.length) {
+    // keep the audio between cuts: explicit trims joined with concat (no per-frame selection)
+    const keep = [];
+    let t = 0;
+    for (const [x, y] of cuts) {
+      keep.push([t, x]);
+      t = y;
+    }
+    keep.push([t, before + 1]);
+    const n = keep.length;
+    const graph =
+      `[0:a]asplit=${n}${keep.map((_, i) => `[s${i}]`).join("")};` +
+      keep.map(([x, y], i) => `[s${i}]atrim=start=${x.toFixed(3)}:end=${y.toFixed(3)},asetpts=PTS-STARTPTS[k${i}]`).join(";") +
+      `;${keep.map((_, i) => `[k${i}]`).join("")}concat=n=${n}:v=0:a=1[out]`;
+    ffmpeg("-i", "public/vo_t.wav", "-filter_complex", graph, "-map", "[out]", "-ar", "48000", "public/vo_c.wav");
+    voIn = "public/vo_c.wav";
+  }
+  const after = probe(voIn);
+  console.log(`pauses capped at ${max}s: ${cuts.length} cut, ${before.toFixed(2)} s -> ${after.toFixed(2)} s`);
+  if (cuts.length && before - after < 0.5 * cuts.reduce((s2, [x, y]) => s2 + y - x, 0)) console.log("WARNING: pause cap removed less than expected");
 }
-ffmpeg("-i", "public/vo_t.wav", "-filter:a", `${pauseCut}loudnorm=I=-16:TP=-1.5:LRA=11`, "-ar", "48000", "public/vo.mp3");
+ffmpeg("-i", voIn, "-filter:a", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "48000", "public/vo.mp3");
 const voSeconds = probe("public/vo.mp3");
 console.log(`voiceover: ${voSeconds.toFixed(2)} s after tempo`);
 
