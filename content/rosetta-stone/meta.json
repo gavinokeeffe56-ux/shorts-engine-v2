@@ -21,5 +21,41 @@
   "A boy king's tax cut is why we can read hieroglyphs": "spec 4, gap 4, stakes 3, clear 3, picture 3 = 17 (spoils the twist)"
  },
  "word_count": 171,
- "est_seconds": 67
+ "est_seconds": 67,
+ "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-50375432367/rosetta-stone-v4.mp4",
+ "render_run": 50375432367,
+ "duration": 67.8,
+ "qa": {
+  "pass": true,
+  "fails": [],
+  "notes": [
+   "duration 67.80s",
+   "loudness -14.1 LUFS",
+   "true peak -1.5 dBTP",
+   "black stretches: none",
+   "frozen picture at: none",
+   "caption words starting inside pauses: none"
+  ],
+  "contact_sheet": "checked by eye: pass"
+ },
+ "renders": {
+  "v1": "73.0 s, QA pass, too long (185 words)",
+  "v2": "74.3 s, QA pass, slower voice take with ~0.7 s pauses",
+  "v3": "run failed: cached whisper.cpp crashed (SIGILL) on runner CPU; engine now rebuilds it",
+  "v3b": "75.3 s: pause cap (aselect) had no effect on the runner",
+  "v4": "67.8 s, QA pass, pause cap via atrim/concat; renders-branch push failed on a network error, release asset published"
+ },
+ "credits": {
+  "higgsfield": 6.75,
+  "vidiq": 0,
+  "virlo": 0
+ },
+ "posts": [
+  {
+   "network": "tiktok",
+   "metricool_id": 475056920,
+   "scheduled": "2026-12-19T18:00:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-3451866983872247654"
+  }
+ ]
 }

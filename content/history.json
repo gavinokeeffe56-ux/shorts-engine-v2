@@ -91,10 +91,18 @@
       "era": "early modern",
       "region": "Africa",
       "setting": "Nile delta fort at Rashid 1799, Alexandria quay 1801, London and Paris studies by candlelight, Memphis temple 196 BC, museum glass today",
-      "status": "planned",
-      "video_url": null,
-      "posts": [],
-      "stats_72h": null
+      "status": "scheduled",
+      "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-50375432367/rosetta-stone-v4.mp4",
+      "posts": [
+        {
+          "network": "tiktok",
+          "metricool_id": 475056920,
+          "scheduled": "2026-12-19T18:00:00-08:00",
+          "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-3451866983872247654"
+        }
+      ],
+      "stats_72h": null,
+      "networks_note": "TikTok only: the brand's connected YouTube channel is the excluded one; no Instagram connected."
     }
   ]
 }
