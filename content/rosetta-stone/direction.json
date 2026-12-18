@@ -1,0 +1,24 @@
+{
+  "slug": "rosetta-stone",
+  "idea": "A broken slab found by French soldiers rebuilding a fort near Rashid in 1799 let Champollion read hieroglyphs in 1822, after about 1,400 years of nobody reading them; the text that unlocked a civilisation is a priests' decree largely about honours and tax privileges",
+  "format": "one-object",
+  "style": {"grade": "sepia", "captions": "boxed", "transition": "cut", "cards": "stamp", "punch": 0.9},
+  "music": "dark_mystery",
+  "narrator": "Harrison",
+  "tone": "mysterious",
+  "era": "early modern",
+  "region": "Africa",
+  "setting": "Egypt's Nile delta in 1799: a crumbling mud-brick fort at Rashid in hot hazy afternoon light, soldiers in blue coats digging; a dusty ship's hold; then a candle-lit Paris study at night with papers everywhere; temple walls covered in hieroglyphs at dawn; ancient Memphis priests in white linen. Warm sepia, dust in the air, no open sea, no desert caravans.",
+  "reasons": {
+    "idea": "Explore: discovery data was thin again (Virlo not connected, vidIQ under its 10-credit floor, collector watches one account), so the highest-scoring queued idea that passes every variety rule; it has a clear turn (the key to a lost script is a tax-and-honours decree).",
+    "format": "Explore: one-object fits a single famous stone and differs from the last two (paradox, hidden-reason).",
+    "grade": "Explore: sepia suits an ancient artefact and dusty 1799 Egypt, and cannot repeat last episode's vivid.",
+    "captions": "Explore: boxed (dark plate) keeps captions legible over busy hieroglyph walls; first use.",
+    "transition": "Explore: hard cuts for a decoding race; whip and zoom were used in the last two.",
+    "cards": "Explore: stamp cards land the dates (1799, 1801, 1822, 196 BC); first use.",
+    "music": "dark_mystery from the library fits a code-breaking mystery and saves credits.",
+    "narrator": "Keep Harrison, the channel's main voice (episode 3).",
+    "setting": "Early-modern North Africa with a Paris night study breaks from the medieval Sahara and the night sea.",
+    "learning": "Fewer than 10 episodes have 72-hour stats, so no exploit/explore scoring yet."
+  }
+}

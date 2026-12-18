@@ -7,8 +7,10 @@ import * as ArmadaA from "./armada/ScenesA";
 import * as ArmadaB from "./armada/ScenesB";
 import * as MansaMusaA from "./mansa-musa/ScenesA";
 import * as MansaMusaB from "./mansa-musa/ScenesB";
+import * as RosettaA from "./rosetta-stone/ScenesA";
+import * as RosettaB from "./rosetta-stone/ScenesB";
 
-const modules: Record<string, unknown>[] = [ArmadaA, ArmadaB, MansaMusaA, MansaMusaB];
+const modules: Record<string, unknown>[] = [ArmadaA, ArmadaB, MansaMusaA, MansaMusaB, RosettaA, RosettaB];
 
 export const SCENES: Record<string, React.FC<SceneProps>> = Object.assign(
   {},

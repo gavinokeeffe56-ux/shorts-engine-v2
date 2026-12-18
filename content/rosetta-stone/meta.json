@@ -1,0 +1,25 @@
+{
+ "title": "This broken stone let us read hieroglyphs again",
+ "tiktok_title": "This broken slab unlocked a script nobody could read for 1,400 years",
+ "caption": "In 1799, soldiers rebuilding a fort in Egypt pulled a stone out of a wall. Cracking its hieroglyphs took 23 more years. #history #rosettastone #ancientegypt #hieroglyphs #egyptology",
+ "first_comment": "The stone weighs about 760 kilograms, and it's only part of a taller slab: its top and a bottom corner were never found. What do you think the missing top showed?",
+ "hook_options": [
+  "This broken slab unlocked a script nobody could read for about fourteen hundred years.",
+  "For fourteen hundred years, nobody on Earth could read this writing.",
+  "This rock was sitting in a wall. It turned out to be a dictionary for a lost language."
+ ],
+ "hook_scores": {
+  "This broken slab unlocked a language nobody had read for ~1,400 years": "spec 5, gap 5, stakes 4, clear 5, picture 5 = 24",
+  "For 1,400 years, nobody on Earth could read this writing": "spec 4, gap 5, stakes 4, clear 5, picture 4 = 22",
+  "This rock was sitting in a wall. It turned out to be a dictionary": "spec 3, gap 5, stakes 3, clear 4, picture 5 = 20 ('dictionary' is loose)",
+  "The key to ancient Egypt was found by soldiers fixing a fort": "spec 4, gap 4, stakes 3, clear 4, picture 4 = 19",
+  "The most famous rock in the world is a tax notice": "spec 3, gap 5, stakes 3, clear 4, picture 3 = 18 (spoils the twist)",
+  "In 1799, a demolition crew found the key to hieroglyphs": "spec 5, gap 3, stakes 3, clear 4, picture 4 = 19",
+  "One stone, three scripts, one race to read it": "spec 3, gap 3, stakes 3, clear 3, picture 4 = 16",
+  "Why could nobody read hieroglyphs for 1,400 years?": "spec 4, gap 4, stakes 3, clear 4, picture 3 = 18",
+  "France found it. Britain took it. A Frenchman cracked it.": "spec 4, gap 3, stakes 3, clear 3, picture 3 = 16",
+  "A boy king's tax cut is why we can read hieroglyphs": "spec 4, gap 4, stakes 3, clear 3, picture 3 = 17 (spoils the twist)"
+ },
+ "word_count": 185,
+ "est_seconds": 67.3
+}
