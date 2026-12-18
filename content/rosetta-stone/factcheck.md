@@ -12,3 +12,5 @@ Independent agent (had not seen the writing), 2026-12-18. Inputs: script.txt, so
 Notes kept for comment replies: "handed to the British" is accurate under article 16 of the capitulation of Alexandria but Menou protested; Champollion's 14 Sept 1822 breakthrough also used an Abu Simbel cartouche; Egypt has asked for the stone back since 2003 (not mentioned in the video).
 
 ## Round 2: all 10 changed lines PASS (including length trims). Overall verdict: PASS.
+
+## Round 3 (length trim to 171 words): 7 changed lines PASS; 1 FIX ("the French surrendered" read as France itself surrendering) -> "the French army surrendered", the checker's own wording, which it stated makes the whole script pass. Overall: PASS.

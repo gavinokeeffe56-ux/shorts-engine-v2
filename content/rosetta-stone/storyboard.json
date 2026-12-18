@@ -10,7 +10,7 @@
   "punch": 0.9
  },
  "voiceover": {
-  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261218_184837_bbb09ba1-33a4-4bbd-b19f-d67b19531757.mp3",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261218_191256_ca29809e-2005-4cfb-9841-97d54123833d.mp3",
   "voice": "Harrison",
   "tempo": 1.08
  },
@@ -20,7 +20,7 @@
   "endVolume": 0.38
  },
  "minSeconds": 61.5,
- "narration": "This broken slab unlocked a script nobody could read for about fourteen hundred years. In July seventeen ninety-nine, French soldiers were rebuilding a fort near Rashid, Egypt. Inside a crumbling wall, someone spotted a dark stone covered in writing. Three kinds of writing. Hieroglyphs at the top. Then demotic, everyday Egyptian script. Then Greek, which scholars could still read. So if all three said the same thing... the Greek was the key. But France never kept it. In eighteen-oh-one, the French in Egypt surrendered, and the stone was handed to the British. Then it became a race. In England, Thomas Young showed one ring of signs spelled a name: Ptolemy. In Paris, Jean-François Champollion went further. In September eighteen twenty-two, the story goes, he burst into his brother's office, shouted \"I've got it!\"... and collapsed. Hieroglyphs were readable again. So what does the stone actually say? It's a decree from Egyptian priests, honoring a boy king for tax cuts and gifts to the temples. And it orders copies carved in three scripts, so more people could read it. Two thousand years later... we finally could.",
+ "narration": "This broken slab unlocked a script nobody could read for about fourteen hundred years. In July seventeen ninety-nine, French soldiers were rebuilding a fort near Rashid, Egypt. Inside a crumbling wall sat a dark stone covered in writing. Three kinds of writing. Hieroglyphs at the top. Then demotic, everyday script. Then Greek, which scholars could still read. If all three said the same thing... Greek was the key. But France never kept it. In eighteen-oh-one, the French army surrendered, and the stone was handed to the British. Then it became a race. In England, Thomas Young showed one ring of signs spelled Ptolemy. In Paris, Jean-François Champollion went further. In September eighteen twenty-two, he reportedly burst into his brother's office, shouted \"I've got it!\"... and collapsed. Hieroglyphs were readable again. So what does it say? A decree from Egyptian priests, honoring a boy king for tax cuts and temple gifts. And it orders copies carved in three scripts, so more people could read it. Two thousand years later... we finally could.",
  "captionMap": [
   {
    "phrase": "fourteen hundred",
@@ -118,9 +118,9 @@
   },
   {
    "scene": "GreekKey",
-   "at": "So if",
+   "at": "If all",
    "beats": {
-    "key": "the Greek"
+    "key": "Greek was"
    }
   },
   {
@@ -182,7 +182,7 @@
   },
   {
    "scene": "PriestsDecree",
-   "at": "It's a decree",
+   "at": "A decree",
    "card": [
     "196 BC",
     "PRIESTS' DECREE"
@@ -240,7 +240,7 @@
   },
   {
    "id": "impact",
-   "at": "the Greek was",
+   "at": "Greek was",
    "offset": 0.2,
    "volume": 0.4
   },

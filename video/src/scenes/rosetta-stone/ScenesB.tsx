@@ -117,7 +117,7 @@ export const ChampollionStudy: React.FC<SceneProps> = ({dur}) => {
 // ---------- 13. He runs through the hallway with his papers ----------
 export const BurstIn: React.FC<SceneProps> = ({dur}) => {
   const f = useCurrentFrame();
-  const x = lerp(f, 0, dur, -80, 760);
+  const x = lerp(f, 0, dur, 160, 820);
   return (
     <AbsoluteFill style={{background: "#3A2A20"}}>
       <Cam dur={dur} from={1.04} to={1.04} dx={-60} shake={3}>
