@@ -6,7 +6,7 @@
 //
 // usage: node engine/prepare.mjs <episode id>   (reads ../content/<id>/storyboard.json)
 
-import {execFileSync} from "node:child_process";
+import {execFileSync, spawnSync} from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -32,7 +32,20 @@ const probe = (file) =>
 
 // 1. voiceover
 await download(sb.voiceover.url, "public/vo_raw.mp3");
-ffmpeg("-i", "public/vo_raw.mp3", "-filter:a", `atempo=${sb.voiceover.tempo ?? 1},loudnorm=I=-16:TP=-1.5:LRA=11`, "-ar", "48000", "public/vo.mp3");
+// Optional voiceover.maxPause (seconds, after tempo): every pause longer than this is cut down to it
+// (from its middle), for takes where the narrator leaves long gaps between sentences.
+ffmpeg("-i", "public/vo_raw.mp3", "-filter:a", `atempo=${sb.voiceover.tempo ?? 1}`, "-ar", "48000", "public/vo_t.wav");
+let pauseCut = "";
+if (sb.voiceover.maxPause) {
+  const max = sb.voiceover.maxPause;
+  const log = spawnSync("ffmpeg", ["-hide_banner", "-i", "public/vo_t.wav", "-af", `silencedetect=noise=-40dB:d=${max}`, "-f", "null", "-"], {encoding: "utf8"}).stderr;
+  const starts = [...log.matchAll(/silence_start: ([\d.]+)/g)].map((m) => parseFloat(m[1]));
+  const ends = [...log.matchAll(/silence_end: ([\d.]+)/g)].map((m) => parseFloat(m[1]));
+  const cuts = ends.map((e, i) => [starts[i] + max / 2, e - max / 2]).filter(([a, b]) => b - a > 0.02);
+  if (cuts.length) pauseCut = `aselect='not(${cuts.map(([a, b]) => `between(t,${a.toFixed(3)},${b.toFixed(3)})`).join("+")})',asetpts=N/SR/TB,`;
+  console.log(`pauses capped at ${max}s: ${cuts.length} cut, ${cuts.reduce((t, [a, b]) => t + b - a, 0).toFixed(2)}s removed`);
+}
+ffmpeg("-i", "public/vo_t.wav", "-filter:a", `${pauseCut}loudnorm=I=-16:TP=-1.5:LRA=11`, "-ar", "48000", "public/vo.mp3");
 const voSeconds = probe("public/vo.mp3");
 console.log(`voiceover: ${voSeconds.toFixed(2)} s after tempo`);
 

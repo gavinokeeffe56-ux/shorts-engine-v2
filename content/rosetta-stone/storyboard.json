@@ -12,7 +12,8 @@
  "voiceover": {
   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261218_191256_ca29809e-2005-4cfb-9841-97d54123833d.mp3",
   "voice": "Harrison",
-  "tempo": 1.08
+  "tempo": 1.08,
+  "maxPause": 0.32
  },
  "music": {
   "track": "dark_mystery",
