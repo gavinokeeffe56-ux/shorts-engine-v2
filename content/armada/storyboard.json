@@ -1,0 +1,357 @@
+{
+ "id": "armada",
+ "title": "The Spanish Armada lost to 8 burning ships and the weather",
+ "voiceover": {
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_031627_de7f871a-cee4-4787-9c5a-ce7b274c3c1d.mp3",
+  "voice": "Harrison",
+  "tempo": 1.08
+ },
+ "music": {
+  "track": "epic_naval",
+  "volume": 0.16,
+  "endVolume": 0.38
+ },
+ "minSeconds": 61.5,
+ "narration": "In fifteen eighty-eight, the biggest fleet Europe had ever seen sailed for England. It lost to eight burning ships... and the weather. One hundred and thirty ships. Nearly thirty thousand men. The plan was simple: sail up the Channel, pick up an army waiting in Flanders, and invade. But the army wasn't ready. So the Armada dropped anchor off Calais... and waited. In the middle of the night, the English packed eight old ships with tar and gunpowder, set them on fire, and let the wind and tide carry them in. Not one Spanish ship actually caught fire. Didn't matter. Panic did the job. Captains cut their anchor cables and fled into the dark. By dawn, the great crescent was gone, and the English guns were waiting. Then the wind turned. The only way home was the long way, around Scotland and Ireland, straight into the storms. Up to twenty-four ships were wrecked on Ireland's coast alone. A medal struck that year says it all. He blew... and they were scattered.",
+ "captionMap": [
+  {
+   "phrase": "fifteen eighty-eight,",
+   "text": "1588,"
+  },
+  {
+   "phrase": "eight burning",
+   "text": "8 BURNING"
+  },
+  {
+   "phrase": "One hundred and thirty",
+   "text": "130"
+  },
+  {
+   "phrase": "thirty thousand",
+   "text": "30,000"
+  },
+  {
+   "phrase": "eight old",
+   "text": "8 OLD"
+  },
+  {
+   "phrase": "twenty-four",
+   "text": "24"
+  }
+ ],
+ "keywords": [
+  "1588,",
+  "england.",
+  "8 burning",
+  "weather.",
+  "130",
+  "30,000",
+  "flanders,",
+  "invade.",
+  "ready.",
+  "calais...",
+  "waited.",
+  "night,",
+  "8 old",
+  "fire,",
+  "fire.",
+  "panic",
+  "dark.",
+  "guns",
+  "turned.",
+  "storms.",
+  "24",
+  "medal",
+  "blew...",
+  "scattered."
+ ],
+ "shots": [
+  {
+   "scene": "FleetIntro",
+   "at": "In fifteen",
+   "card": [
+    "1588",
+    "THE SPANISH ARMADA"
+   ]
+  },
+  {
+   "scene": "FireTeaser",
+   "at": "It lost",
+   "whip": true
+  },
+  {
+   "scene": "StormCabin",
+   "at": "and the weather",
+   "whip": true
+  },
+  {
+   "scene": "ShipCounter",
+   "at": "One hundred",
+   "card": [
+    "130 SHIPS",
+    "THE ARMADA"
+   ]
+  },
+  {
+   "scene": "Crowd",
+   "at": "Nearly thirty",
+   "card": [
+    "~30,000",
+    "SOLDIERS AND SAILORS"
+   ]
+  },
+  {
+   "scene": "MapPlan",
+   "at": "The plan",
+   "beats": {
+    "channel": "sail up",
+    "flanders": "pick up",
+    "invade": "and invade"
+   }
+  },
+  {
+   "scene": "ParmaNotReady",
+   "at": "But the",
+   "card": [
+    "THE ARMY IN FLANDERS",
+    "NOT READY"
+   ]
+  },
+  {
+   "scene": "AnchorDrop",
+   "at": "So the",
+   "beats": {
+    "anchor": "dropped anchor"
+   }
+  },
+  {
+   "scene": "Waiting",
+   "at": "and waited"
+  },
+  {
+   "scene": "EnglishLoad",
+   "at": "In the middle",
+   "card": [
+    "8 OLD SHIPS",
+    "TAR + GUNPOWDER"
+   ],
+   "beats": {
+    "packed": "packed"
+   }
+  },
+  {
+   "scene": "Ignite",
+   "at": "set them",
+   "beats": {
+    "fire": "on fire",
+    "wind": "let the wind"
+   }
+  },
+  {
+   "scene": "ZeroBurned",
+   "at": "Not one",
+   "card": [
+    "0",
+    "SPANISH SHIPS BURNED"
+   ]
+  },
+  {
+   "scene": "Panic",
+   "at": "Didn't matter",
+   "beats": {
+    "panic": "Panic"
+   }
+  },
+  {
+   "scene": "AxeCut",
+   "at": "Captains cut",
+   "beats": {
+    "cut": "cut their",
+    "fled": "and fled"
+   }
+  },
+  {
+   "scene": "DawnGuns",
+   "at": "By dawn",
+   "card": [
+    "BATTLE OF GRAVELINES"
+   ],
+   "beats": {
+    "guns": "guns"
+   }
+  },
+  {
+   "scene": "WindTurns",
+   "at": "Then the wind"
+  },
+  {
+   "scene": "MapHome",
+   "at": "The only way"
+  },
+  {
+   "scene": "Storm",
+   "at": "straight into",
+   "beats": {
+    "storms": "storms"
+   }
+  },
+  {
+   "scene": "Wreck",
+   "at": "Up to",
+   "card": [
+    "UP TO 24 SHIPS",
+    "WRECKED ON IRELAND'S COAST"
+   ]
+  },
+  {
+   "scene": "Medal",
+   "at": "A medal",
+   "beats": {
+    "blew": "He blew"
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "id": "waves",
+   "at": "In fifteen",
+   "volume": 0.3
+  },
+  {
+   "id": "impact",
+   "at": "fifteen",
+   "volume": 0.45
+  },
+  {
+   "id": "whoosh",
+   "at": "It lost",
+   "offset": -0.15,
+   "volume": 0.3
+  },
+  {
+   "id": "ignite",
+   "at": "burning",
+   "volume": 0.55
+  },
+  {
+   "id": "thunder",
+   "at": "weather",
+   "volume": 0.75
+  },
+  {
+   "id": "whoosh",
+   "at": "One hundred",
+   "offset": -0.15,
+   "volume": 0.3
+  },
+  {
+   "id": "impact",
+   "at": "and invade",
+   "offset": 0.2,
+   "volume": 0.45
+  },
+  {
+   "id": "whoosh",
+   "at": "But the",
+   "offset": -0.15,
+   "volume": 0.3
+  },
+  {
+   "id": "impact",
+   "at": "dropped anchor",
+   "offset": 0.45,
+   "volume": 0.4
+  },
+  {
+   "id": "waves",
+   "at": "dropped anchor",
+   "volume": 0.3
+  },
+  {
+   "id": "fire_loop",
+   "at": "set them",
+   "volume": 0.35
+  },
+  {
+   "id": "ignite",
+   "at": "on fire",
+   "volume": 0.55
+  },
+  {
+   "id": "wind",
+   "at": "let the wind",
+   "volume": 0.3
+  },
+  {
+   "id": "impact",
+   "at": "Not one",
+   "volume": 0.4
+  },
+  {
+   "id": "whoosh",
+   "at": "Panic",
+   "offset": -0.15,
+   "volume": 0.3
+  },
+  {
+   "id": "rope_chop",
+   "at": "cut their",
+   "offset": 0.05,
+   "volume": 0.75
+  },
+  {
+   "id": "whoosh",
+   "at": "and fled",
+   "volume": 0.3
+  },
+  {
+   "id": "cannon",
+   "at": "guns",
+   "volume": 0.7
+  },
+  {
+   "id": "cannon",
+   "at": "guns",
+   "offset": 0.55,
+   "volume": 0.5
+  },
+  {
+   "id": "wind",
+   "at": "wind turned",
+   "volume": 0.55
+  },
+  {
+   "id": "thunder",
+   "at": "storms",
+   "volume": 0.75
+  },
+  {
+   "id": "waves",
+   "at": "storms",
+   "volume": 0.35
+  },
+  {
+   "id": "impact",
+   "at": "wrecked",
+   "volume": 0.55
+  },
+  {
+   "id": "impact",
+   "at": "A medal",
+   "volume": 0.35
+  },
+  {
+   "id": "wind",
+   "at": "He blew",
+   "volume": 0.6
+  }
+ ],
+ "format": "paradox",
+ "style": {
+  "grade": "classic",
+  "captions": "pop",
+  "transition": "whip",
+  "cards": "gold",
+  "punch": 1
+ }
+}

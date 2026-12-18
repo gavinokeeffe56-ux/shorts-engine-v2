@@ -1,0 +1,41 @@
+{
+  "niche": "History explained in short animated stories: surprising turning points, battles, empires, inventions and weird historical facts, told in 60 seconds.",
+  "queries": [
+    "history shorts",
+    "history facts",
+    "weird history",
+    "history explained",
+    "animated history",
+    "medieval history",
+    "ancient rome",
+    "ancient egypt",
+    "world war 2 history",
+    "naval history",
+    "history you didn't learn in school",
+    "why did history",
+    "how did people in the past",
+    "historical mystery",
+    "empire collapse",
+    "famous battle explained",
+    "history of inventions",
+    "pirate history"
+  ],
+  "tiktok_watchlist": [
+    "historyhit"
+  ],
+  "exclude_topics": [
+    "current politics",
+    "elections",
+    "religious controversy",
+    "graphic violence",
+    "conspiracy theories"
+  ],
+  "youtube_seed_videos": [
+    "https://www.youtube.com/shorts/PL-Yro2meY4",
+    "https://www.youtube.com/shorts/t62JpTmUGNs",
+    "https://www.youtube.com/shorts/HDYkNKZmqLI",
+    "https://www.youtube.com/watch?v=ecnCTOzIivE"
+  ],
+  "youtube_watchlist": [],
+  "tiktok_tags": []
+}

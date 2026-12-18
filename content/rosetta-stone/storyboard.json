@@ -1,0 +1,314 @@
+{
+ "id": "rosetta-stone",
+ "title": "This broken stone let us read hieroglyphs again",
+ "format": "one-object",
+ "style": {
+  "grade": "sepia",
+  "captions": "boxed",
+  "transition": "cut",
+  "cards": "stamp",
+  "punch": 0.9
+ },
+ "voiceover": {
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261218_191256_ca29809e-2005-4cfb-9841-97d54123833d.mp3",
+  "voice": "Harrison",
+  "tempo": 1.08,
+  "maxPause": 0.22
+ },
+ "music": {
+  "track": "dark_mystery",
+  "volume": 0.16,
+  "endVolume": 0.38
+ },
+ "minSeconds": 61.5,
+ "narration": "This broken slab unlocked a script nobody could read for about fourteen hundred years. In July seventeen ninety-nine, French soldiers were rebuilding a fort near Rashid, Egypt. Inside a crumbling wall sat a dark stone covered in writing. Three kinds of writing. Hieroglyphs at the top. Then demotic, everyday script. Then Greek, which scholars could still read. If all three said the same thing... Greek was the key. But France never kept it. In eighteen-oh-one, the French army surrendered, and the stone was handed to the British. Then it became a race. In England, Thomas Young showed one ring of signs spelled Ptolemy. In Paris, Jean-François Champollion went further. In September eighteen twenty-two, he reportedly burst into his brother's office, shouted \"I've got it!\"... and collapsed. Hieroglyphs were readable again. So what does it say? A decree from Egyptian priests, honoring a boy king for tax cuts and temple gifts. And it orders copies carved in three scripts, so more people could read it. Two thousand years later... we finally could.",
+ "captionMap": [
+  {
+   "phrase": "fourteen hundred",
+   "text": "1,400"
+  },
+  {
+   "phrase": "seventeen ninety-nine,",
+   "text": "1799,"
+  },
+  {
+   "phrase": "eighteen-oh-one,",
+   "text": "1801,"
+  },
+  {
+   "phrase": "eighteen twenty-two,",
+   "text": "1822,"
+  },
+  {
+   "phrase": "Two thousand",
+   "text": "2,000"
+  }
+ ],
+ "keywords": [
+  "slab",
+  "script",
+  "1,400",
+  "1799,",
+  "rashid,",
+  "wall,",
+  "three",
+  "hieroglyphs",
+  "demotic,",
+  "greek,",
+  "key.",
+  "france",
+  "1801,",
+  "british.",
+  "race.",
+  "ptolemy.",
+  "champollion",
+  "1822,",
+  "collapsed.",
+  "decree",
+  "boy",
+  "tax",
+  "three",
+  "2,000",
+  "could."
+ ],
+ "shots": [
+  {
+   "scene": "StoneReveal",
+   "at": "This broken",
+   "card": [
+    "1,400 YEARS",
+    "UNREAD"
+   ]
+  },
+  {
+   "scene": "DeltaMap",
+   "at": "In July",
+   "card": [
+    "JULY 1799",
+    "RASHID, EGYPT"
+   ]
+  },
+  {
+   "scene": "FortRashid",
+   "at": "French soldiers"
+  },
+  {
+   "scene": "WallFind",
+   "at": "Inside a",
+   "beats": {
+    "spot": "dark stone"
+   }
+  },
+  {
+   "scene": "BandsHiero",
+   "at": "Three kinds",
+   "card": [
+    "3 SCRIPTS"
+   ],
+   "beats": {
+    "hiero": "Hieroglyphs at"
+   }
+  },
+  {
+   "scene": "BandsDemotic",
+   "at": "Then demotic"
+  },
+  {
+   "scene": "BandsGreek",
+   "at": "Then Greek"
+  },
+  {
+   "scene": "GreekKey",
+   "at": "If all",
+   "beats": {
+    "key": "Greek was"
+   }
+  },
+  {
+   "scene": "FrenchCrate",
+   "at": "But France"
+  },
+  {
+   "scene": "Handover",
+   "at": "In eighteen-oh-one",
+   "card": [
+    "1801",
+    "HANDED TO BRITAIN"
+   ],
+   "beats": {
+    "hand": "handed"
+   }
+  },
+  {
+   "scene": "RaceMap",
+   "at": "Then it became"
+  },
+  {
+   "scene": "YoungCartouche",
+   "at": "In England",
+   "card": [
+    "THOMAS YOUNG",
+    "ENGLAND"
+   ],
+   "beats": {
+    "name": "Ptolemy"
+   }
+  },
+  {
+   "scene": "ChampollionStudy",
+   "at": "In Paris"
+  },
+  {
+   "scene": "BurstIn",
+   "at": "In September",
+   "card": [
+    "SEPT 1822",
+    "PARIS"
+   ]
+  },
+  {
+   "scene": "Collapse",
+   "at": "shouted",
+   "beats": {
+    "fall": "collapsed"
+   }
+  },
+  {
+   "scene": "GlyphsWake",
+   "at": "Hieroglyphs were"
+  },
+  {
+   "scene": "StoneQuestion",
+   "at": "So what"
+  },
+  {
+   "scene": "PriestsDecree",
+   "at": "A decree",
+   "card": [
+    "196 BC",
+    "PRIESTS' DECREE"
+   ],
+   "beats": {
+    "tax": "tax cuts",
+    "gifts": "gifts"
+   }
+  },
+  {
+   "scene": "MasonsCopies",
+   "at": "And it orders",
+   "beats": {
+    "copies": "three scripts"
+   }
+  },
+  {
+   "scene": "FinalStone",
+   "at": "Two thousand",
+   "card": [
+    "2,000 YEARS LATER"
+   ],
+   "beats": {
+    "could": "finally"
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "id": "impact",
+   "at": "This broken",
+   "offset": 0.05,
+   "volume": 0.4
+  },
+  {
+   "id": "wind",
+   "at": "In July",
+   "volume": 0.35
+  },
+  {
+   "id": "rope_chop",
+   "at": "crumbling",
+   "volume": 0.35
+  },
+  {
+   "id": "impact",
+   "at": "dark stone",
+   "volume": 0.4
+  },
+  {
+   "id": "whoosh",
+   "at": "Three kinds",
+   "offset": -0.15,
+   "volume": 0.28
+  },
+  {
+   "id": "impact",
+   "at": "Greek was",
+   "offset": 0.2,
+   "volume": 0.4
+  },
+  {
+   "id": "whoosh",
+   "at": "But France",
+   "offset": -0.15,
+   "volume": 0.28
+  },
+  {
+   "id": "waves",
+   "at": "In eighteen-oh-one",
+   "volume": 0.3
+  },
+  {
+   "id": "impact",
+   "at": "handed",
+   "volume": 0.35
+  },
+  {
+   "id": "whoosh",
+   "at": "Then it became",
+   "offset": -0.15,
+   "volume": 0.3
+  },
+  {
+   "id": "ignite",
+   "at": "Ptolemy",
+   "volume": 0.3
+  },
+  {
+   "id": "fire_loop",
+   "at": "In Paris",
+   "volume": 0.18
+  },
+  {
+   "id": "whoosh",
+   "at": "In September",
+   "offset": -0.1,
+   "volume": 0.3
+  },
+  {
+   "id": "impact",
+   "at": "collapsed",
+   "offset": 0.15,
+   "volume": 0.45
+  },
+  {
+   "id": "ignite",
+   "at": "Hieroglyphs were",
+   "volume": 0.3
+  },
+  {
+   "id": "coins",
+   "at": "tax cuts",
+   "volume": 0.4
+  },
+  {
+   "id": "impact",
+   "at": "three scripts",
+   "volume": 0.3
+  },
+  {
+   "id": "impact",
+   "at": "we finally",
+   "offset": 0.3,
+   "volume": 0.4
+  }
+ ]
+}

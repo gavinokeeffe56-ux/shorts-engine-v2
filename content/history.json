@@ -1,0 +1,100 @@
+{
+  "episodes": [
+    {
+      "slug": "armada",
+      "date": "2026-12-17",
+      "title": "The Spanish Armada lost to 8 burning ships and the weather",
+      "format": "paradox",
+      "style": {
+        "grade": "classic",
+        "captions": "pop",
+        "transition": "whip",
+        "cards": "gold",
+        "punch": 1
+      },
+      "music": "epic_naval",
+      "narrator": "Harrison",
+      "tone": "dramatic",
+      "era": "early modern",
+      "region": "Europe",
+      "setting": "night sea, storms, parchment maps",
+      "status": "scheduled",
+      "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-49976868977/armada-v5.mp4",
+      "posts": [
+        {
+          "network": "tiktok",
+          "metricool_id": 473537187,
+          "scheduled": "2026-12-17T18:00:00-08:00",
+          "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6777569399453955784"
+        },
+        {
+          "network": "youtube",
+          "metricool_id": 473537187,
+          "scheduled": "2026-12-17T18:00:00-08:00",
+          "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6777569399453955784"
+        }
+      ],
+      "stats_72h": null
+    },
+    {
+      "slug": "mansa-musa",
+      "date": "2026-12-17",
+      "title": "Gold got cheap in Cairo for about 12 years. The cause was one visitor",
+      "format": "hidden-reason",
+      "style": {
+        "grade": "vivid",
+        "captions": "chunk",
+        "transition": "zoom",
+        "cards": "parchment",
+        "punch": 1.1
+      },
+      "music": "desert_caravan (new)",
+      "narrator": "Harrison",
+      "tone": "wry",
+      "era": "medieval",
+      "region": "Africa",
+      "setting": "Sahara caravan, Mali court, Cairo market by day, dusk ending",
+      "status": "scheduled",
+      "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-50133264503/mansa-musa-v1.mp4",
+      "posts": [
+        {
+          "network": "tiktok",
+          "metricool_id": 473535389,
+          "scheduled": "2026-12-18T18:00:00-08:00",
+          "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6027008422837402111"
+        },
+        {
+          "network": "youtube",
+          "metricool_id": 473535389,
+          "scheduled": "2026-12-18T18:00:00-08:00",
+          "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6027008422837402111"
+        }
+      ],
+      "stats_72h": null,
+      "networks_note": "TikTok and YouTube Shorts (owner approved the connected YouTube channel for this episode); no Instagram connected."
+    },
+    {
+      "slug": "rosetta-stone",
+      "date": "2026-12-18",
+      "title": "This broken stone let us read hieroglyphs again",
+      "format": "one-object",
+      "style": {
+        "grade": "sepia",
+        "captions": "boxed",
+        "transition": "cut",
+        "cards": "stamp",
+        "punch": 0.9
+      },
+      "music": "dark_mystery",
+      "narrator": "Harrison",
+      "tone": "mysterious",
+      "era": "early modern",
+      "region": "Africa",
+      "setting": "Nile delta fort at Rashid 1799, Alexandria quay 1801, London and Paris studies by candlelight, Memphis temple 196 BC, museum glass today",
+      "status": "planned",
+      "video_url": null,
+      "posts": [],
+      "stats_72h": null
+    }
+  ]
+}

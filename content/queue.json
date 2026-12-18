@@ -1,0 +1,107 @@
+{
+ "updated": "2026-12-18",
+ "sources_used": [
+  "collector"
+ ],
+ "sources_note": "Virlo is not connected in this environment and the vidIQ balance was 7 credits (rule: use only at 10+), so the only data source was the free collector, which tracks one TikTok account (historyhit) and saw no YouTube Shorts. Its outliers are single-account hints, not trends (no idea has two independent signals). Ideas below are evergreen picks; evidence is marked as such.",
+ "ideas": [
+  {
+   "slug": "hachiko-shibuya",
+   "topic": "Hachiko waited at Shibuya station for nearly ten years after his owner died in 1925",
+   "angle": "Unlikely hero: a dog who became a national symbol while still alive",
+   "hook_pattern": "'History's most loyal <X> was a <unexpected>.'",
+   "draft_hook": "For nearly ten years, a dog met a train that never brought his owner home.",
+   "score": 66,
+   "score_breakdown": {
+    "demand": 12,
+    "freshness": 5,
+    "story": 16,
+    "sourceable": 10,
+    "visual_fit": 9,
+    "evergreen": 10,
+    "safe": 4
+   },
+   "evidence": "evergreen, no trend data (collector hint: historyhit 'oldest evidence of a dog' outlier 8.25x on 2026-12-18, 7.96x on 2026-12-17; one account, not a trend)",
+   "scene_needs": [
+    "1920s Tokyo station",
+    "Akita dog",
+    "seasons passing",
+    "bronze statue"
+   ],
+   "risks": "Heavily covered; needs a fresher angle (the statue melted down in the war and recast)."
+  },
+  {
+   "slug": "inca-chasqui",
+   "topic": "Inca relay runners (chasquis) carried messages and goods along the road system across the Andes",
+   "angle": "Map race: how a message crossed an empire with no wheels and no horses",
+   "hook_pattern": "'<Empire> had no <expected tech>. It still <surprising feat>.'",
+   "draft_hook": "The Inca had no horses and no wheels. Their messages still crossed the Andes in days.",
+   "score": 64,
+   "score_breakdown": {
+    "demand": 10,
+    "freshness": 12,
+    "story": 14,
+    "sourceable": 8,
+    "visual_fit": 9,
+    "evergreen": 8,
+    "safe": 3
+   },
+   "evidence": "evergreen, no trend data",
+   "scene_needs": [
+    "Andes mountain road",
+    "relay huts",
+    "quipu knots",
+    "parchment map of South America"
+   ],
+   "risks": "Speeds (km per day) are estimates; hedge every number."
+  },
+  {
+   "slug": "quanzhou-zayton",
+   "topic": "Quanzhou (Zayton) was one of the world's great ports under the Song and Yuan dynasties",
+   "angle": "Hidden reason: why medieval travellers called a Chinese port the greatest harbour on Earth",
+   "hook_pattern": "'The biggest port in the medieval world wasn't in Europe.'",
+   "draft_hook": "The busiest port of the 1200s wasn't Venice. It was in China.",
+   "score": 60,
+   "score_breakdown": {
+    "demand": 9,
+    "freshness": 12,
+    "story": 12,
+    "sourceable": 8,
+    "visual_fit": 8,
+    "evergreen": 8,
+    "safe": 3
+   },
+   "evidence": "collector hint only: historyhit Quanzhou video, 2.15x that account's median (one account, not a trend)",
+   "scene_needs": [
+    "junks in harbour",
+    "warehouses",
+    "map of Indian Ocean trade"
+   ],
+   "risks": "Avoid 'busiest' superlatives unless sourced; this would be another sea setting (vary after the Armada)."
+  },
+  {
+   "slug": "roman-beauty",
+   "topic": "Ancient Roman beauty routines (tweezers, depilatories, lead-based cosmetics)",
+   "angle": "Myth vs reality: Romans were not as rugged as the films show",
+   "hook_pattern": "'Everything you think about <X> is backwards.'",
+   "draft_hook": "Roman soldiers carried tweezers.",
+   "score": 55,
+   "score_breakdown": {
+    "demand": 10,
+    "freshness": 9,
+    "story": 10,
+    "sourceable": 8,
+    "visual_fit": 8,
+    "evergreen": 7,
+    "safe": 3
+   },
+   "evidence": "collector hint only: historyhit 'Ancient Roman beauty kit' 4.19x that account's median (one account)",
+   "scene_needs": [
+    "Roman bathhouse",
+    "grooming kit objects"
+   ],
+   "risks": "Needs museum-sourced finds; weak turn."
+  }
+ ],
+ "note": "2026-12-18: Virlo not connected, vidIQ under its 10-credit floor (7 credits); collector still watches one account (historyhit). No idea meets the two-signal bar; ranks are evergreen judgement."
+}
