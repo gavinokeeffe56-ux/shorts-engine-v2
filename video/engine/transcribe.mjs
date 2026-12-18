@@ -53,16 +53,29 @@ await installWhisperCpp({to: WHISPER_DIR, version: "1.5.5", printOutput: false})
 await downloadWhisperModel({model: MODEL, folder: MODEL_DIR, printOutput: false});
 const wav = path.resolve(".whisper/models/input.wav");
 execSync(`ffmpeg -y -loglevel error -i "${audioPath}" -ar 16000 -ac 1 -c:a pcm_s16le "${wav}"`);
-const whisper = await transcribe({
-  inputPath: wav,
-  whisperPath: WHISPER_DIR,
-  whisperCppVersion: "1.5.5",
-  model: MODEL,
-  modelFolder: MODEL_DIR,
-  tokenLevelTimestamps: true,
-  splitOnWord: true,
-  printOutput: false,
-});
+const runWhisper = () =>
+  transcribe({
+    inputPath: wav,
+    whisperPath: WHISPER_DIR,
+    whisperCppVersion: "1.5.5",
+    model: MODEL,
+    modelFolder: MODEL_DIR,
+    tokenLevelTimestamps: true,
+    splitOnWord: true,
+    printOutput: false,
+  });
+let whisper;
+try {
+  whisper = await runWhisper();
+} catch (e) {
+  // A cached whisper.cpp build from a runner with a newer CPU crashes with SIGILL here:
+  // rebuild it for this machine and try once more.
+  if (!String(e?.message ?? e).includes("SIGILL")) throw e;
+  console.log("whisper.cpp binary does not run on this CPU (SIGILL); rebuilding it");
+  fs.rmSync(WHISPER_DIR, {recursive: true, force: true});
+  await installWhisperCpp({to: WHISPER_DIR, version: "1.5.5", printOutput: false});
+  whisper = await runWhisper();
+}
 const {captions} = toCaptions({whisperCppOutput: whisper});
 
 // whisper units with times (a token like "1588" becomes several units sharing its span)
