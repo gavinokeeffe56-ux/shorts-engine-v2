@@ -9,3 +9,8 @@
 - Discovery still thin: Virlo not connected, vidIQ at 7 credits (floor is 10), collector watches one account. Picked the top evergreen queue idea (Rosetta Stone) and said so.
 - historyhit's dog-origins clip held its outlier for a second day (8.25x): animal-in-history angles are the one repeated hint; Hachiko stays next in line.
 - Hook shape used: "<ordinary object> unlocked <huge thing> nobody could <do> for <long time>". One-object format puts the object in the first and last frame for a replay loop.
+
+## 2026-12-19
+- Discovery still thin: Virlo not connected, vidIQ at 7 credits (floor 10), collector watches one account. historyhit's dog-origins clip held its outlier for a third day (8.8x), the only repeated hint, so the run made Hachiko (animal-in-history, modern Asia).
+- Hook shape used: "In <year>, <place> got a statue of <subject>... and <subject> was there to see it." A twist inside the first sentence, with the payoff (the statue's fate) held for the end.
+- Fact-check lesson: "<city> built/unveiled" implies a government project; name the place instead ("Shibuya Station got") when a monument was paid for by donations.

@@ -20,5 +20,38 @@
   "History's most loyal station worker was never paid. He was a dog": "spec 3, gap 4, stakes 2, clear 3, picture 3 = 15 (he was not a worker)",
   "One dog made a train station famous": "spec 2, gap 3, stakes 2, clear 4, picture 3 = 14"
  },
- "word_count": 177
+ "word_count": 177,
+ "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-50526271643/hachiko-v1.mp4",
+ "render_run": 50526271643,
+ "duration": 66.6,
+ "qa": {
+  "pass": true,
+  "fails": [],
+  "notes": [
+   "duration 66.60s",
+   "loudness -14.1 LUFS",
+   "true peak -1.5 dBTP",
+   "black stretches: none",
+   "frozen picture at: none",
+   "caption words starting inside pauses: [('one.', 55.65)] (minor, not a fail)"
+  ],
+  "contact_sheet": "checked by eye: pass"
+ },
+ "renders": {
+  "v1": "66.6 s, QA pass; Sterling at 1.08x with 0.48 s pause cap (69.1 s -> 64.1 s voice)"
+ },
+ "credits": {
+  "higgsfield": 14.8,
+  "vidiq": 0,
+  "virlo": 0
+ },
+ "factcheck": "independent agent: about 40 claims, 1 fix ('Tokyo unveiled/built' -> 'Shibuya Station got'), re-check ALL PASS",
+ "posts": [
+  {
+   "network": "tiktok",
+   "metricool_id": 476203437,
+   "scheduled": "2026-12-20T18:00:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-1032423563705627040"
+  }
+ ]
 }

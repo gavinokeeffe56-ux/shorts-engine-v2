@@ -34,7 +34,8 @@
           "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6777569399453955784"
         }
       ],
-      "stats_72h": null
+      "stats_72h": null,
+      "stats_note": "2026-12-19: published on TikTok and YouTube; Metricool returned no TikTok post stats yet; 72-hour mark not reached."
     },
     {
       "slug": "mansa-musa",
@@ -71,7 +72,8 @@
         }
       ],
       "stats_72h": null,
-      "networks_note": "TikTok and YouTube Shorts (owner approved the connected YouTube channel for this episode); no Instagram connected."
+      "networks_note": "TikTok and YouTube Shorts (owner approved the connected YouTube channel for this episode); no Instagram connected.",
+      "stats_note": "2026-12-19: published on TikTok and YouTube; Metricool returned no TikTok post stats yet; 72-hour mark not reached."
     },
     {
       "slug": "rosetta-stone",
@@ -122,10 +124,18 @@
       "era": "modern",
       "region": "Asia",
       "setting": "1920s-30s Tokyo: wooden Shibuya station at dusk, electric and steam trains, tiled-roof streets, seasons turning, a foundry and wartime furnace, neon Shibuya today, a university campus under ginkgo trees",
-      "status": "planned",
-      "video_url": null,
-      "posts": [],
-      "stats_72h": null
+      "status": "scheduled",
+      "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-50526271643/hachiko-v1.mp4",
+      "posts": [
+        {
+          "network": "tiktok",
+          "metricool_id": 476203437,
+          "scheduled": "2026-12-20T18:00:00-08:00",
+          "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-1032423563705627040"
+        }
+      ],
+      "stats_72h": null,
+      "networks_note": "TikTok only: the brand's connected YouTube channel is the excluded one; no Instagram connected."
     }
   ]
 }

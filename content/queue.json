@@ -1,35 +1,10 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "sources_used": [
   "collector"
  ],
- "sources_note": "Virlo is not connected in this environment and the vidIQ balance was 7 credits (rule: use only at 10+), so the only data source was the free collector, which tracks one TikTok account (historyhit) and saw no YouTube Shorts. Its outliers are single-account hints, not trends (no idea has two independent signals). Ideas below are evergreen picks; evidence is marked as such.",
+ "sources_note": "Virlo is not connected and the vidIQ balance was 7 credits (rule: use only at 10+), so the only data source was the free collector, which tracks one TikTok account (historyhit). No idea has two independent signals; ranks are evergreen judgement.",
  "ideas": [
-  {
-   "slug": "hachiko-shibuya",
-   "topic": "Hachiko waited at Shibuya station for nearly ten years after his owner died in 1925",
-   "angle": "Unlikely hero: a dog who became a national symbol while still alive",
-   "hook_pattern": "'History's most loyal <X> was a <unexpected>.'",
-   "draft_hook": "For nearly ten years, a dog met a train that never brought his owner home.",
-   "score": 66,
-   "score_breakdown": {
-    "demand": 12,
-    "freshness": 5,
-    "story": 16,
-    "sourceable": 10,
-    "visual_fit": 9,
-    "evergreen": 10,
-    "safe": 4
-   },
-   "evidence": "evergreen, no trend data (collector hint: historyhit 'oldest evidence of a dog' outlier 8.25x on 2026-12-18, 7.96x on 2026-12-17; one account, not a trend)",
-   "scene_needs": [
-    "1920s Tokyo station",
-    "Akita dog",
-    "seasons passing",
-    "bronze statue"
-   ],
-   "risks": "Heavily covered; needs a fresher angle (the statue melted down in the war and recast)."
-  },
   {
    "slug": "inca-chasqui",
    "topic": "Inca relay runners (chasquis) carried messages and goods along the road system across the Andes",
@@ -56,6 +31,54 @@
    "risks": "Speeds (km per day) are estimates; hedge every number."
   },
   {
+   "slug": "moai-walked",
+   "topic": "How Rapa Nui's moai statues were moved: archaeologists showed upright statues could be 'walked' with ropes by small teams",
+   "angle": "Hidden reason: the island's legend said the statues walked, and experiments suggest that is close to the truth",
+   "hook_pattern": "'<Legend> said <impossible thing>. <Evidence> says they were right.'",
+   "draft_hook": "Islanders said their giant statues walked to where they stand. In 2012, a team made one walk.",
+   "score": 63,
+   "score_breakdown": {
+    "demand": 10,
+    "freshness": 11,
+    "story": 16,
+    "sourceable": 9,
+    "visual_fit": 8,
+    "evergreen": 9,
+    "safe": 5
+   },
+   "evidence": "evergreen, no trend data",
+   "scene_needs": [
+    "Rapa Nui coast and quarry",
+    "moai on ropes rocking side to side",
+    "teams of people"
+   ],
+   "risks": "Method is a strong hypothesis, not proven for every statue; hedge. Keep respectful of Rapa Nui culture. Safe points to fill after review."
+  },
+  {
+   "slug": "great-emu-war",
+   "topic": "Australia's 1932 'Emu War': soldiers with machine guns sent against emus in Western Australia, and the emus mostly won",
+   "angle": "Paradox: an army operation that ended with the birds still in the fields",
+   "hook_pattern": "'In <year>, <army> lost a war to <animal>.'",
+   "draft_hook": "In 1932, soldiers with machine guns went to war with birds. The birds won.",
+   "score": 62,
+   "score_breakdown": {
+    "demand": 12,
+    "freshness": 6,
+    "story": 17,
+    "sourceable": 9,
+    "visual_fit": 9,
+    "evergreen": 7,
+    "safe": 2
+   },
+   "evidence": "evergreen, no trend data",
+   "scene_needs": [
+    "Western Australian wheat fields",
+    "emus",
+    "1930s army truck"
+   ],
+   "risks": "Heavily covered: needs a fresher angle; no shooting shown on screen; casualty numbers are disputed, hedge them."
+  },
+  {
    "slug": "quanzhou-zayton",
    "topic": "Quanzhou (Zayton) was one of the world's great ports under the Song and Yuan dynasties",
    "angle": "Hidden reason: why medieval travellers called a Chinese port the greatest harbour on Earth",
@@ -78,6 +101,30 @@
     "map of Indian Ocean trade"
    ],
    "risks": "Avoid 'busiest' superlatives unless sourced; this would be another sea setting (vary after the Armada)."
+  },
+  {
+   "slug": "zheng-he-fleet",
+   "topic": "Zheng He's Ming treasure fleets sailed to East Africa in the early 1400s, decades before Columbus",
+   "angle": "Map race: seven voyages, a giraffe brought back to the emperor, then China stopped sailing",
+   "hook_pattern": "'<Unexpected place> got <unexpected gift> in <year>.'",
+   "draft_hook": "In 1414, a giraffe arrived at the Chinese emperor's court. It came by sea.",
+   "score": 60,
+   "score_breakdown": {
+    "demand": 9,
+    "freshness": 11,
+    "story": 15,
+    "sourceable": 9,
+    "visual_fit": 8,
+    "evergreen": 8,
+    "safe": 5
+   },
+   "evidence": "evergreen, no trend data",
+   "scene_needs": [
+    "treasure ships",
+    "Indian Ocean parchment map",
+    "giraffe at the Ming court"
+   ],
+   "risks": "Ship sizes are disputed: hedge. Another sea story: space it from naval episodes. Safe points to fill after review."
   },
   {
    "slug": "roman-beauty",
@@ -103,5 +150,5 @@
    "risks": "Needs museum-sourced finds; weak turn."
   }
  ],
- "note": "2026-12-18: Virlo not connected, vidIQ under its 10-credit floor (7 credits); collector still watches one account (historyhit). No idea meets the two-signal bar; ranks are evergreen judgement."
+ "note": "2026-12-19: made hachiko-shibuya (removed from queue). Added three evergreen ideas outside Europe."
 }
