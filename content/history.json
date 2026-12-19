@@ -103,6 +103,29 @@
       ],
       "stats_72h": null,
       "networks_note": "TikTok only: the brand's connected YouTube channel is the excluded one; no Instagram connected."
+    },
+    {
+      "slug": "hachiko",
+      "date": "2026-12-19",
+      "title": "Shibuya got a statue of a dog. The dog came to see it",
+      "format": "unlikely-hero",
+      "style": {
+        "grade": "dusk",
+        "captions": "pop",
+        "transition": "slide",
+        "cards": "gold",
+        "punch": 0.8
+      },
+      "music": "tender_waiting (new)",
+      "narrator": "Sterling",
+      "tone": "dramatic",
+      "era": "modern",
+      "region": "Asia",
+      "setting": "1920s-30s Tokyo: wooden Shibuya station at dusk, electric and steam trains, tiled-roof streets, seasons turning, a foundry and wartime furnace, neon Shibuya today, a university campus under ginkgo trees",
+      "status": "planned",
+      "video_url": null,
+      "posts": [],
+      "stats_72h": null
     }
   ]
 }

@@ -9,8 +9,10 @@ import * as MansaMusaA from "./mansa-musa/ScenesA";
 import * as MansaMusaB from "./mansa-musa/ScenesB";
 import * as RosettaA from "./rosetta-stone/ScenesA";
 import * as RosettaB from "./rosetta-stone/ScenesB";
+import * as HachikoA from "./hachiko/ScenesA";
+import * as HachikoB from "./hachiko/ScenesB";
 
-const modules: Record<string, unknown>[] = [ArmadaA, ArmadaB, MansaMusaA, MansaMusaB, RosettaA, RosettaB];
+const modules: Record<string, unknown>[] = [ArmadaA, ArmadaB, MansaMusaA, MansaMusaB, RosettaA, RosettaB, HachikoA, HachikoB];
 
 export const SCENES: Record<string, React.FC<SceneProps>> = Object.assign(
   {},

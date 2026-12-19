@@ -1,0 +1,24 @@
+{
+ "title": "Shibuya got a statue of a dog. The dog came to see it",
+ "tiktok_title": "In 1934, Shibuya Station got a bronze statue of a dog, and the dog was there to see it",
+ "caption": "A puppy, a professor and a train station in 1920s Tokyo, and a wait that made one dog famous across Japan. #history #hachiko #japan #tokyo #dogs",
+ "first_comment": "Tokyo's National Museum of Nature and Science still displays Hachiko, preserved after he died in 1935. Have you ever met a friend at his statue in Shibuya?",
+ "hook_options": [
+  "In 1934, Shibuya Station got a bronze statue of a dog... and the dog was there to see it.",
+  "For nearly ten years, a dog met a train that never brought his owner home.",
+  "This dog got a statue while he was still alive."
+ ],
+ "hook_scores": {
+  "In 1934, Tokyo unveiled a statue of a dog... and the dog was there to see it": "spec 5, gap 5, stakes 3, clear 5, picture 5 = 23",
+  "For nearly ten years, a dog met a train that never brought his owner home": "spec 4, gap 4, stakes 4, clear 5, picture 4 = 21 (gives away the middle)",
+  "This dog got a statue while he was still alive": "spec 3, gap 5, stakes 3, clear 5, picture 4 = 20",
+  "Every evening for nearly ten years, one dog waited at Tokyo's busiest station": "spec 4, gap 3, stakes 3, clear 5, picture 4 = 19",
+  "Tokyo's most famous commuter was a dog who never boarded a train": "spec 4, gap 4, stakes 2, clear 4, picture 4 = 18",
+  "Japan melted down a statue of its most loyal dog": "spec 4, gap 4, stakes 3, clear 4, picture 3 = 18 (spoils the ending)",
+  "The most famous meeting spot in Tokyo is a dog who waited for someone who never came": "spec 3, gap 4, stakes 4, clear 3, picture 3 = 17",
+  "A dog in 1930s Tokyo became a celebrity by doing nothing but waiting": "spec 3, gap 4, stakes 2, clear 4, picture 3 = 16",
+  "History's most loyal station worker was never paid. He was a dog": "spec 3, gap 4, stakes 2, clear 3, picture 3 = 15 (he was not a worker)",
+  "One dog made a train station famous": "spec 2, gap 3, stakes 2, clear 4, picture 3 = 14"
+ },
+ "word_count": 177
+}

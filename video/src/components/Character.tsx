@@ -17,8 +17,8 @@ export type Expression =
   | "laugh"
   | "thinking";
 
-export type Hat = "none" | "morion" | "tudorCap" | "tricorn" | "crown" | "captain" | "plumed" | "sailorCap" | "turban" | "kufi";
-export type Holding = "none" | "torch" | "axe" | "spyglass" | "barrel" | "hourglass" | "staff" | "quill" | "coin";
+export type Hat = "none" | "morion" | "tudorCap" | "tricorn" | "crown" | "captain" | "plumed" | "sailorCap" | "turban" | "kufi" | "fedora" | "schoolCap";
+export type Holding = "none" | "torch" | "axe" | "spyglass" | "barrel" | "hourglass" | "staff" | "quill" | "coin" | "briefcase" | "umbrella" | "newspaper" | "camera" | "flowers";
 export type Beard = "none" | "pointed" | "full" | "mustache";
 
 export type Pose = {
@@ -242,6 +242,22 @@ const HatShape: React.FC<{hat: Hat; color: string}> = ({hat, color}) => {
           <path d="M -68 -44 L 68 -44" stroke={INK} strokeWidth={10} strokeLinecap="round" />
         </g>
       );
+    case "fedora": // 1920s-30s felt hat with a band
+      return (
+        <g>
+          <ellipse cx={0} cy={-58} rx={92} ry={16} fill={color} {...s} />
+          <path d="M -54 -62 Q -58 -120 -20 -122 Q 0 -110 20 -122 Q 58 -120 54 -62 Z" fill={color} {...s} />
+          <rect x={-54} y={-78} width={108} height={14} fill="#1A1A1A" stroke={INK} strokeWidth={3} />
+        </g>
+      );
+    case "schoolCap": // peaked uniform cap (station staff, students)
+      return (
+        <g>
+          <path d="M -64 -54 Q -66 -104 0 -106 Q 66 -104 64 -54 Z" fill={color} {...s} />
+          <path d="M 10 -56 Q 70 -60 96 -40 Q 50 -44 10 -48 Z" fill="#111" {...s} />
+          <rect x={-64} y={-66} width={128} height={12} fill={palette.gold} stroke={INK} strokeWidth={3} />
+        </g>
+      );
     default:
       return null;
   }
@@ -319,6 +335,48 @@ const HeldProp: React.FC<{kind: Holding; x: number; y: number; angle: number; fr
           <text x={0} y={12} textAnchor="middle" fontFamily="Cinzel" fontWeight={900} fontSize={30} fill={INK}>
             TAR
           </text>
+        </g>
+      );
+    case "briefcase":
+      return (
+        <g transform={`translate(${x} ${y + 34})`}>
+          <rect x={-40} y={-26} width={80} height={56} rx={8} fill="#5A3A22" {...s} />
+          <path d="M -14 -26 Q -14 -42 0 -42 Q 14 -42 14 -26" fill="none" stroke={INK} strokeWidth={6} />
+          <rect x={-40} y={-6} width={80} height={6} fill={INK} opacity={0.5} />
+        </g>
+      );
+    case "umbrella":
+      return (
+        <g transform={`translate(${x} ${y})`}>
+          <rect x={-5} y={-170} width={10} height={180} rx={4} fill="#3A2A1A" {...s} />
+          <path d="M -120 -150 Q 0 -260 120 -150 Q 90 -168 60 -150 Q 30 -168 0 -150 Q -30 -168 -60 -150 Q -90 -168 -120 -150 Z" fill={palette.crimson} {...s} />
+        </g>
+      );
+    case "newspaper":
+      return (
+        <g transform={`translate(${x} ${y - 30}) rotate(-8)`}>
+          <rect x={-46} y={-60} width={92} height={120} rx={4} fill="#F2EBDD" {...s} />
+          {[-40, -24, -8, 8, 24, 40].map((yy) => (
+            <path key={yy} d={`M -34 ${yy} L 34 ${yy}`} stroke="#8A8378" strokeWidth={5} />
+          ))}
+          <rect x={-34} y={-52} width={68} height={8} fill={INK} />
+        </g>
+      );
+    case "camera":
+      return (
+        <g transform={`translate(${x} ${y - 20})`}>
+          <rect x={-40} y={-30} width={80} height={54} rx={8} fill="#2A2A2A" {...s} />
+          <circle cx={0} cy={-2} r={18} fill="#555" {...s} />
+          <rect x={18} y={-44} width={20} height={14} fill="#888" {...s} />
+        </g>
+      );
+    case "flowers":
+      return (
+        <g transform={`translate(${x} ${y - 20})`}>
+          <path d="M 0 30 L -14 -30 M 0 30 L 0 -36 M 0 30 L 14 -30" stroke="#3E7A3A" strokeWidth={6} />
+          {[[-14, -34, "#F7C4D4"], [0, -42, "#FFFDF7"], [14, -34, "#F7C4D4"]].map(([fx, fy, c], i) => (
+            <circle key={i} cx={fx as number} cy={fy as number} r={13} fill={c as string} {...s} strokeWidth={4} />
+          ))}
         </g>
       );
     default:
