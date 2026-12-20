@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "sources_used": [
   "collector"
  ],
- "sources_note": "Virlo is not connected and the vidIQ balance was 7 credits (rule: use only at 10+), so the only data source was the free collector, which tracks one TikTok account (historyhit). No idea has two independent signals; ranks are evergreen judgement.",
+ "sources_note": "Virlo is not connected and the vidIQ balance was 7 credits (rule: use only at 10+), so the only data source was the free collector, which tracks one TikTok account (historyhit). No idea has two independent signals; ranks are evergreen judgement. Moai-walked was rescored to 65 (demand +1 for a legend-framing hint: historyhit 'Where did the legend of King Arthur begin?' at 2.23x) and made today.",
  "ideas": [
   {
    "slug": "inca-chasqui",
@@ -29,30 +29,6 @@
     "parchment map of South America"
    ],
    "risks": "Speeds (km per day) are estimates; hedge every number."
-  },
-  {
-   "slug": "moai-walked",
-   "topic": "How Rapa Nui's moai statues were moved: archaeologists showed upright statues could be 'walked' with ropes by small teams",
-   "angle": "Hidden reason: the island's legend said the statues walked, and experiments suggest that is close to the truth",
-   "hook_pattern": "'<Legend> said <impossible thing>. <Evidence> says they were right.'",
-   "draft_hook": "Islanders said their giant statues walked to where they stand. In 2012, a team made one walk.",
-   "score": 63,
-   "score_breakdown": {
-    "demand": 10,
-    "freshness": 11,
-    "story": 16,
-    "sourceable": 9,
-    "visual_fit": 8,
-    "evergreen": 9,
-    "safe": 5
-   },
-   "evidence": "evergreen, no trend data",
-   "scene_needs": [
-    "Rapa Nui coast and quarry",
-    "moai on ropes rocking side to side",
-    "teams of people"
-   ],
-   "risks": "Method is a strong hypothesis, not proven for every statue; hedge. Keep respectful of Rapa Nui culture. Safe points to fill after review."
   },
   {
    "slug": "great-emu-war",

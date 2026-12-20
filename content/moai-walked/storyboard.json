@@ -1,0 +1,364 @@
+{
+ "id": "moai-walked",
+ "title": "The islanders said their statues walked. Then a replica did",
+ "format": "myth-reality",
+ "style": {
+  "grade": "classic",
+  "captions": "chunk",
+  "transition": "zoom",
+  "cards": "stamp",
+  "punch": 1.0
+ },
+ "voiceover": {
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261220_184341_261edcff-3e9b-4b8c-b409-5a18cd6582da.mp3",
+  "voice": "Harrison",
+  "tempo": 1.08
+ },
+ "music": {
+  "track": "island_walk",
+  "volume": 0.16,
+  "endVolume": 0.4
+ },
+ "minSeconds": 61.5,
+ "narration": "Easter Island has around a thousand stone giants... and the islanders say they walked. Rapa Nui tradition says mana, the ancestors' spiritual power, moved them. Some weigh over seventy tons. Outsiders had a simpler guess. Lay each statue on a wooden sled, and roll it over logs. Simple. Except the statues left clues. Along the ancient roads, dozens lie where they fell. Their bases are D-shaped, with a rounded edge to rock on. Stood up, they lean forward, just enough to tip. And none have eye sockets yet. Those were carved after arrival. In twenty twelve, archaeologists built a concrete copy, three meters tall and over four tons. Three ropes: one behind, one on each side. Eighteen people pulled... left, right, left. It rocked forward, step by step, like walking a fridge across a kitchen. A hundred meters in forty minutes. Some archaeologists called it a stunt, and many still doubt it. But in twenty twenty-five, the same team modeled the physics of the road statues. They say it holds up. Maybe the islanders were right all along. If they walked... they just needed friends, and a lot of rope.",
+ "captionMap": [
+  {
+   "phrase": "a thousand",
+   "text": "1,000"
+  },
+  {
+   "phrase": "seventy tons.",
+   "text": "70 tons."
+  },
+  {
+   "phrase": "twenty twelve,",
+   "text": "2012,"
+  },
+  {
+   "phrase": "three meters",
+   "text": "3 meters"
+  },
+  {
+   "phrase": "four tons.",
+   "text": "4 tons."
+  },
+  {
+   "phrase": "Three ropes:",
+   "text": "3 ropes:"
+  },
+  {
+   "phrase": "Eighteen people",
+   "text": "18 people"
+  },
+  {
+   "phrase": "A hundred meters",
+   "text": "100 meters"
+  },
+  {
+   "phrase": "forty minutes.",
+   "text": "40 minutes."
+  },
+  {
+   "phrase": "twenty twenty-five,",
+   "text": "2025,"
+  }
+ ],
+ "keywords": [
+  "1,000",
+  "walked.",
+  "mana,",
+  "70 tons.",
+  "simpler",
+  "sled,",
+  "logs.",
+  "clues.",
+  "fell.",
+  "D-shaped,",
+  "rock",
+  "forward,",
+  "tip.",
+  "eye",
+  "2012,",
+  "concrete",
+  "3 ropes:",
+  "18 people",
+  "left,",
+  "right,",
+  "100 meters",
+  "stunt,",
+  "2025,",
+  "physics",
+  "holds",
+  "right",
+  "walked...",
+  "rope.",
+  "doubt"
+ ],
+ "shots": [
+  {
+   "scene": "IslandGiants",
+   "at": "Easter Island has",
+   "card": [
+    "RAPA NUI",
+    "EASTER ISLAND"
+   ]
+  },
+  {
+   "scene": "LegendStep",
+   "at": "and the islanders",
+   "beats": {
+    "walked": "walked"
+   }
+  },
+  {
+   "scene": "ManaNight",
+   "at": "Rapa Nui tradition"
+  },
+  {
+   "scene": "ScaleGiant",
+   "at": "Some weigh",
+   "card": [
+    "OVER 70 TONS"
+   ]
+  },
+  {
+   "scene": "OutsidersGuess",
+   "at": "Outsiders had",
+   "card": [
+    "THE GUESS",
+    "SLED + LOGS"
+   ]
+  },
+  {
+   "scene": "SledDrag",
+   "at": "Lay each"
+  },
+  {
+   "scene": "LogRollers",
+   "at": "and roll it",
+   "beats": {
+    "simple": "Simple."
+   }
+  },
+  {
+   "scene": "CluesMagnify",
+   "at": "Except the"
+  },
+  {
+   "scene": "RoadMap",
+   "at": "Along the ancient",
+   "card": [
+    "THE MOAI ROADS"
+   ]
+  },
+  {
+   "scene": "FallenRoad",
+   "at": "dozens lie"
+  },
+  {
+   "scene": "RockingBase",
+   "at": "Their bases",
+   "beats": {
+    "rock": "rock on"
+   }
+  },
+  {
+   "scene": "LeanForward",
+   "at": "Stood up",
+   "beats": {
+    "tip": "tip"
+   }
+  },
+  {
+   "scene": "NoEyes",
+   "at": "And none"
+  },
+  {
+   "scene": "EyesCarved",
+   "at": "Those were"
+  },
+  {
+   "scene": "ReplicaBuilt",
+   "at": "In twenty twelve",
+   "card": [
+    "2012",
+    "3 M TALL, 4+ TONS"
+   ]
+  },
+  {
+   "scene": "ReplicaSize",
+   "at": "three meters"
+  },
+  {
+   "scene": "RopesDiagram",
+   "at": "Three ropes",
+   "beats": {
+    "behind": "behind",
+    "sides": "each side"
+   }
+  },
+  {
+   "scene": "RopeTeams",
+   "at": "Eighteen people",
+   "card": [
+    "18 PEOPLE"
+   ],
+   "beats": {
+    "left": "left,",
+    "right": "right,"
+   }
+  },
+  {
+   "scene": "StatueWalks",
+   "at": "It rocked"
+  },
+  {
+   "scene": "FridgeWalk",
+   "at": "like walking"
+  },
+  {
+   "scene": "HundredMeters",
+   "at": "A hundred",
+   "card": [
+    "100 M IN 40 MIN"
+   ]
+  },
+  {
+   "scene": "Skeptic",
+   "at": "Some archaeologists",
+   "card": [
+    "A STUNT?"
+   ]
+  },
+  {
+   "scene": "PhysicsStudy",
+   "at": "But in twenty",
+   "card": [
+    "2025",
+    "PHYSICS STUDY"
+   ]
+  },
+  {
+   "scene": "TeamVerdict",
+   "at": "They say",
+   "beats": {
+    "held": "holds up"
+   }
+  },
+  {
+   "scene": "IslandersRight",
+   "at": "Maybe the"
+  },
+  {
+   "scene": "FinalWalk",
+   "at": "If they walked",
+   "beats": {
+    "rope": "rope"
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "id": "waves",
+   "at": "Easter Island has",
+   "volume": 0.25
+  },
+  {
+   "id": "stone_step",
+   "at": "walked.",
+   "offset": 0.05,
+   "volume": 0.45
+  },
+  {
+   "id": "wind",
+   "at": "Rapa Nui tradition",
+   "volume": 0.25
+  },
+  {
+   "id": "impact",
+   "at": "Some weigh",
+   "offset": 0.1,
+   "volume": 0.35
+  },
+  {
+   "id": "whoosh",
+   "at": "Outsiders had",
+   "offset": -0.15,
+   "volume": 0.25
+  },
+  {
+   "id": "rope_creak",
+   "at": "a wooden",
+   "volume": 0.35
+  },
+  {
+   "id": "impact",
+   "at": "Simple.",
+   "volume": 0.3
+  },
+  {
+   "id": "whoosh",
+   "at": "Except the",
+   "offset": -0.15,
+   "volume": 0.25
+  },
+  {
+   "id": "wind",
+   "at": "dozens lie",
+   "volume": 0.2
+  },
+  {
+   "id": "stone_step",
+   "at": "tip.",
+   "volume": 0.35
+  },
+  {
+   "id": "whoosh",
+   "at": "In twenty twelve",
+   "offset": -0.15,
+   "volume": 0.25
+  },
+  {
+   "id": "rope_creak",
+   "at": "Eighteen people",
+   "volume": 0.35
+  },
+  {
+   "id": "stone_step",
+   "at": "pulled... left,",
+   "volume": 0.4
+  },
+  {
+   "id": "stone_step",
+   "at": "right, left.",
+   "volume": 0.4
+  },
+  {
+   "id": "stone_step",
+   "at": "step by",
+   "volume": 0.4
+  },
+  {
+   "id": "impact",
+   "at": "stunt,",
+   "volume": 0.3
+  },
+  {
+   "id": "impact",
+   "at": "holds up",
+   "offset": 0.1,
+   "volume": 0.35
+  },
+  {
+   "id": "waves",
+   "at": "Maybe the",
+   "volume": 0.22
+  },
+  {
+   "id": "stone_step",
+   "at": "rope.",
+   "offset": 0.1,
+   "volume": 0.4
+  }
+ ]
+}

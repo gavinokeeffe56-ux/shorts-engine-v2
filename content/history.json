@@ -136,6 +136,29 @@
       ],
       "stats_72h": null,
       "networks_note": "TikTok only: the brand's connected YouTube channel is the excluded one; no Instagram connected."
+    },
+    {
+      "slug": "moai-walked",
+      "date": "2026-12-20",
+      "title": "The islanders said their statues walked. Then a replica did",
+      "format": "myth-reality",
+      "style": {
+        "grade": "classic",
+        "captions": "chunk",
+        "transition": "zoom",
+        "cards": "stamp",
+        "punch": 1.0
+      },
+      "music": "island_walk (new)",
+      "narrator": "Harrison",
+      "tone": "mysterious",
+      "era": "medieval",
+      "region": "Oceania",
+      "setting": "Rapa Nui: coastal ahu by day, a starry mana night, sled-and-logs guess, the moai roads map, fallen road statues, a 2012 field test with a concrete copy, a kitchen fridge gag, a study desk, golden-hour coast",
+      "status": "planned",
+      "video_url": null,
+      "posts": [],
+      "stats_72h": null
     }
   ]
 }
