@@ -51,13 +51,13 @@ release URL of the final render.
   "disableComment": false, "disableDuet": false, "disableStitch": false,
   "commercialContentThirdParty": false, "commercialContentOwnBrand": false,
   "autoAddMusic": false, "photoCoverIndex": 0, "isAigc": true}`.
-- **YouTube Shorts: only if the brand's connected YouTube channel is NOT
-  `UCi8oDinmbnVPe4XwDAzXGIA`.** That ID is the frameclips7 Roblox channel. Check
-  `getBrandSettings` → `networksData.youtubeData` every run; if it is that ID or missing, post
-  TikTok only and say so in the report. When a different channel is connected, add the
-  `youtube` provider with `youtubeData`: `{"title": <hook> + " #shorts" (under 100 characters),
-  "type": "short", "privacy": "public", "category": "EDUCATION", "madeForKids": false,
-  "isAiGeneratedContent": false, "tags": [...]}`.
+- **YouTube Shorts (always, alongside TikTok):** the owner approved the brand's connected channel,
+  `UCi8oDinmbnVPe4XwDAzXGIA` (frameclips7), for the daily Shorts from 2026-12-21 on. Check
+  `getBrandSettings` → `networksData.youtubeData` every run; if YouTube is missing, post TikTok only
+  and say so in the report. Add the `youtube` provider with `youtubeData`: `{"title": <hook> + " #shorts"
+  (under 100 characters), "type": "short", "privacy": "public", "category": "EDUCATION",
+  "madeForKids": false, "isAiGeneratedContent": false, "tags": [...]}`. If a different channel ID ever
+  appears there, post TikTok only and flag it in the report rather than posting to an unknown channel.
 - **Instagram Reels**: only if an Instagram account appears in the brand's `networksData`
   (`instagramData: {"type": "REEL", "showReelOnFeed": true}`).
 
@@ -81,7 +81,7 @@ performance if stats exist. Plain, short, no emoji.
 
 ## Guardrails
 
-- Never post to any Metricool brand other than 7177371, and never to the frameclips7 YouTube channel.
+- Never post to any Metricool brand other than 7177371, and on YouTube only to the approved channel `UCi8oDinmbnVPe4XwDAzXGIA`.
 - Never spend more than 15 Higgsfield credits, 5 vidIQ credits or $2 of Virlo in a run;
   never top up, upgrade or change plans.
 - Never mention Pegasus, Gavin's name or anything personal in a post or in the public repo.
