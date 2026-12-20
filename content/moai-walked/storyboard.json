@@ -12,7 +12,8 @@
  "voiceover": {
   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261220_184341_261edcff-3e9b-4b8c-b409-5a18cd6582da.mp3",
   "voice": "Harrison",
-  "tempo": 1.08
+  "tempo": 1.16,
+  "maxPause": 0.35
  },
  "music": {
   "track": "island_walk",

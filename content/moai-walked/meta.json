@@ -22,5 +22,8 @@
  },
  "word_count": 190,
  "est_seconds": 67.5,
- "factcheck": "independent agent: 37 items checked (19 script claims, 9 cards, 10 caption maps, 4 post-copy items); 5 fixes (rocking-chair base, 'still call it a stunt', 2025 study framed as the same team's claim, conditional ending, title 'Then a replica did'); re-check ALL PASS (plus optional 'spiritual' applied)"
+ "factcheck": "independent agent: 37 items checked (19 script claims, 9 cards, 10 caption maps, 4 post-copy items); 5 fixes (rocking-chair base, 'still call it a stunt', 2025 study framed as the same team's claim, conditional ending, title 'Then a replica did'); re-check ALL PASS (plus optional 'spiritual' applied)",
+ "renders": {
+  "v1": "87.4 s, QA fail: Harrison take ran slow (79.3 s voice at 1.08x, about 2.4 words/s) and whisper timings drifted about 2 s late at the end (caption sync fail, long silent tail). Contact sheet looked right."
+ }
 }
