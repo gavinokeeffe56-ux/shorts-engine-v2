@@ -22,5 +22,44 @@
   "Five hundred years ago, a message left Cusco. Nobody has read it": "spec 3, gap 5, stakes 4, clear 4, picture 2 = 18 (overclaims)"
  },
  "word_count": 189,
- "est_seconds": 67
+ "est_seconds": 63,
+ "factcheck": "independent agent: 45 items checked, 44 pass, 1 fix (khipu count) plus optional softening; re-check ALL PASS",
+ "renders": {
+  "v1": "62.9 s, QA pass first time; Harrison at 1.2x with 0.3 s pause cap"
+ },
+ "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-50874926981/inca-chasqui-v1.mp4",
+ "render_run": 50874926981,
+ "duration": 62.9,
+ "qa": {
+  "pass": true,
+  "fails": [],
+  "notes": [
+   "duration 62.90s",
+   "loudness -14.2 LUFS",
+   "true peak -1.4 dBTP",
+   "black stretches: none",
+   "frozen picture at: none",
+   "caption words starting inside pauses: none"
+  ],
+  "contact_sheet": "checked by eye: pass"
+ },
+ "credits": {
+  "higgsfield": 14.33,
+  "vidiq": 0,
+  "virlo": 0
+ },
+ "posts": [
+  {
+   "network": "tiktok",
+   "metricool_id": 479154035,
+   "scheduled": "2026-12-22T18:00:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-5802666872573834385"
+  },
+  {
+   "network": "youtube",
+   "metricool_id": 479154035,
+   "scheduled": "2026-12-22T18:00:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-5802666872573834385"
+  }
+ ]
 }

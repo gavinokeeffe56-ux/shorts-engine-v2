@@ -19,3 +19,9 @@
 - Discovery still thin: Virlo not connected, vidIQ at 7 credits (floor 10), collector watches one account. The only new hint was legend framing (historyhit "Where did the legend of King Arthur begin?", 2.2x), so the run made moai-walked: "the legend said X, the evidence suggests they were right".
 - Hook shape used: "<place> has <number> <giant things>... and the locals say <impossible thing>." Impossible claim in the first sentence, the test of it held to the middle, the debate kept honest at the end.
 - Fact-check lesson: when the confirming study comes from the same team as the original experiment, say so ("the same team ... they say it holds up"), and keep a contested hypothesis conditional in the last line.
+
+## 2026-12-21
+- Discovery still thin: Virlo not connected, vidIQ at 7 credits (floor 10; renews Jan 1), collector watches one account and showed no new outlier. Made the top queue idea (Inca chaskis) and said so.
+- Hook shape used: "<ruler> lived <far, high place>... and ate <thing that can't be there>." One concrete object (a fish) and one clock carried a story that was abstract in the queue ("messages crossed an empire").
+- Fact-check lesson: museum counts in older articles go stale. Look for the newest scholarly count before writing "hundreds" or "about 800" (khipus: over 1,000 now).
+- Early TikTok views are 41, 99 and 102 for the first three posts, with no likes, comments or shares; the numbers did not move between the Dec 20 and Dec 21 checks.

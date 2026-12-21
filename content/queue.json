@@ -1,35 +1,10 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "sources_used": [
   "collector"
  ],
- "sources_note": "Virlo is not connected and the vidIQ balance was 7 credits (rule: use only at 10+), so the only data source was the free collector, which tracks one TikTok account (historyhit). No idea has two independent signals; ranks are evergreen judgement. Moai-walked was rescored to 65 (demand +1 for a legend-framing hint: historyhit 'Where did the legend of King Arthur begin?' at 2.23x) and made today.",
+ "sources_note": "Virlo is not connected and the vidIQ balance was 7 credits (rule: use only at 10+), so the only data source was the free collector, which tracks one TikTok account (historyhit). Its ranking is unchanged from Dec 20 (dog origins 7.6x, Victorian jobs 3.9x, King Arthur 2.2x, Quanzhou 2.1x). No idea has two independent signals; ranks are evergreen judgement. Inca chasqui (64) made today.",
  "ideas": [
-  {
-   "slug": "inca-chasqui",
-   "topic": "Inca relay runners (chasquis) carried messages and goods along the road system across the Andes",
-   "angle": "Map race: how a message crossed an empire with no wheels and no horses",
-   "hook_pattern": "'<Empire> had no <expected tech>. It still <surprising feat>.'",
-   "draft_hook": "The Inca had no horses and no wheels. Their messages still crossed the Andes in days.",
-   "score": 64,
-   "score_breakdown": {
-    "demand": 10,
-    "freshness": 12,
-    "story": 14,
-    "sourceable": 8,
-    "visual_fit": 9,
-    "evergreen": 8,
-    "safe": 3
-   },
-   "evidence": "evergreen, no trend data",
-   "scene_needs": [
-    "Andes mountain road",
-    "relay huts",
-    "quipu knots",
-    "parchment map of South America"
-   ],
-   "risks": "Speeds (km per day) are estimates; hedge every number."
-  },
   {
    "slug": "great-emu-war",
    "topic": "Australia's 1932 'Emu War': soldiers with machine guns sent against emus in Western Australia, and the emus mostly won",
@@ -53,6 +28,30 @@
     "1930s army truck"
    ],
    "risks": "Heavily covered: needs a fresher angle; no shooting shown on screen; casualty numbers are disputed, hedge them."
+  },
+  {
+   "slug": "nazca-puquios",
+   "topic": "Spiral wells (puquios) in the Nazca desert of Peru that still bring underground water to the surface",
+   "angle": "Hidden reason: the desert spirals that look like art are plumbing",
+   "hook_pattern": "'<Place>'s <strange shapes> aren't art. They're <practical thing>.'",
+   "draft_hook": "These spirals in the Nazca desert aren't art. They're plumbing, and some still work.",
+   "score": 61,
+   "score_breakdown": {
+    "demand": 8,
+    "freshness": 12,
+    "story": 15,
+    "sourceable": 8,
+    "visual_fit": 9,
+    "evergreen": 8,
+    "safe": 1
+   },
+   "evidence": "evergreen, no trend data",
+   "scene_needs": [
+    "spiral stone wells",
+    "desert plain",
+    "cutaway of an underground channel"
+   ],
+   "risks": "Construction date is debated; wind-pump explanation is one team's 2016 satellite study: hedge it. Another Peru story: wait at least 4 episodes after inca-chasqui."
   },
   {
    "slug": "quanzhou-zayton",
@@ -103,6 +102,30 @@
    "risks": "Ship sizes are disputed: hedge. Another sea story: space it from naval episodes. Safe points to fill after review."
   },
   {
+   "slug": "timbuktu-manuscripts",
+   "topic": "Families in Timbuktu hid thousands of medieval manuscripts for generations",
+   "angle": "Unlikely hero: librarians and families who kept a city's books in chests",
+   "hook_pattern": "'<City>'s greatest treasure wasn't <expected>. It was <unexpected>.'",
+   "draft_hook": "Timbuktu's greatest treasure wasn't gold. It was books.",
+   "score": 58,
+   "score_breakdown": {
+    "demand": 8,
+    "freshness": 11,
+    "story": 15,
+    "sourceable": 9,
+    "visual_fit": 8,
+    "evergreen": 7,
+    "safe": 0
+   },
+   "evidence": "evergreen, no trend data",
+   "scene_needs": [
+    "mud-brick library",
+    "manuscript chests",
+    "river boats at night"
+   ],
+   "risks": "Keep to the medieval scholarship story; the 2012 evacuation touches a modern conflict, so leave it out or keep it to one neutral line. Numbers vary widely: hedge."
+  },
+  {
    "slug": "roman-beauty",
    "topic": "Ancient Roman beauty routines (tweezers, depilatories, lead-based cosmetics)",
    "angle": "Myth vs reality: Romans were not as rugged as the films show",
@@ -126,5 +149,5 @@
    "risks": "Needs museum-sourced finds; weak turn."
   }
  ],
- "note": "2026-12-19: made hachiko-shibuya (removed from queue). Added three evergreen ideas outside Europe."
+ "note": "2026-12-21: made inca-chasqui (removed from queue). Added two evergreen ideas outside Europe."
 }

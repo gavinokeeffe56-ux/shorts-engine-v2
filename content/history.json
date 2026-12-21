@@ -34,8 +34,15 @@
           "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6777569399453955784"
         }
       ],
-      "stats_72h": null,
-      "stats_note": "2026-12-20: TikTok views so far 41 (0 likes, comments, shares) per Metricool; 72-hour mark not reached at this run."
+      "stats_72h": {
+        "network": "tiktok",
+        "views": 41,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "checked": "2026-12-21"
+      },
+      "stats_note": "Read 2026-12-21 (about 88 h after posting); Metricool showed the same 41 views on Dec 20, so its count may lag."
     },
     {
       "slug": "mansa-musa",
@@ -73,7 +80,7 @@
       ],
       "stats_72h": null,
       "networks_note": "TikTok and YouTube Shorts (owner approved the connected YouTube channel for this episode); no Instagram connected.",
-      "stats_note": "2026-12-20: TikTok views so far 99 (0 likes, comments, shares) per Metricool; 72-hour mark not reached at this run."
+      "stats_note": "2026-12-21: TikTok views so far 99 (0 likes, comments, shares) per Metricool, unchanged from Dec 20; 72-hour mark not reached at this run."
     },
     {
       "slug": "rosetta-stone",
@@ -105,7 +112,7 @@
       ],
       "stats_72h": null,
       "networks_note": "TikTok only: the brand's connected YouTube channel is the excluded one; no Instagram connected.",
-      "stats_note": "2026-12-20: TikTok views so far 102 (0 likes, comments, shares) per Metricool; 72-hour mark not reached at this run."
+      "stats_note": "2026-12-21: TikTok views so far 102 (0 likes, comments, shares) per Metricool, unchanged from Dec 20; 72-hour mark not reached at this run."
     },
     {
       "slug": "hachiko",
@@ -136,7 +143,8 @@
         }
       ],
       "stats_72h": null,
-      "networks_note": "TikTok only: the brand's connected YouTube channel is the excluded one; no Instagram connected."
+      "networks_note": "TikTok only: the brand's connected YouTube channel is the excluded one; no Instagram connected.",
+      "stats_note": "2026-12-21: published on TikTok Dec 20 18:00 PT; no stats in Metricool yet."
     },
     {
       "slug": "moai-walked",
@@ -174,6 +182,43 @@
       ],
       "stats_72h": null,
       "networks_note": "TikTok and YouTube Shorts: owner asked to post this episode to the connected YouTube channel (one-off exception to the RUN.md rule); no Instagram connected."
+    },
+    {
+      "slug": "inca-chasqui",
+      "date": "2026-12-21",
+      "title": "How the Inca emperor got fresh fish in the mountains",
+      "format": "map-race",
+      "style": {
+        "grade": "vivid",
+        "captions": "boxed",
+        "transition": "whip",
+        "cards": "parchment",
+        "punch": 1.1
+      },
+      "music": "andean_run (new)",
+      "narrator": "Harrison",
+      "tone": "triumphant",
+      "era": "early modern",
+      "region": "Americas",
+      "setting": "Inca Peru around 1500: high-altitude cobalt sky, snow peaks, fitted-stone Cusco terraces, thatched relay huts, stone road, a Pacific beach at dawn, coastal desert, a grass bridge over a canyon, a painted relief map of southern Peru; one Jesuit priest's writing desk by day; a museum case; golden-hour ridge ending",
+      "status": "scheduled",
+      "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-50874926981/inca-chasqui-v1.mp4",
+      "posts": [
+        {
+          "network": "tiktok",
+          "metricool_id": 479154035,
+          "scheduled": "2026-12-22T18:00:00-08:00",
+          "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-5802666872573834385"
+        },
+        {
+          "network": "youtube",
+          "metricool_id": 479154035,
+          "scheduled": "2026-12-22T18:00:00-08:00",
+          "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-5802666872573834385"
+        }
+      ],
+      "stats_72h": null,
+      "networks_note": "TikTok and YouTube Shorts (approved channel UCi8oDinmbnVPe4XwDAzXGIA confirmed connected); no Instagram connected."
     }
   ]
 }
