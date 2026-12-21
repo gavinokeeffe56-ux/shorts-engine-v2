@@ -17,8 +17,8 @@ export type Expression =
   | "laugh"
   | "thinking";
 
-export type Hat = "none" | "morion" | "tudorCap" | "tricorn" | "crown" | "captain" | "plumed" | "sailorCap" | "turban" | "kufi" | "fedora" | "schoolCap";
-export type Holding = "none" | "torch" | "axe" | "spyglass" | "barrel" | "hourglass" | "staff" | "quill" | "coin" | "briefcase" | "umbrella" | "newspaper" | "camera" | "flowers";
+export type Hat = "none" | "morion" | "tudorCap" | "tricorn" | "crown" | "captain" | "plumed" | "sailorCap" | "turban" | "kufi" | "fedora" | "schoolCap" | "chaskiFeathers" | "mascapaicha" | "chullo";
+export type Holding = "none" | "torch" | "axe" | "spyglass" | "barrel" | "hourglass" | "staff" | "quill" | "coin" | "briefcase" | "umbrella" | "newspaper" | "camera" | "flowers" | "shell" | "khipu" | "basket";
 export type Beard = "none" | "pointed" | "full" | "mustache";
 
 export type Pose = {
@@ -45,6 +45,9 @@ export type Outfit = {
   hair?: string; // colour of the hair cap; omit for bald
   ruff?: boolean;
   skin?: string;
+  tunic?: boolean; // woven Andean tunic: no buttons, a patterned waistband and hem
+  earDiscs?: boolean; // gold ear ornaments (Inca nobility)
+  feet?: string; // shoe colour (default ink)
 };
 
 export type CharacterProps = {
@@ -258,6 +261,38 @@ const HatShape: React.FC<{hat: Hat; color: string}> = ({hat, color}) => {
           <rect x={-64} y={-66} width={128} height={12} fill={palette.gold} stroke={INK} strokeWidth={3} />
         </g>
       );
+    case "chaskiFeathers": // relay runner's headband with a fan of white feathers
+      return (
+        <g>
+          {[-44, -24, 0, 24, 44].map((a) => (
+            <g key={a} transform={`rotate(${a} 0 -52)`}>
+              <path d="M -13 -62 Q -24 -120 0 -158 Q 24 -120 13 -62 Z" fill={palette.white} {...s} strokeWidth={5} />
+              <path d="M 0 -66 L 0 -140" stroke="#B9B2A4" strokeWidth={3} />
+            </g>
+          ))}
+          <path d="M -68 -34 Q 0 -66 68 -34 L 66 -58 Q 0 -90 -66 -58 Z" fill={color} {...s} strokeWidth={5} />
+        </g>
+      );
+    case "mascapaicha": // the Sapa Inca's braided headband, red fringe and two feathers
+      return (
+        <g>
+          <path d="M -8 -78 Q -34 -140 -14 -176 Q 4 -140 -2 -78 Z" fill="#2A2622" {...s} strokeWidth={5} />
+          <path d="M 8 -78 Q 34 -140 14 -176 Q -4 -140 2 -78 Z" fill={palette.white} {...s} strokeWidth={5} />
+          <path d="M -69 -32 Q 0 -64 69 -32 L 66 -62 Q 0 -96 -66 -62 Z" fill={color} {...s} strokeWidth={5} />
+          <path d="M -60 -46 Q 0 -78 60 -46" stroke={palette.gold} strokeWidth={7} fill="none" strokeDasharray="12 8" />
+          {[-30, -20, -10, 0, 10, 20, 30].map((fx) => (
+            <path key={fx} d={`M ${fx} -58 L ${fx} -30`} stroke={palette.crimson} strokeWidth={8} strokeLinecap="round" />
+          ))}
+          <path d="M -36 -60 L 36 -60" stroke={palette.gold} strokeWidth={9} strokeLinecap="round" />
+        </g>
+      );
+    case "chullo": // simple woven cap with earflaps
+      return (
+        <g>
+          <path d="M -70 -20 Q -74 -88 0 -100 Q 74 -88 70 -20 L 58 14 L 48 -26 Q 0 -48 -48 -26 L -58 14 Z" fill={color} {...s} />
+          <path d="M -62 -52 L -44 -68 L -26 -54 L -8 -70 L 10 -56 L 28 -70 L 46 -54 L 62 -62" stroke={palette.gold} strokeWidth={7} fill="none" strokeLinejoin="round" />
+        </g>
+      );
     default:
       return null;
   }
@@ -379,6 +414,44 @@ const HeldProp: React.FC<{kind: Holding; x: number; y: number; angle: number; fr
           ))}
         </g>
       );
+    case "shell": // conch trumpet (pututu)
+      return (
+        <g transform={`translate(${x} ${y})`}>
+          <path d="M -34 4 Q -10 -34 40 -44 Q 92 -48 96 -6 Q 92 40 44 36 Q 0 34 -34 4 Z" fill="#F3D9B8" {...s} strokeWidth={6} />
+          <path d="M 34 -40 Q 22 -6 36 34 M 8 -28 Q 0 0 10 24" stroke={INK} strokeWidth={4} fill="none" />
+          <path d="M 62 -30 Q 88 -20 84 8 Q 72 26 56 20 Q 74 -4 62 -30 Z" fill="#E58E7A" stroke={INK} strokeWidth={4} />
+          <path d="M -34 4 L -48 8" stroke={INK} strokeWidth={14} strokeLinecap="round" />
+        </g>
+      );
+    case "khipu":
+      return (
+        <g transform={`translate(${x} ${y})`}>
+          <path d="M -48 0 Q 0 16 48 0" stroke={INK} strokeWidth={15} fill="none" strokeLinecap="round" />
+          <path d="M -48 0 Q 0 16 48 0" stroke="#D9B77E" strokeWidth={8} fill="none" strokeLinecap="round" />
+          {[-38, -22, -6, 10, 26, 40].map((kx, i) => {
+            const sw = Math.sin(frame / 6 + i * 0.6) * 9;
+            const c = ["#B83A2E", "#E8D6AE", "#2F7A8A", "#D69E2E", "#E8D6AE", "#7A4A2C"][i];
+            const kd = `M ${kx} 6 Q ${kx + sw * 0.3} 50 ${kx + sw} ${92 + (i % 3) * 14}`;
+            return (
+              <g key={kx}>
+                <path d={kd} stroke={INK} strokeWidth={10} fill="none" strokeLinecap="round" />
+                <path d={kd} stroke={c} strokeWidth={5} fill="none" strokeLinecap="round" />
+                <circle cx={kx + sw * 0.4} cy={48 + (i % 2) * 16} r={7} fill={c} stroke={INK} strokeWidth={3} />
+              </g>
+            );
+          })}
+        </g>
+      );
+    case "basket": // woven carrying basket with a fish tail poking out
+      return (
+        <g transform={`translate(${x} ${y})`}>
+          <path d="M 6 -34 Q 20 -78 2 -100 L 30 -84 L 56 -104 Q 46 -70 34 -32 Z" fill="#9FC4D2" {...s} />
+          <path d="M -42 -36 L 50 -36 L 40 42 Q 4 54 -32 42 Z" fill="#C98E4A" {...s} strokeWidth={6} />
+          <path d="M -38 -14 L 46 -14 M -35 10 L 43 10 M -16 -34 L -10 44 M 8 -34 L 8 46 M 30 -34 L 24 44" stroke="#7E5028" strokeWidth={5} />
+          <path d="M -46 -36 L 54 -36" stroke={INK} strokeWidth={14} strokeLinecap="round" />
+          <path d="M -46 -36 L 54 -36" stroke="#E0AE68" strokeWidth={7} strokeLinecap="round" />
+        </g>
+      );
     default:
       return null;
   }
@@ -421,6 +494,9 @@ export const Character: React.FC<CharacterProps> = ({
     hair: "",
     ruff: false,
     skin: palette.skin,
+    tunic: false,
+    earDiscs: false,
+    feet: INK,
     ...outfit,
   };
 
@@ -439,19 +515,32 @@ export const Character: React.FC<CharacterProps> = ({
       <g transform={`rotate(${p.bodyLean} 0 ${hipY})`}>
         {/* back limbs */}
         <path d={legB.d} {...limbStyle} />
-        <ellipse cx={legB.ex + 10} cy={legB.ey} rx={20} ry={10} fill={INK} />
+        <ellipse cx={legB.ex + 10} cy={legB.ey} rx={20} ry={10} fill={o.feet} stroke={INK} strokeWidth={o.feet === INK ? 0 : 4} />
         <path d={armB.d} {...limbStyle} />
         <circle cx={armB.ex} cy={armB.ey} r={11} fill={o.skin} stroke={INK} strokeWidth={5} />
         {/* front leg */}
         <path d={legF.d} {...limbStyle} />
-        <ellipse cx={legF.ex + 10} cy={legF.ey} rx={20} ry={10} fill={INK} />
+        <ellipse cx={legF.ex + 10} cy={legF.ey} rx={20} ry={10} fill={o.feet} stroke={INK} strokeWidth={o.feet === INK ? 0 : 4} />
         {/* torso */}
         <rect x={-50} y={-282} width={100} height={142} rx={46} fill={o.coat} stroke={INK} strokeWidth={LINE} />
-        <path d="M 0 -270 L 0 -150" stroke={o.coatTrim} strokeWidth={6} strokeLinecap="round" />
-        <rect x={-48} y={-178} width={96} height={12} fill={INK} opacity={0.85} />
-        {[-250, -224, -198].map((by) => (
-          <circle key={by} cx={10} cy={by} r={4.5} fill={palette.gold} stroke={INK} strokeWidth={2} />
-        ))}
+        {o.tunic ? (
+          <g>
+            <path d="M -20 -281 L 0 -256 L 20 -281" fill={o.skin} stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+            <rect x={-48} y={-204} width={96} height={30} fill={o.coatTrim} stroke={INK} strokeWidth={3} />
+            {[-36, -12, 12, 36].map((bx, i) => (
+              <path key={bx} d={`M ${bx - 9} -189 L ${bx} -199 L ${bx + 9} -189 L ${bx} -179 Z`} fill={i % 2 ? palette.white : palette.gold} stroke={INK} strokeWidth={2} />
+            ))}
+            <path d="M -40 -154 L 40 -154" stroke={o.coatTrim} strokeWidth={9} strokeLinecap="round" />
+          </g>
+        ) : (
+          <g>
+            <path d="M 0 -270 L 0 -150" stroke={o.coatTrim} strokeWidth={6} strokeLinecap="round" />
+            <rect x={-48} y={-178} width={96} height={12} fill={INK} opacity={0.85} />
+            {[-250, -224, -198].map((by) => (
+              <circle key={by} cx={10} cy={by} r={4.5} fill={palette.gold} stroke={INK} strokeWidth={2} />
+            ))}
+          </g>
+        )}
         {/* front arm */}
         <path d={armF.d} {...limbStyle} />
         <circle cx={armF.ex} cy={armF.ey} r={11} fill={o.skin} stroke={INK} strokeWidth={5} />
@@ -482,6 +571,13 @@ export const Character: React.FC<CharacterProps> = ({
             <path d="M -26 16 Q -12 8 0 14 Q 12 8 26 16 Q 12 22 0 18 Q -12 22 -26 16 Z" fill="#3A2A1E" stroke={INK} strokeWidth={3} />
           )}
           <Mouth expression={expression} talk={talk} />
+          {o.earDiscs &&
+            [-70, 70].map((ex) => (
+              <g key={ex}>
+                <circle cx={ex} cy={22} r={21} fill={palette.amber} stroke={INK} strokeWidth={5} />
+                <circle cx={ex} cy={22} r={11} fill={palette.gold} stroke={INK} strokeWidth={3} />
+              </g>
+            ))}
           <HatShape hat={o.hat} color={o.hatColor} />
         </g>
       </g>

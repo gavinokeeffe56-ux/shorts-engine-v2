@@ -1,0 +1,26 @@
+{
+ "title": "How the Inca emperor got fresh fish in the mountains",
+ "tiktok_title": "The Inca emperor lived two miles up in the Andes and ate fresh fish from the sea",
+ "youtube_title": "The Inca emperor lived two miles up in the Andes and ate fresh fish from the sea #shorts",
+ "caption": "No horses, no wheels, and a very long way from the beach. #history #inca #peru #andes #archaeology",
+ "first_comment": "One grass bridge from the Inca road lives on: communities at Q'eswachaka, Peru, weave it again by hand every year. Would you walk across it?",
+ "hook_options": [
+  "The Inca emperor lived two miles up in the Andes... and ate fresh fish from the sea.",
+  "The Inca had no horses and no wheels. Their fish delivery took under two days.",
+  "In 1500, the fastest delivery service in the Americas ran on foot."
+ ],
+ "hook_scores": {
+  "The Inca emperor lived two miles up in the Andes... and ate fresh fish from the sea": "spec 5, gap 5, stakes 3, clear 5, picture 5 = 23",
+  "The Inca had no horses and no wheels. Their fish delivery took under two days": "spec 4, gap 4, stakes 3, clear 4, picture 4 = 19 (spoils the time)",
+  "In 1500, the fastest delivery service in the Americas ran on foot": "spec 4, gap 4, stakes 3, clear 4, picture 3 = 18 (superlative unsourced)",
+  "The Inca had no horses and no wheels. Their messages still crossed the Andes in days": "spec 4, gap 4, stakes 3, clear 4, picture 3 = 18",
+  "One emperor's dinner needed a hundred runners": "spec 3, gap 5, stakes 3, clear 4, picture 4 = 19 (number unsourced)",
+  "This fish ran 200 miles up a mountain": "spec 4, gap 5, stakes 3, clear 3, picture 4 = 19",
+  "The Inca built same-week delivery 500 years before the internet": "spec 3, gap 4, stakes 3, clear 4, picture 2 = 16 (cliche)",
+  "Fresh fish goes bad in two days. The Inca emperor's came from 200 miles away": "spec 4, gap 4, stakes 4, clear 3, picture 3 = 18 (spoilage claim unsourced)",
+  "A seashell trumpet meant one thing: run": "spec 4, gap 4, stakes 3, clear 4, picture 4 = 19",
+  "Five hundred years ago, a message left Cusco. Nobody has read it": "spec 3, gap 5, stakes 4, clear 4, picture 2 = 18 (overclaims)"
+ },
+ "word_count": 189,
+ "est_seconds": 67
+}

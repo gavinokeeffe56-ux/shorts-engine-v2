@@ -1,0 +1,24 @@
+{
+  "slug": "inca-chasqui",
+  "idea": "How fresh sea fish reached the Inca emperor two miles up in the Andes in under two days: the chaski relay, stop by stop, and the knotted-cord messages the same runners carried that nobody can fully read",
+  "format": "map-race",
+  "style": {"grade": "vivid", "captions": "boxed", "transition": "whip", "cards": "parchment", "punch": 1.1},
+  "music": "NEW: andean_run - bright, driving Andean chase: charango strums, panpipes, bombo drum, about 125 bpm, leaves room for a narrator, short triumphant finish",
+  "narrator": "Harrison",
+  "tone": "triumphant",
+  "era": "early modern",
+  "region": "Americas",
+  "setting": "Inca Peru around 1500: high-altitude cobalt sky, snow peaks, fitted-stone Cusco terraces, thatched relay huts, stone road, a Pacific beach at dawn, coastal desert, a grass bridge over a canyon, a painted relief map of southern Peru; one Jesuit priest's writing desk by day; a museum case; golden-hour ridge ending",
+  "reasons": {
+    "idea": "Exploit the queue: highest-scoring idea (64) and it passes every variety rule. No trend evidence: Virlo not connected, vidIQ at 7 credits (floor 10), collector sees one account. Angle sharpened from 'messages crossed an empire' to 'fresh fish in the mountains': one object, one clock.",
+    "format": "Explore: map-race has never been used; the story is a race against spoilage with stops.",
+    "grade": "Vivid suits high-altitude light and an adventure; last used 4 episodes ago, and it cannot repeat classic.",
+    "captions": "Boxed reads best over a detailed map; only used once so far.",
+    "transition": "Whip matches a relay race's speed; last used in episode 1.",
+    "cards": "Parchment cards label the stops on the map.",
+    "music": "Explore: no library bed is upbeat; an Andean chase track is reusable.",
+    "narrator": "Exploit: Harrison is the main voice; Sterling was tested two episodes ago.",
+    "setting": "First episode in the Americas; early modern Americas is a new era-region pair, and mountains are a new world.",
+    "learning": "Fewer than 10 episodes have 72-hour stats, so no exploit/explore scoring yet."
+  }
+}
