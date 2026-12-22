@@ -1,0 +1,36 @@
+{
+ "title": "The first Christmas card was a way out of writing letters",
+ "tiktok_title": "In 1843, a man with too many Christmas letters printed the first Christmas card",
+ "youtube_title": "In 1843, a man with too many Christmas letters printed the first Christmas card #shorts",
+ "caption": "A busy Londoner, a pile of unanswered mail, and one picture that started a December habit. #history #christmas #victorian #christmascard #london",
+ "first_comment": "Cole sold the leftover cards under a pen name, Felix Summerly, through the art business he ran. Do you still send Christmas cards?",
+ "youtube_tags": [
+  "history",
+  "christmas",
+  "christmas card",
+  "victorian",
+  "henry cole",
+  "penny post",
+  "london",
+  "shorts"
+ ],
+ "hook_options": [
+  "In 1843, one man had too many Christmas letters to answer... so he printed the first Christmas card.",
+  "The first Christmas card was invented to get out of writing letters.",
+  "The first Christmas card cost a shilling, and showed a child drinking wine."
+ ],
+ "hook_scores": {
+  "In 1843, one man had too many Christmas letters to answer... so he printed the first Christmas card": "spec 5, gap 4, stakes 3, clear 5, picture 5 = 22",
+  "The first Christmas card was invented to get out of writing letters": "spec 3, gap 4, stakes 2, clear 5, picture 3 = 17",
+  "The first Christmas card showed a child drinking wine": "spec 4, gap 5, stakes 3, clear 5, picture 4 = 21 (spends the twist in second one)",
+  "Your Christmas cards exist because one man hated answering mail": "spec 2, gap 4, stakes 2, clear 5, picture 3 = 16 ('hated' overstates)",
+  "A one-shilling Christmas card from 1843 sold for about 20,000 pounds": "spec 5, gap 3, stakes 3, clear 4, picture 3 = 18 (spoils the button)",
+  "The man who brought in cheap post started the Christmas card habit": "spec 3, gap 3, stakes 2, clear 3, picture 2 = 13",
+  "In 1843, the first Christmas card caused a scandal": "spec 4, gap 4, stakes 3, clear 4, picture 2 = 17",
+  "Christmas cards started as a time-saving hack": "spec 2, gap 3, stakes 2, clear 4, picture 2 = 13",
+  "Only a few of the first 1,000 Christmas cards still exist": "spec 4, gap 3, stakes 2, clear 4, picture 3 = 16",
+  "Victorian London had a Christmas mail problem": "spec 3, gap 3, stakes 2, clear 4, picture 3 = 15"
+ },
+ "word_count": 190,
+ "est_seconds": 65
+}

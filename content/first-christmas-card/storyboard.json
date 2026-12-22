@@ -1,0 +1,310 @@
+{
+ "id": "first-christmas-card",
+ "title": "The first Christmas card was a way out of writing letters",
+ "format": "one-object",
+ "style": {
+  "grade": "sepia",
+  "captions": "pop",
+  "transition": "zoom",
+  "cards": "gold",
+  "punch": 1.0
+ },
+ "voiceover": {
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261222_185030_c851e7db-e2f9-4386-bb2b-77fa5a4c5acd.mp3",
+  "voice": "Harrison",
+  "tempo": 1.15,
+  "maxPause": 0.35
+ },
+ "music": {
+  "track": "victorian_card",
+  "volume": 0.15,
+  "endVolume": 0.4
+ },
+ "minSeconds": 61.5,
+ "narration": "In eighteen forty-three, one man had too many Christmas letters to answer... so he printed the first Christmas card. Henry Cole was a busy London civil servant. Three years earlier, he'd helped bring in the Penny Post. Now anyone could send a letter for a penny. And at Christmas, everyone did. Every December, Cole's mail piled up, unanswered. So he asked an artist friend, John Callcott Horsley, for a picture. In the middle, three generations of a family raise a toast. On each side, people feed the hungry and clothe the poor. Beneath the family: A Merry Christmas and a Happy New Year to You. A printer made a thousand copies. Cole sent his own, then sold the rest for a shilling each. Pricey. By most accounts, a flop. But look closely at the middle... A small child is drinking wine. Temperance campaigners were not amused. Still, the idea caught on. By the eighteen eighties, Victorians sent them by the millions. Cole's original? Fewer than thirty survive. In two thousand one, one sold for around twenty thousand pounds. Not bad for a man who just wanted fewer letters to answer.",
+ "captionMap": [
+  {
+   "phrase": "eighteen forty-three",
+   "text": "1843"
+  },
+  {
+   "phrase": "a thousand",
+   "text": "1,000"
+  },
+  {
+   "phrase": "eighteen eighties",
+   "text": "1880s"
+  },
+  {
+   "phrase": "thirty",
+   "text": "30"
+  },
+  {
+   "phrase": "two thousand one",
+   "text": "2001"
+  },
+  {
+   "phrase": "twenty thousand pounds",
+   "text": "£20,000"
+  }
+ ],
+ "keywords": [
+  "1843",
+  "many",
+  "first",
+  "card.",
+  "Penny",
+  "penny.",
+  "everyone",
+  "unanswered.",
+  "Horsley,",
+  "toast.",
+  "hungry",
+  "poor.",
+  "1,000",
+  "shilling",
+  "Pricey.",
+  "flop.",
+  "closely",
+  "child",
+  "wine.",
+  "amused.",
+  "millions.",
+  "30",
+  "2001",
+  "£20,000",
+  "fewer"
+ ],
+ "shots": [
+  {
+   "scene": "LetterAvalanche",
+   "at": "In eighteen forty-three,",
+   "card": [
+    "LONDON",
+    "1843"
+   ],
+   "note": "snowy night, gaslit London window; a clerk in a cluttered study is buried under a growing landslide of envelopes, candle flickering, snow falling outside; slow push in"
+  },
+  {
+   "scene": "CardReveal",
+   "at": "so he printed",
+   "beats": {
+    "card": "card."
+   },
+   "note": "the hero card (a hand-coloured triptych with a trellis frame) spins up out of the envelope pile and settles face-on, warm glow, sparkles"
+  },
+  {
+   "scene": "ColeStreet",
+   "at": "Henry Cole was",
+   "note": "Henry Cole in top hat and frock coat strides along a snowy Whitehall-style street of stone government offices with lit windows, papers under his arm"
+  },
+  {
+   "scene": "PennyPostCounter",
+   "at": "Three years earlier,",
+   "card": [
+    "1840",
+    "THE PENNY POST"
+   ],
+   "note": "a busy post office counter; a giant one-penny stamp design (a generic profile in black) slams down; clerks and customers"
+  },
+  {
+   "scene": "LettersMap",
+   "at": "Now anyone could",
+   "note": "parchment map of Britain; envelopes fly along red dotted routes between towns"
+  },
+  {
+   "scene": "ChristmasRush",
+   "at": "And at Christmas,",
+   "note": "crowd queueing in the snow outside the post office with letters and parcels, holly wreath on the door"
+  },
+  {
+   "scene": "MailPile",
+   "at": "Every December,",
+   "note": "Cole at his desk as letters drop in through the door slot and the pile climbs; he sighs, a clock ticks"
+  },
+  {
+   "scene": "ArtistStudio",
+   "at": "So he asked",
+   "note": "Horsley at an easel in a skylit studio sketching, Cole pointing at the sketch"
+  },
+  {
+   "scene": "CardCentre",
+   "at": "In the middle,",
+   "note": "the card's centre panel fills the frame: three generations at a table raising glasses, candles, a roast"
+  },
+  {
+   "scene": "CardSides",
+   "at": "On each side,",
+   "note": "pan across the side panels: on the left people handing out food, on the right a coat being given to a poor man; black-and-white line style"
+  },
+  {
+   "scene": "CardBanner",
+   "at": "Beneath the family:",
+   "note": "the ribbon banner beneath the family scene on the card unrolls with the greeting lettering"
+  },
+  {
+   "scene": "PrintShop",
+   "at": "A printer made",
+   "card": [
+    "1,000",
+    "COPIES"
+   ],
+   "note": "lithographic press stamping cards; a stack of cards grows; colourist brushing colour"
+  },
+  {
+   "scene": "ShopWindow",
+   "at": "Cole sent his",
+   "card": [
+    "1 SHILLING",
+    "EACH"
+   ],
+   "note": "a shop window display of the cards with a price tag, Cole posting a bundle of his own"
+  },
+  {
+   "scene": "PassersBy",
+   "at": "Pricey.",
+   "beats": {
+    "flop": "flop."
+   },
+   "note": "shoppers peer at the price tag, raise eyebrows and walk on; the shop window stays full"
+  },
+  {
+   "scene": "MagnifyCard",
+   "at": "But look closely",
+   "note": "a magnifying glass slides over the centre panel"
+  },
+  {
+   "scene": "WineChild",
+   "at": "A small child",
+   "beats": {
+    "wine": "wine."
+   },
+   "note": "close on the small child in the card lifting a big glass of red wine, grown-ups beaming"
+  },
+  {
+   "scene": "TemperanceFrown",
+   "at": "Temperance campaigners",
+   "note": "stern temperance campaigners with a TEMPERANCE banner and a newspaper, arms folded, tutting"
+  },
+  {
+   "scene": "IdeaSpreads",
+   "at": "Still, the idea",
+   "note": "a single card multiplies into dozens fanning out across the frame"
+  },
+  {
+   "scene": "Parlour1880s",
+   "at": "By the eighteen",
+   "card": [
+    "1880s",
+    "MILLIONS SENT"
+   ],
+   "note": "an 1880s parlour mantelpiece crowded with Christmas cards, fire glowing, a postman at the snowy door with an overflowing sack"
+  },
+  {
+   "scene": "MuseumCase",
+   "at": "Cole's original?",
+   "card": [
+    "FEWER THAN 30",
+    "SURVIVE"
+   ],
+   "note": "the original card under glass in a dark museum case with a spotlight"
+  },
+  {
+   "scene": "AuctionRoom",
+   "at": "In two thousand",
+   "card": [
+    "2001",
+    "ABOUT £20,000"
+   ],
+   "beats": {
+    "pounds": "pounds."
+   },
+   "note": "an auction room, paddles up, the auctioneer's gavel comes down"
+  },
+  {
+   "scene": "FeetUp",
+   "at": "Not bad for",
+   "note": "Cole relaxed in an armchair by the fire, feet up, one card on the mantel, snow outside; the empty desk behind him"
+  }
+ ],
+ "sfx": [
+  {
+   "id": "wind",
+   "at": "In eighteen forty-three,",
+   "offset": 0,
+   "volume": 0.2
+  },
+  {
+   "id": "impact",
+   "at": "card.",
+   "offset": 0,
+   "volume": 0.35
+  },
+  {
+   "id": "impact",
+   "at": "Penny Post.",
+   "offset": 0,
+   "volume": 0.3
+  },
+  {
+   "id": "whoosh",
+   "at": "Now anyone could",
+   "offset": -0.15,
+   "volume": 0.25
+  },
+  {
+   "id": "bazaar",
+   "at": "And at Christmas,",
+   "offset": 0,
+   "volume": 0.2
+  },
+  {
+   "id": "whoosh",
+   "at": "So he asked",
+   "offset": -0.15,
+   "volume": 0.2
+  },
+  {
+   "id": "coins",
+   "at": "shilling each.",
+   "offset": 0,
+   "volume": 0.4
+  },
+  {
+   "id": "whoosh",
+   "at": "But look closely",
+   "offset": -0.15,
+   "volume": 0.25
+  },
+  {
+   "id": "impact",
+   "at": "wine.",
+   "offset": 0,
+   "volume": 0.4
+  },
+  {
+   "id": "whoosh",
+   "at": "Still, the idea",
+   "offset": -0.15,
+   "volume": 0.25
+  },
+  {
+   "id": "fire_loop",
+   "at": "By the eighteen",
+   "offset": 0,
+   "volume": 0.18
+  },
+  {
+   "id": "impact",
+   "at": "pounds.",
+   "offset": 0,
+   "volume": 0.35
+  },
+  {
+   "id": "fire_loop",
+   "at": "Not bad for",
+   "offset": 0,
+   "volume": 0.2
+  }
+ ]
+}

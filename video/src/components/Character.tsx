@@ -17,7 +17,7 @@ export type Expression =
   | "laugh"
   | "thinking";
 
-export type Hat = "none" | "morion" | "tudorCap" | "tricorn" | "crown" | "captain" | "plumed" | "sailorCap" | "turban" | "kufi" | "fedora" | "schoolCap" | "chaskiFeathers" | "mascapaicha" | "chullo";
+export type Hat = "none" | "morion" | "tudorCap" | "tricorn" | "crown" | "captain" | "plumed" | "sailorCap" | "turban" | "kufi" | "fedora" | "schoolCap" | "chaskiFeathers" | "mascapaicha" | "chullo" | "topHat" | "bonnet";
 export type Holding = "none" | "torch" | "axe" | "spyglass" | "barrel" | "hourglass" | "staff" | "quill" | "coin" | "briefcase" | "umbrella" | "newspaper" | "camera" | "flowers" | "shell" | "khipu" | "basket";
 export type Beard = "none" | "pointed" | "full" | "mustache";
 
@@ -243,6 +243,23 @@ const HatShape: React.FC<{hat: Hat; color: string}> = ({hat, color}) => {
         <g>
           <path d="M -66 -40 Q -70 -96 0 -98 Q 58 -100 84 -70 Q 70 -60 66 -40 Z" fill={color} {...s} />
           <path d="M -68 -44 L 68 -44" stroke={INK} strokeWidth={10} strokeLinecap="round" />
+        </g>
+      );
+    case "topHat": // Victorian silk top hat
+      return (
+        <g>
+          <ellipse cx={0} cy={-60} rx={88} ry={15} fill={color} {...s} />
+          <path d="M -50 -64 L -54 -168 Q 0 -178 54 -168 L 50 -64 Z" fill={color} {...s} />
+          <path d="M -51 -80 L 51 -80" stroke="#6A1E1E" strokeWidth={12} />
+          <path d="M -32 -150 L -30 -96" stroke="#FFFFFF" strokeWidth={5} opacity={0.18} strokeLinecap="round" />
+        </g>
+      );
+    case "bonnet": // Victorian bonnet framing the face, tied with a ribbon
+      return (
+        <g>
+          <path d="M -84 20 Q -96 -96 0 -104 Q 96 -96 84 20 Q 70 -60 0 -66 Q -70 -60 -84 20 Z" fill={color} {...s} />
+          <path d="M -62 -40 Q 0 -80 62 -40" stroke="#F3E3C3" strokeWidth={7} fill="none" />
+          <path d="M -70 40 Q -40 70 -10 74 M 70 40 Q 40 70 10 74" stroke="#B83A2E" strokeWidth={7} fill="none" strokeLinecap="round" />
         </g>
       );
     case "fedora": // 1920s-30s felt hat with a band
