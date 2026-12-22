@@ -32,5 +32,41 @@
   "Victorian London had a Christmas mail problem": "spec 3, gap 3, stakes 2, clear 4, picture 3 = 15"
  },
  "word_count": 190,
- "est_seconds": 65
+ "est_seconds": 66,
+ "factcheck": "independent agent: 46 items checked; round 1: 2 fixes (greeting position, sales overstated); round 2: 1 fix (pronoun); final ALL PASS",
+ "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-51142923256/first-christmas-card-v1.mp4",
+ "render_run": 51142923256,
+ "duration": 66.4,
+ "qa": {
+  "pass": true,
+  "fails": [],
+  "notes": [
+   "duration 66.40s",
+   "loudness -14.1 LUFS",
+   "true peak -1.5 dBTP",
+   "black stretches: none",
+   "frozen picture at: none",
+   "caption words starting inside pauses: none"
+  ],
+  "contact_sheet": "checked by eye: pass"
+ },
+ "credits": {
+  "higgsfield": 14.2,
+  "vidiq": 0,
+  "virlo": 0
+ },
+ "posts": [
+  {
+   "network": "tiktok",
+   "metricool_id": 481089376,
+   "scheduled": "2026-12-23T18:00:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=92432413472735716"
+  },
+  {
+   "network": "youtube",
+   "metricool_id": 481089376,
+   "scheduled": "2026-12-23T18:00:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=92432413472735716"
+  }
+ ]
 }

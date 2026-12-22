@@ -1,224 +1,268 @@
 {
-  "episodes": [
+ "episodes": [
+  {
+   "slug": "armada",
+   "date": "2026-12-17",
+   "title": "The Spanish Armada lost to 8 burning ships and the weather",
+   "format": "paradox",
+   "style": {
+    "grade": "classic",
+    "captions": "pop",
+    "transition": "whip",
+    "cards": "gold",
+    "punch": 1
+   },
+   "music": "epic_naval",
+   "narrator": "Harrison",
+   "tone": "dramatic",
+   "era": "early modern",
+   "region": "Europe",
+   "setting": "night sea, storms, parchment maps",
+   "status": "scheduled",
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-49976868977/armada-v5.mp4",
+   "posts": [
     {
-      "slug": "armada",
-      "date": "2026-12-17",
-      "title": "The Spanish Armada lost to 8 burning ships and the weather",
-      "format": "paradox",
-      "style": {
-        "grade": "classic",
-        "captions": "pop",
-        "transition": "whip",
-        "cards": "gold",
-        "punch": 1
-      },
-      "music": "epic_naval",
-      "narrator": "Harrison",
-      "tone": "dramatic",
-      "era": "early modern",
-      "region": "Europe",
-      "setting": "night sea, storms, parchment maps",
-      "status": "scheduled",
-      "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-49976868977/armada-v5.mp4",
-      "posts": [
-        {
-          "network": "tiktok",
-          "metricool_id": 473537187,
-          "scheduled": "2026-12-17T18:00:00-08:00",
-          "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6777569399453955784"
-        },
-        {
-          "network": "youtube",
-          "metricool_id": 473537187,
-          "scheduled": "2026-12-17T18:00:00-08:00",
-          "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6777569399453955784"
-        }
-      ],
-      "stats_72h": {
-        "network": "tiktok",
-        "views": 41,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "checked": "2026-12-21"
-      },
-      "stats_note": "Read 2026-12-21 (about 88 h after posting); Metricool showed the same 41 views on Dec 20, so its count may lag."
+     "network": "tiktok",
+     "metricool_id": 473537187,
+     "scheduled": "2026-12-17T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6777569399453955784"
     },
     {
-      "slug": "mansa-musa",
-      "date": "2026-12-17",
-      "title": "Gold got cheap in Cairo for about 12 years. The cause was one visitor",
-      "format": "hidden-reason",
-      "style": {
-        "grade": "vivid",
-        "captions": "chunk",
-        "transition": "zoom",
-        "cards": "parchment",
-        "punch": 1.1
-      },
-      "music": "desert_caravan (new)",
-      "narrator": "Harrison",
-      "tone": "wry",
-      "era": "medieval",
-      "region": "Africa",
-      "setting": "Sahara caravan, Mali court, Cairo market by day, dusk ending",
-      "status": "scheduled",
-      "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-50133264503/mansa-musa-v1.mp4",
-      "posts": [
-        {
-          "network": "tiktok",
-          "metricool_id": 473535389,
-          "scheduled": "2026-12-18T18:00:00-08:00",
-          "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6027008422837402111"
-        },
-        {
-          "network": "youtube",
-          "metricool_id": 473535389,
-          "scheduled": "2026-12-18T18:00:00-08:00",
-          "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6027008422837402111"
-        }
-      ],
-      "stats_72h": null,
-      "networks_note": "TikTok and YouTube Shorts (owner approved the connected YouTube channel for this episode); no Instagram connected.",
-      "stats_note": "2026-12-21: TikTok views so far 99 (0 likes, comments, shares) per Metricool, unchanged from Dec 20; 72-hour mark not reached at this run."
-    },
-    {
-      "slug": "rosetta-stone",
-      "date": "2026-12-18",
-      "title": "This broken stone let us read hieroglyphs again",
-      "format": "one-object",
-      "style": {
-        "grade": "sepia",
-        "captions": "boxed",
-        "transition": "cut",
-        "cards": "stamp",
-        "punch": 0.9
-      },
-      "music": "dark_mystery",
-      "narrator": "Harrison",
-      "tone": "mysterious",
-      "era": "early modern",
-      "region": "Africa",
-      "setting": "Nile delta fort at Rashid 1799, Alexandria quay 1801, London and Paris studies by candlelight, Memphis temple 196 BC, museum glass today",
-      "status": "scheduled",
-      "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-50375432367/rosetta-stone-v4.mp4",
-      "posts": [
-        {
-          "network": "tiktok",
-          "metricool_id": 475056920,
-          "scheduled": "2026-12-19T18:00:00-08:00",
-          "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-3451866983872247654"
-        }
-      ],
-      "stats_72h": null,
-      "networks_note": "TikTok only: the brand's connected YouTube channel is the excluded one; no Instagram connected.",
-      "stats_note": "2026-12-21: TikTok views so far 102 (0 likes, comments, shares) per Metricool, unchanged from Dec 20; 72-hour mark not reached at this run."
-    },
-    {
-      "slug": "hachiko",
-      "date": "2026-12-19",
-      "title": "Shibuya got a statue of a dog. The dog came to see it",
-      "format": "unlikely-hero",
-      "style": {
-        "grade": "dusk",
-        "captions": "pop",
-        "transition": "slide",
-        "cards": "gold",
-        "punch": 0.8
-      },
-      "music": "tender_waiting (new)",
-      "narrator": "Sterling",
-      "tone": "dramatic",
-      "era": "modern",
-      "region": "Asia",
-      "setting": "1920s-30s Tokyo: wooden Shibuya station at dusk, electric and steam trains, tiled-roof streets, seasons turning, a foundry and wartime furnace, neon Shibuya today, a university campus under ginkgo trees",
-      "status": "scheduled",
-      "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-50526271643/hachiko-v1.mp4",
-      "posts": [
-        {
-          "network": "tiktok",
-          "metricool_id": 476203437,
-          "scheduled": "2026-12-20T18:00:00-08:00",
-          "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-1032423563705627040"
-        }
-      ],
-      "stats_72h": null,
-      "networks_note": "TikTok only: the brand's connected YouTube channel is the excluded one; no Instagram connected.",
-      "stats_note": "2026-12-21: published on TikTok Dec 20 18:00 PT; no stats in Metricool yet."
-    },
-    {
-      "slug": "moai-walked",
-      "date": "2026-12-20",
-      "title": "The islanders said their statues walked. Then a replica did",
-      "format": "myth-reality",
-      "style": {
-        "grade": "classic",
-        "captions": "chunk",
-        "transition": "zoom",
-        "cards": "stamp",
-        "punch": 1.0
-      },
-      "music": "island_walk (new)",
-      "narrator": "Harrison",
-      "tone": "mysterious",
-      "era": "medieval",
-      "region": "Oceania",
-      "setting": "Rapa Nui: coastal ahu by day, a starry mana night, sled-and-logs guess, the moai roads map, fallen road statues, a 2012 field test with a concrete copy, a kitchen fridge gag, a study desk, golden-hour coast",
-      "status": "scheduled",
-      "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-50666921254/moai-walked-v2.mp4",
-      "posts": [
-        {
-          "network": "tiktok",
-          "metricool_id": 477680862,
-          "scheduled": "2026-12-21T18:00:00-08:00",
-          "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=4767143700292650075"
-        },
-        {
-          "network": "youtube",
-          "metricool_id": 477680862,
-          "scheduled": "2026-12-21T18:00:00-08:00",
-          "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=4767143700292650075"
-        }
-      ],
-      "stats_72h": null,
-      "networks_note": "TikTok and YouTube Shorts: owner asked to post this episode to the connected YouTube channel (one-off exception to the RUN.md rule); no Instagram connected."
-    },
-    {
-      "slug": "inca-chasqui",
-      "date": "2026-12-21",
-      "title": "How the Inca emperor got fresh fish in the mountains",
-      "format": "map-race",
-      "style": {
-        "grade": "vivid",
-        "captions": "boxed",
-        "transition": "whip",
-        "cards": "parchment",
-        "punch": 1.1
-      },
-      "music": "andean_run (new)",
-      "narrator": "Harrison",
-      "tone": "triumphant",
-      "era": "early modern",
-      "region": "Americas",
-      "setting": "Inca Peru around 1500: high-altitude cobalt sky, snow peaks, fitted-stone Cusco terraces, thatched relay huts, stone road, a Pacific beach at dawn, coastal desert, a grass bridge over a canyon, a painted relief map of southern Peru; one Jesuit priest's writing desk by day; a museum case; golden-hour ridge ending",
-      "status": "scheduled",
-      "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-50874926981/inca-chasqui-v1.mp4",
-      "posts": [
-        {
-          "network": "tiktok",
-          "metricool_id": 479154035,
-          "scheduled": "2026-12-22T18:00:00-08:00",
-          "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-5802666872573834385"
-        },
-        {
-          "network": "youtube",
-          "metricool_id": 479154035,
-          "scheduled": "2026-12-22T18:00:00-08:00",
-          "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-5802666872573834385"
-        }
-      ],
-      "stats_72h": null,
-      "networks_note": "TikTok and YouTube Shorts (approved channel UCi8oDinmbnVPe4XwDAzXGIA confirmed connected); no Instagram connected."
+     "network": "youtube",
+     "metricool_id": 473537187,
+     "scheduled": "2026-12-17T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6777569399453955784"
     }
-  ]
+   ],
+   "stats_72h": {
+    "network": "tiktok",
+    "views": 41,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "checked": "2026-12-21"
+   },
+   "stats_note": "Read 2026-12-21 (about 88 h after posting); Metricool showed the same 41 views on Dec 20, so its count may lag."
+  },
+  {
+   "slug": "mansa-musa",
+   "date": "2026-12-17",
+   "title": "Gold got cheap in Cairo for about 12 years. The cause was one visitor",
+   "format": "hidden-reason",
+   "style": {
+    "grade": "vivid",
+    "captions": "chunk",
+    "transition": "zoom",
+    "cards": "parchment",
+    "punch": 1.1
+   },
+   "music": "desert_caravan (new)",
+   "narrator": "Harrison",
+   "tone": "wry",
+   "era": "medieval",
+   "region": "Africa",
+   "setting": "Sahara caravan, Mali court, Cairo market by day, dusk ending",
+   "status": "scheduled",
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-50133264503/mansa-musa-v1.mp4",
+   "posts": [
+    {
+     "network": "tiktok",
+     "metricool_id": 473535389,
+     "scheduled": "2026-12-18T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6027008422837402111"
+    },
+    {
+     "network": "youtube",
+     "metricool_id": 473535389,
+     "scheduled": "2026-12-18T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6027008422837402111"
+    }
+   ],
+   "stats_72h": {
+    "network": "tiktok",
+    "views": 99,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "checked": "2026-12-22"
+   },
+   "networks_note": "TikTok and YouTube Shorts (owner approved the connected YouTube channel for this episode); no Instagram connected.",
+   "stats_note": "2026-12-21: TikTok views so far 99 (0 likes, comments, shares) per Metricool, unchanged from Dec 20; 72-hour mark not reached at this run."
+  },
+  {
+   "slug": "rosetta-stone",
+   "date": "2026-12-18",
+   "title": "This broken stone let us read hieroglyphs again",
+   "format": "one-object",
+   "style": {
+    "grade": "sepia",
+    "captions": "boxed",
+    "transition": "cut",
+    "cards": "stamp",
+    "punch": 0.9
+   },
+   "music": "dark_mystery",
+   "narrator": "Harrison",
+   "tone": "mysterious",
+   "era": "early modern",
+   "region": "Africa",
+   "setting": "Nile delta fort at Rashid 1799, Alexandria quay 1801, London and Paris studies by candlelight, Memphis temple 196 BC, museum glass today",
+   "status": "scheduled",
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-50375432367/rosetta-stone-v4.mp4",
+   "posts": [
+    {
+     "network": "tiktok",
+     "metricool_id": 475056920,
+     "scheduled": "2026-12-19T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-3451866983872247654"
+    }
+   ],
+   "stats_72h": null,
+   "networks_note": "TikTok only: the brand's connected YouTube channel is the excluded one; no Instagram connected.",
+   "stats_note": "2026-12-21: TikTok views so far 102 (0 likes, comments, shares) per Metricool, unchanged from Dec 20; 72-hour mark not reached at this run."
+  },
+  {
+   "slug": "hachiko",
+   "date": "2026-12-19",
+   "title": "Shibuya got a statue of a dog. The dog came to see it",
+   "format": "unlikely-hero",
+   "style": {
+    "grade": "dusk",
+    "captions": "pop",
+    "transition": "slide",
+    "cards": "gold",
+    "punch": 0.8
+   },
+   "music": "tender_waiting (new)",
+   "narrator": "Sterling",
+   "tone": "dramatic",
+   "era": "modern",
+   "region": "Asia",
+   "setting": "1920s-30s Tokyo: wooden Shibuya station at dusk, electric and steam trains, tiled-roof streets, seasons turning, a foundry and wartime furnace, neon Shibuya today, a university campus under ginkgo trees",
+   "status": "scheduled",
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-50526271643/hachiko-v1.mp4",
+   "posts": [
+    {
+     "network": "tiktok",
+     "metricool_id": 476203437,
+     "scheduled": "2026-12-20T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-1032423563705627040"
+    }
+   ],
+   "stats_72h": null,
+   "networks_note": "TikTok only: the brand's connected YouTube channel is the excluded one; no Instagram connected.",
+   "stats_note": "2026-12-21: published on TikTok Dec 20 18:00 PT; no stats in Metricool yet."
+  },
+  {
+   "slug": "moai-walked",
+   "date": "2026-12-20",
+   "title": "The islanders said their statues walked. Then a replica did",
+   "format": "myth-reality",
+   "style": {
+    "grade": "classic",
+    "captions": "chunk",
+    "transition": "zoom",
+    "cards": "stamp",
+    "punch": 1.0
+   },
+   "music": "island_walk (new)",
+   "narrator": "Harrison",
+   "tone": "mysterious",
+   "era": "medieval",
+   "region": "Oceania",
+   "setting": "Rapa Nui: coastal ahu by day, a starry mana night, sled-and-logs guess, the moai roads map, fallen road statues, a 2012 field test with a concrete copy, a kitchen fridge gag, a study desk, golden-hour coast",
+   "status": "scheduled",
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-50666921254/moai-walked-v2.mp4",
+   "posts": [
+    {
+     "network": "tiktok",
+     "metricool_id": 477680862,
+     "scheduled": "2026-12-21T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=4767143700292650075"
+    },
+    {
+     "network": "youtube",
+     "metricool_id": 477680862,
+     "scheduled": "2026-12-21T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=4767143700292650075"
+    }
+   ],
+   "stats_72h": null,
+   "networks_note": "TikTok and YouTube Shorts: owner asked to post this episode to the connected YouTube channel (one-off exception to the RUN.md rule); no Instagram connected."
+  },
+  {
+   "slug": "inca-chasqui",
+   "date": "2026-12-21",
+   "title": "How the Inca emperor got fresh fish in the mountains",
+   "format": "map-race",
+   "style": {
+    "grade": "vivid",
+    "captions": "boxed",
+    "transition": "whip",
+    "cards": "parchment",
+    "punch": 1.1
+   },
+   "music": "andean_run (new)",
+   "narrator": "Harrison",
+   "tone": "triumphant",
+   "era": "early modern",
+   "region": "Americas",
+   "setting": "Inca Peru around 1500: high-altitude cobalt sky, snow peaks, fitted-stone Cusco terraces, thatched relay huts, stone road, a Pacific beach at dawn, coastal desert, a grass bridge over a canyon, a painted relief map of southern Peru; one Jesuit priest's writing desk by day; a museum case; golden-hour ridge ending",
+   "status": "scheduled",
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-50874926981/inca-chasqui-v1.mp4",
+   "posts": [
+    {
+     "network": "tiktok",
+     "metricool_id": 479154035,
+     "scheduled": "2026-12-22T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-5802666872573834385"
+    },
+    {
+     "network": "youtube",
+     "metricool_id": 479154035,
+     "scheduled": "2026-12-22T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-5802666872573834385"
+    }
+   ],
+   "stats_72h": null,
+   "networks_note": "TikTok and YouTube Shorts (approved channel UCi8oDinmbnVPe4XwDAzXGIA confirmed connected); no Instagram connected."
+  },
+  {
+   "slug": "first-christmas-card",
+   "date": "2026-12-22",
+   "title": "The first Christmas card was a way out of writing letters",
+   "format": "one-object",
+   "style": {
+    "grade": "sepia",
+    "captions": "pop",
+    "transition": "zoom",
+    "cards": "gold",
+    "punch": 1.0
+   },
+   "music": "victorian_card (new)",
+   "narrator": "Harrison",
+   "tone": "wry",
+   "era": "modern",
+   "region": "Europe",
+   "setting": "London, December 1843: snowy gaslit streets at night, warm candlelit interiors (a cluttered study, a skylit artist's studio, a lithographic print shop, a shop window), a post office counter, a temperance meeting; an 1880s parlour; a modern museum case and auction room for the ending",
+   "status": "scheduled",
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-51142923256/first-christmas-card-v1.mp4",
+   "posts": [
+    {
+     "network": "tiktok",
+     "metricool_id": 481089376,
+     "scheduled": "2026-12-23T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=92432413472735716"
+    },
+    {
+     "network": "youtube",
+     "metricool_id": 481089376,
+     "scheduled": "2026-12-23T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=92432413472735716"
+    }
+   ],
+   "stats_72h": null,
+   "networks_note": "TikTok and YouTube Shorts (approved channel UCi8oDinmbnVPe4XwDAzXGIA confirmed connected); no Instagram connected."
+  }
+ ]
 }

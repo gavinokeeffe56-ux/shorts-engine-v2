@@ -25,3 +25,9 @@
 - Hook shape used: "<ruler> lived <far, high place>... and ate <thing that can't be there>." One concrete object (a fish) and one clock carried a story that was abstract in the queue ("messages crossed an empire").
 - Fact-check lesson: museum counts in older articles go stale. Look for the newest scholarly count before writing "hundreds" or "about 800" (khipus: over 1,000 now).
 - Early TikTok views are 41, 99 and 102 for the first three posts, with no likes, comments or shares; the numbers did not move between the Dec 20 and Dec 21 checks.
+
+## 2026-12-22
+- Discovery still thin: Virlo not connected, vidIQ at 7 credits (floor 10; renews Jan 1), collector watches one account. The only new outliers were seasonal (historyhit medieval feast 5.55x, solstice 3.81x): a seasonal hint, not a two-signal trend. Made a seasonal idea (the first Christmas card, posting Dec 23) and said so.
+- Hook shape used: "In <year>, one <person> had too many <chore>... so he <invented the thing everyone now does>." A relatable annoyance in the first clause, a familiar object as the payoff.
+- Fact-check lessons: describe where text sits on an object only from a source that says so (the greeting sits beneath the family scene; the top line reads "To:"). When sources disagree on how something sold, write "by most accounts" instead of a flat claim. A pronoun after a list ("beneath them") can point at the wrong thing when heard; name it.
+- TikTok stats unchanged: armada 41, mansa-musa 99, rosetta-stone 102 views, no likes, comments or shares; hachiko and later not yet in Metricool analytics.
