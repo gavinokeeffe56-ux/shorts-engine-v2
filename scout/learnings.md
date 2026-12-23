@@ -31,3 +31,9 @@
 - Hook shape used: "In <year>, one <person> had too many <chore>... so he <invented the thing everyone now does>." A relatable annoyance in the first clause, a familiar object as the payoff.
 - Fact-check lessons: describe where text sits on an object only from a source that says so (the greeting sits beneath the family scene; the top line reads "To:"). When sources disagree on how something sold, write "by most accounts" instead of a flat claim. A pronoun after a list ("beneath them") can point at the wrong thing when heard; name it.
 - TikTok stats unchanged: armada 41, mansa-musa 99, rosetta-stone 102 views, no likes, comments or shares; hachiko and later not yet in Metricool analytics.
+
+## 2026-12-23
+- Discovery still thin: Virlo not connected, vidIQ at 7 credits (floor 10; renews Jan 1), collector watches one account. The same seasonal outliers held (historyhit medieval feast 5.94x, solstice 3.89x): a seasonal hint, not a two-signal trend. Made an anniversary pick (Apollo 8's Earthrise, taken Dec 24, 1968, posting Dec 24) and said so.
+- Hook shape used: "On <date>, <people> went to <place> to <do X>... and the <result> everyone remembers was <the opposite thing>." The paradox sits in one sentence; a quoted line from the record ("it's not scheduled") becomes the closing button.
+- Fact-check lessons: read the primary transcript, not retellings. A line marked "(Chuckle.)" is a joke and must be framed as one; popular articles also misattribute who said what (one major outlet gives Anders' line to Borman). Avoid "the photo that mattered" style claims that belittle the rest of a mission.
+- TikTok stats unchanged: armada 41, mansa-musa 99, rosetta-stone 102 views, no likes, comments or shares; hachiko and later not yet in Metricool analytics.

@@ -40,7 +40,7 @@
     "likes": 0,
     "comments": 0,
     "shares": 0,
-    "checked": "2026-12-21"
+    "checked": "2026-12-23"
    },
    "stats_note": "Read 2026-12-21 (about 88 h after posting); Metricool showed the same 41 views on Dec 20, so its count may lag."
   },
@@ -84,7 +84,7 @@
     "likes": 0,
     "comments": 0,
     "shares": 0,
-    "checked": "2026-12-22"
+    "checked": "2026-12-23"
    },
    "networks_note": "TikTok and YouTube Shorts (owner approved the connected YouTube channel for this episode); no Instagram connected.",
    "stats_note": "2026-12-21: TikTok views so far 99 (0 likes, comments, shares) per Metricool, unchanged from Dec 20; 72-hour mark not reached at this run."
@@ -117,7 +117,14 @@
      "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-3451866983872247654"
     }
    ],
-   "stats_72h": null,
+   "stats_72h": {
+    "network": "tiktok",
+    "views": 102,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "checked": "2026-12-23"
+   },
    "networks_note": "TikTok only: the brand's connected YouTube channel is the excluded one; no Instagram connected.",
    "stats_note": "2026-12-21: TikTok views so far 102 (0 likes, comments, shares) per Metricool, unchanged from Dec 20; 72-hour mark not reached at this run."
   },
@@ -259,6 +266,43 @@
      "metricool_id": 481089376,
      "scheduled": "2026-12-23T18:00:00-08:00",
      "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=92432413472735716"
+    }
+   ],
+   "stats_72h": null,
+   "networks_note": "TikTok and YouTube Shorts (approved channel UCi8oDinmbnVPe4XwDAzXGIA confirmed connected); no Instagram connected."
+  },
+  {
+   "slug": "earthrise",
+   "date": "2026-12-23",
+   "title": "They went to photograph the Moon. Earth stole the show.",
+   "format": "paradox",
+   "style": {
+    "grade": "vivid",
+    "captions": "chunk",
+    "transition": "slide",
+    "cards": "gold",
+    "punch": 0.9
+   },
+   "music": "lunar_wonder (new)",
+   "narrator": "Sterling",
+   "tone": "dramatic",
+   "era": "modern",
+   "region": "Americas",
+   "setting": "Lunar orbit, Christmas Eve 1968: black starfield, a grey cratered Moon scrolling below, the Apollo command and service module (no lunar module), a grey-panelled cabin with blinking switches and trapezoid windows, floating film magazines and a long-lens camera, a blueprint-grid route chart, a sunny late-1960s park with Earth placards for the legacy beat",
+   "status": "scheduled",
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-51411871004/earthrise-v1.mp4",
+   "posts": [
+    {
+     "network": "tiktok",
+     "metricool_id": 482973081,
+     "scheduled": "2026-12-24T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=1587437949100311972"
+    },
+    {
+     "network": "youtube",
+     "metricool_id": 482973081,
+     "scheduled": "2026-12-24T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=1587437949100311972"
     }
    ],
    "stats_72h": null,
