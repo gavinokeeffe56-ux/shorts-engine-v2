@@ -77,8 +77,9 @@ const libFiles = {};
 const want = new Set(sb.sfx.map((s) => s.id));
 for (const sfx of want) {
   if (!lib.sfx[sfx]) throw new Error(`unknown sound effect ${sfx}`);
-  await download(lib.sfx[sfx], `public/lib/${sfx}.mp3`);
-  libFiles[sfx] = `lib/${sfx}.mp3`;
+  const ext = /\.wav(\?|$)/i.test(lib.sfx[sfx]) ? "wav" : "mp3";
+  await download(lib.sfx[sfx], `public/lib/${sfx}.${ext}`);
+  libFiles[sfx] = `lib/${sfx}.${ext}`;
 }
 if (sb.music?.track) {
   await download(lib.music[sb.music.track], "public/lib/music.mp3");

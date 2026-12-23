@@ -17,8 +17,10 @@ import * as IncaA from "./inca-chasqui/ScenesA";
 import * as IncaB from "./inca-chasqui/ScenesB";
 import * as XmasCardA from "./first-christmas-card/ScenesA";
 import * as XmasCardB from "./first-christmas-card/ScenesB";
+import * as EarthriseA from "./earthrise/ScenesA";
+import * as EarthriseB from "./earthrise/ScenesB";
 
-const modules: Record<string, unknown>[] = [ArmadaA, ArmadaB, MansaMusaA, MansaMusaB, RosettaA, RosettaB, HachikoA, HachikoB, MoaiA, MoaiB, IncaA, IncaB, XmasCardA, XmasCardB];
+const modules: Record<string, unknown>[] = [ArmadaA, ArmadaB, MansaMusaA, MansaMusaB, RosettaA, RosettaB, HachikoA, HachikoB, MoaiA, MoaiB, IncaA, IncaB, XmasCardA, XmasCardB, EarthriseA, EarthriseB];
 
 export const SCENES: Record<string, React.FC<SceneProps>> = Object.assign(
   {},
