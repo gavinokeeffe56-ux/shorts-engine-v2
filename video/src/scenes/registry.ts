@@ -19,8 +19,10 @@ import * as XmasCardA from "./first-christmas-card/ScenesA";
 import * as XmasCardB from "./first-christmas-card/ScenesB";
 import * as EarthriseA from "./earthrise/ScenesA";
 import * as EarthriseB from "./earthrise/ScenesB";
+import * as MingGiraffeA from "./ming-giraffe/ScenesA";
+import * as MingGiraffeB from "./ming-giraffe/ScenesB";
 
-const modules: Record<string, unknown>[] = [ArmadaA, ArmadaB, MansaMusaA, MansaMusaB, RosettaA, RosettaB, HachikoA, HachikoB, MoaiA, MoaiB, IncaA, IncaB, XmasCardA, XmasCardB, EarthriseA, EarthriseB];
+const modules: Record<string, unknown>[] = [ArmadaA, ArmadaB, MansaMusaA, MansaMusaB, RosettaA, RosettaB, HachikoA, HachikoB, MoaiA, MoaiB, IncaA, IncaB, XmasCardA, XmasCardB, EarthriseA, EarthriseB, MingGiraffeA, MingGiraffeB];
 
 export const SCENES: Record<string, React.FC<SceneProps>> = Object.assign(
   {},

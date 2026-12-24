@@ -1,0 +1,31 @@
+{
+ "title": "China's court called a giraffe a creature from legend",
+ "tiktok_title": "In 1414, a giraffe reached China's emperor. The record calls it a creature from legend",
+ "youtube_title": "In 1414, a giraffe reached China's emperor. The record calls it a creature from legend #shorts",
+ "caption": "A gift from across the ocean, a beast from myth, and an emperor who refused the congratulations. #history #mingdynasty #giraffe #qilin #chinesehistory",
+ "first_comment": "Korean has the same word: a giraffe is a girin, the Korean reading of qilin. Which real animal would you have mistaken for a legend?",
+ "youtube_tags": [
+  "history",
+  "ming dynasty",
+  "giraffe",
+  "qilin",
+  "yongle emperor",
+  "chinese history",
+  "treasure voyages",
+  "shorts"
+ ],
+ "word_count": 185,
+ "hook_options": [
+  "In fourteen fourteen, a giraffe was led into the court of China's emperor... and the official record calls it a creature from legend.",
+  "China's emperor was handed a living legend in 1414. It was a giraffe.",
+  "In Japanese, the word for giraffe is the name of a mythical beast. Blame fourteen fourteen."
+ ],
+ "est_seconds": 66.1,
+ "factcheck": "independent agent: 30 claims (script, 11 cards, 2 caption maps, titles, caption, first comment); round 1: 6 fixes (giraffe came with a separate Chinese mission to Bengal, not Zheng He's fleet; card BENGAL ENVOYS / BY SEA; court artist not painter; Yet not Then; drop 'still'; caption overclaim); round 2: 7 changed lines PASS, 1 fix ('the name stuck' -> 'traveled') applied as worded; final ALL PASS",
+ "tts_note": "TTS prompt spells qilin as 'chee-lin' (tts.txt) for pronunciation; captions use script.txt",
+ "credits": {
+  "higgsfield": 15.2,
+  "vidiq": 0,
+  "virlo": 0
+ }
+}

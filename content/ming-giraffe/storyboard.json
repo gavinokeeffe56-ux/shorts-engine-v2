@@ -1,0 +1,311 @@
+{
+ "id": "ming-giraffe",
+ "title": "China's court called a giraffe a creature from legend",
+ "format": "unlikely-hero",
+ "style": {
+  "grade": "classic",
+  "captions": "boxed",
+  "transition": "zoom",
+  "cards": "parchment",
+  "punch": 1.0
+ },
+ "voiceover": {
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261224_190035_dfc6554c-86af-4871-9ab7-0d883abce3dd.mp3",
+  "voice": "Harrison",
+  "tempo": 1.08,
+  "maxPause": 0.4
+ },
+ "music": {
+  "track": "ming_court",
+  "volume": 0.16,
+  "endVolume": 0.4
+ },
+ "minSeconds": 61.5,
+ "narration": "In fourteen fourteen, a giraffe was led into the court of China's emperor... and the official record calls it a creature from legend. Almost nobody in China had seen one. But everyone knew the qilin. A gentle beast of myth, with a deer's body, an ox's tail and cloven hooves. It was said to appear when a wise ruler sat on the throne. So look closely. Horns covered in skin. Cloven hooves. A calm face, high above the crowd. It came by sea, with envoys from Bengal and a Chinese mission sailing home. It had most likely started out in East Africa. The court artist Shen Du painted it as a qilin, turning its spots into scales. Yet the Yongle Emperor did something unexpected. He played it down, and refused formal congratulations. But the giraffes kept coming. One from Malindi, in fourteen fifteen. Another from Aden. Later, one from Mecca. Nine years after Yongle died, China's great treasure voyages ended for good. The original painting is lost. Only copies survive. But the name traveled. In Japanese, the word for giraffe is the qilin's name... kirin.",
+ "captionMap": [
+  {
+   "phrase": "fourteen fourteen",
+   "text": "1414"
+  },
+  {
+   "phrase": "fourteen fifteen",
+   "text": "1415"
+  }
+ ],
+ "keywords": [
+  "1414,",
+  "giraffe",
+  "legend.",
+  "qilin.",
+  "deer's",
+  "ox's",
+  "cloven",
+  "wise",
+  "skin.",
+  "high",
+  "sea,",
+  "East",
+  "Africa.",
+  "scales.",
+  "unexpected.",
+  "refused",
+  "kept",
+  "Malindi,",
+  "Aden.",
+  "Mecca.",
+  "ended",
+  "lost.",
+  "copies",
+  "traveled.",
+  "kirin."
+ ],
+ "shots": [
+  {
+   "scene": "GiraffeCourtEntry",
+   "at": "In fourteen fourteen,",
+   "card": [
+    "1414",
+    "MING CHINA"
+   ],
+   "note": "red-pillared palace hall at morning; an attendant leads a giraffe in through the great doors; its head rises above the lintel-line; courtiers in winged caps bow; slow push in"
+  },
+  {
+   "scene": "RecordScroll",
+   "at": "and the official",
+   "note": "a court scribe's scroll unrolls across frame, brush strokes writing in columns; on 'legend' a golden qilin silhouette glows up out of the ink",
+   "beats": {
+    "glow": "legend."
+   }
+  },
+  {
+   "scene": "CourtiersGape",
+   "at": "Almost nobody in",
+   "note": "low angle: a row of courtiers looking up, mouths open, caps tipping back; the giraffe's neck crosses the top of frame"
+  },
+  {
+   "scene": "QilinClouds",
+   "at": "But everyone knew",
+   "card": [
+    "THE QILIN",
+    "A BEAST OF LEGEND"
+   ],
+   "note": "swirling gold-edged clouds; a scaled, deer-bodied qilin with a single soft horn trots through, flame wisps on its legs"
+  },
+  {
+   "scene": "QilinAnatomy",
+   "at": "A gentle beast",
+   "note": "parchment diagram of the qilin; gold rings and labels pop on body, tail, hooves on the words",
+   "beats": {
+    "body": "body,",
+    "tail": "tail",
+    "hooves": "hooves."
+   }
+  },
+  {
+   "scene": "ThroneOmen",
+   "at": "It was said",
+   "card": [
+    "A SIGN OF",
+    "A WISE RULER"
+   ],
+   "note": "the emperor on a golden throne; through the open doors behind, a qilin appears in the clouds over the palace roofs"
+  },
+  {
+   "scene": "LookHorns",
+   "at": "So look closely.",
+   "note": "close on the giraffe's head; a gold magnifier ring slides onto its two skin-covered horns on 'Horns'",
+   "beats": {
+    "ring": "Horns"
+   }
+  },
+  {
+   "scene": "LookHooves",
+   "at": "Cloven hooves.",
+   "note": "close on the giraffe's legs stepping on the palace floor tiles; ring on a split hoof"
+  },
+  {
+   "scene": "GiraffeTowers",
+   "at": "A calm face,",
+   "note": "wide: the giraffe stands calm in the hall, head far above the crowd of tiny courtiers; it blinks slowly"
+  },
+  {
+   "scene": "SeaVoyage",
+   "at": "It came by",
+   "card": [
+    "BENGAL ENVOYS",
+    "BY SEA"
+   ],
+   "note": "a big Ming junk with red battened sails ploughs a teal sea at dawn; Bengal envoys in turbans at the rail; a giraffe's head pokes out of a deck pen"
+  },
+  {
+   "scene": "GiraffeRouteMap",
+   "at": "It had most",
+   "card": [
+    "EAST AFRICA",
+    "MOST LIKELY ORIGIN"
+   ],
+   "note": "parchment Indian Ocean map; a red dotted route draws from the East African coast to Bengal, then on to China; a giraffe icon rides the line"
+  },
+  {
+   "scene": "ShenDuPaints",
+   "at": "The court artist",
+   "card": [
+    "SHEN DU",
+    "COURT ARTIST"
+   ],
+   "note": "a painter with a brush over a silk scroll of the giraffe; on 'scales' its spots shimmer into fish-scale patterns",
+   "beats": {
+    "scales": "scales."
+   }
+  },
+  {
+   "scene": "EmperorPauses",
+   "at": "Yet the Yongle",
+   "note": "the emperor on the throne lifts a hand; ministers freeze mid-bow"
+  },
+  {
+   "scene": "NoCongrats",
+   "at": "He played it",
+   "card": [
+    "CONGRATULATIONS",
+    "DECLINED"
+   ],
+   "note": "ministers kneel holding out memorial scrolls; the emperor waves them away and the scrolls roll shut",
+   "beats": {
+    "wave": "refused"
+   }
+  },
+  {
+   "scene": "MoreShips",
+   "at": "But the giraffes",
+   "note": "a harbour: ships sail in one after another, each with a giraffe neck rising above the deck"
+  },
+  {
+   "scene": "MapMalindi",
+   "at": "One from Malindi,",
+   "card": [
+    "MALINDI",
+    "1415"
+   ],
+   "note": "parchment map: a pin drops on Malindi, a giraffe icon hops out and a route draws to China"
+  },
+  {
+   "scene": "MapAdenMecca",
+   "at": "Another from Aden.",
+   "card": [
+    "ADEN 1419",
+    "MECCA 1433"
+   ],
+   "note": "same map: pins drop on Aden then Mecca on the words, giraffe icons pop, routes draw",
+   "beats": {
+    "aden": "Aden.",
+    "mecca": "Mecca."
+   }
+  },
+  {
+   "scene": "FleetMoored",
+   "at": "Nine years after",
+   "card": [
+    "1424: YONGLE DIES",
+    "1433: VOYAGES END"
+   ],
+   "note": "dusk harbour: the great ships moored, sails furled, lanterns going out one by one"
+  },
+  {
+   "scene": "LostPainting",
+   "at": "The original painting",
+   "note": "an empty silk scroll frame with a faint outline fading away, then two museum cases slide in with copies of the giraffe painting",
+   "beats": {
+    "copies": "copies"
+   }
+  },
+  {
+   "scene": "NameStuck",
+   "at": "But the name",
+   "note": "the qilin silhouette and the giraffe overlap and merge in a gold glow"
+  },
+  {
+   "scene": "KirinZoo",
+   "at": "In Japanese, the",
+   "card": [
+    "KIRIN",
+    "= GIRAFFE"
+   ],
+   "note": "a modern zoo by a sunny day: a giraffe leans over a fence beside a sign reading KIRIN; it looks into camera, echoing the opening"
+  }
+ ],
+ "sfx": [
+  {
+   "id": "whoosh",
+   "at": "In fourteen fourteen,",
+   "offset": 0,
+   "volume": 0.2
+  },
+  {
+   "id": "impact",
+   "at": "legend.",
+   "offset": 0,
+   "volume": 0.3
+  },
+  {
+   "id": "gong",
+   "at": "qilin.",
+   "offset": 0,
+   "volume": 0.35
+  },
+  {
+   "id": "impact",
+   "at": "Horns",
+   "offset": 0,
+   "volume": 0.25
+  },
+  {
+   "id": "stone_step",
+   "at": "Cloven hooves. A",
+   "offset": 0.1,
+   "volume": 0.4
+  },
+  {
+   "id": "waves",
+   "at": "It came by",
+   "offset": 0,
+   "volume": 0.35
+  },
+  {
+   "id": "whoosh",
+   "at": "It had most",
+   "offset": -0.15,
+   "volume": 0.2
+  },
+  {
+   "id": "impact",
+   "at": "scales.",
+   "offset": 0,
+   "volume": 0.26
+  },
+  {
+   "id": "gong",
+   "at": "unexpected.",
+   "offset": 0,
+   "volume": 0.28
+  },
+  {
+   "id": "whoosh",
+   "at": "But the giraffes",
+   "offset": -0.15,
+   "volume": 0.22
+  },
+  {
+   "id": "impact",
+   "at": "Mecca.",
+   "offset": 0,
+   "volume": 0.24
+  },
+  {
+   "id": "impact",
+   "at": "kirin.",
+   "offset": 0,
+   "volume": 0.3
+  }
+ ]
+}

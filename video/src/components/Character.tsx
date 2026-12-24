@@ -17,8 +17,8 @@ export type Expression =
   | "laugh"
   | "thinking";
 
-export type Hat = "none" | "morion" | "tudorCap" | "tricorn" | "crown" | "captain" | "plumed" | "sailorCap" | "turban" | "kufi" | "fedora" | "schoolCap" | "chaskiFeathers" | "mascapaicha" | "chullo" | "topHat" | "bonnet";
-export type Holding = "none" | "torch" | "axe" | "spyglass" | "barrel" | "hourglass" | "staff" | "quill" | "coin" | "briefcase" | "umbrella" | "newspaper" | "camera" | "flowers" | "shell" | "khipu" | "basket";
+export type Hat = "none" | "morion" | "tudorCap" | "tricorn" | "crown" | "captain" | "plumed" | "sailorCap" | "turban" | "kufi" | "fedora" | "schoolCap" | "chaskiFeathers" | "mascapaicha" | "chullo" | "topHat" | "bonnet" | "wusha" | "yishan";
+export type Holding = "none" | "torch" | "axe" | "spyglass" | "barrel" | "hourglass" | "staff" | "quill" | "coin" | "briefcase" | "umbrella" | "newspaper" | "camera" | "flowers" | "shell" | "khipu" | "basket" | "scroll" | "brush" | "tablet";
 export type Beard = "none" | "pointed" | "full" | "mustache";
 
 export type Pose = {
@@ -48,6 +48,8 @@ export type Outfit = {
   tunic?: boolean; // woven Andean tunic: no buttons, a patterned waistband and hem
   earDiscs?: boolean; // gold ear ornaments (Inca nobility)
   feet?: string; // shoe colour (default ink)
+  robe?: boolean; // long ankle-length robe (Ming court) with a contrasting hem
+  badge?: string; // square rank badge on the chest (Ming officials)
 };
 
 export type CharacterProps = {
@@ -310,6 +312,27 @@ const HatShape: React.FC<{hat: Hat; color: string}> = ({hat, color}) => {
           <path d="M -62 -52 L -44 -68 L -26 -54 L -8 -70 L 10 -56 L 28 -70 L 46 -54 L 62 -62" stroke={palette.gold} strokeWidth={7} fill="none" strokeLinejoin="round" />
         </g>
       );
+    case "wusha": // Ming official's black gauze cap with two flat side wings
+      return (
+        <g>
+          <path d="M -64 -40 Q -66 -96 0 -100 Q 66 -96 64 -40 Z" fill="#1B1B1F" {...s} />
+          <path d="M -40 -92 Q 0 -132 40 -92 Z" fill="#1B1B1F" {...s} />
+          <path d="M -62 -66 L -150 -78 L -150 -58 L -62 -52 Z" fill="#1B1B1F" {...s} strokeWidth={4} />
+          <path d="M 62 -66 L 150 -78 L 150 -58 L 62 -52 Z" fill="#1B1B1F" {...s} strokeWidth={4} />
+          <path d="M -60 -48 L 60 -48" stroke="#3A3A44" strokeWidth={5} />
+        </g>
+      );
+    case "yishan": // the Ming emperor's black cap with two upturned rear wings and gold trim
+      return (
+        <g>
+          <path d="M -64 -40 Q -66 -100 0 -104 Q 66 -100 64 -40 Z" fill="#1B1B1F" {...s} />
+          <path d="M -34 -98 Q 0 -140 34 -98 Z" fill="#1B1B1F" {...s} />
+          <path d="M -30 -110 Q -78 -150 -96 -128 Q -74 -118 -36 -100 Z" fill="#1B1B1F" {...s} strokeWidth={4} />
+          <path d="M 30 -110 Q 78 -150 96 -128 Q 74 -118 36 -100 Z" fill="#1B1B1F" {...s} strokeWidth={4} />
+          <path d="M -62 -50 L 62 -50" stroke={palette.gold} strokeWidth={7} />
+          <circle cx={0} cy={-76} r={9} fill={palette.gold} stroke={INK} strokeWidth={3} />
+        </g>
+      );
     default:
       return null;
   }
@@ -459,6 +482,28 @@ const HeldProp: React.FC<{kind: Holding; x: number; y: number; angle: number; fr
           })}
         </g>
       );
+    case "scroll": // rolled memorial scroll with wooden ends
+      return (
+        <g transform={`translate(${x} ${y})`}>
+          <rect x={-16} y={-58} width={32} height={116} rx={10} fill="#F3E6C8" {...s} />
+          <rect x={-22} y={-66} width={44} height={14} rx={6} fill="#7A4A2C" {...s} strokeWidth={4} />
+          <rect x={-22} y={52} width={44} height={14} rx={6} fill="#7A4A2C" {...s} strokeWidth={4} />
+          <path d="M -6 -40 L -6 40 M 6 -40 L 6 30" stroke={INK} strokeWidth={3} opacity={0.35} strokeDasharray="8 6" />
+        </g>
+      );
+    case "tablet": // court audience tablet (hu), held upright
+      return (
+        <g transform={`translate(${x} ${y}) rotate(-8)`}>
+          <rect x={-12} y={-96} width={24} height={110} rx={10} fill="#EFE6D2" {...s} />
+        </g>
+      );
+    case "brush": // calligraphy brush
+      return (
+        <g transform={`translate(${x} ${y}) rotate(${rot + 160})`}>
+          <rect x={-6} y={-80} width={12} height={84} rx={5} fill="#8A5A2E" {...s} strokeWidth={4} />
+          <path d="M -8 2 Q -10 26 0 44 Q 10 26 8 2 Z" fill="#1B1B1F" {...s} strokeWidth={4} />
+        </g>
+      );
     case "basket": // woven carrying basket with a fish tail poking out
       return (
         <g transform={`translate(${x} ${y})`}>
@@ -514,6 +559,8 @@ export const Character: React.FC<CharacterProps> = ({
     tunic: false,
     earDiscs: false,
     feet: INK,
+    robe: false,
+    badge: "",
     ...outfit,
   };
 
@@ -538,6 +585,13 @@ export const Character: React.FC<CharacterProps> = ({
         {/* front leg */}
         <path d={legF.d} {...limbStyle} />
         <ellipse cx={legF.ex + 10} cy={legF.ey} rx={20} ry={10} fill={o.feet} stroke={INK} strokeWidth={o.feet === INK ? 0 : 4} />
+        {o.robe && (
+          <g>
+            <path d="M -50 -200 L -74 -18 Q 0 2 74 -18 L 50 -200 Z" fill={o.coat} stroke={INK} strokeWidth={LINE} strokeLinejoin="round" />
+            <path d="M -72 -36 Q 0 -16 72 -36" stroke={o.coatTrim} strokeWidth={12} fill="none" />
+            <path d="M 0 -196 L 0 -12" stroke={INK} strokeWidth={4} opacity={0.25} />
+          </g>
+        )}
         {/* torso */}
         <rect x={-50} y={-282} width={100} height={142} rx={46} fill={o.coat} stroke={INK} strokeWidth={LINE} />
         {o.tunic ? (
@@ -556,6 +610,12 @@ export const Character: React.FC<CharacterProps> = ({
             {[-250, -224, -198].map((by) => (
               <circle key={by} cx={10} cy={by} r={4.5} fill={palette.gold} stroke={INK} strokeWidth={2} />
             ))}
+          </g>
+        )}
+        {o.badge && (
+          <g>
+            <rect x={-30} y={-246} width={60} height={56} rx={4} fill={o.badge} stroke={INK} strokeWidth={4} />
+            <path d="M -18 -206 Q -4 -236 18 -222 Q 4 -214 -2 -200" stroke={palette.gold} strokeWidth={5} fill="none" strokeLinecap="round" />
           </g>
         )}
         {/* front arm */}
