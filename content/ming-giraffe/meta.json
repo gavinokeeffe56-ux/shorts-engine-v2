@@ -27,5 +27,37 @@
   "higgsfield": 15.2,
   "vidiq": 0,
   "virlo": 0
- }
+ },
+ "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-51652921519/ming-giraffe-v2.mp4",
+ "render_run": 51652921519,
+ "duration": 67.9,
+ "qa": {
+  "pass": true,
+  "fails": [],
+  "notes": [
+   "duration 67.90s",
+   "loudness -14.1 LUFS",
+   "true peak -1.6 dBTP",
+   "black stretches: none",
+   "frozen picture at: none",
+   "caption words starting inside pauses: none"
+  ],
+  "contact_sheet": "checked by eye: pass",
+  "v1": "render 51650626975 passed QA at 69.0 s; re-rendered at tempo 1.10 to land inside 61-68 s"
+ },
+ "posts": [
+  {
+   "network": "tiktok",
+   "metricool_id": 484713276,
+   "scheduled": "2026-12-25T18:00:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=1860343093046691412"
+  },
+  {
+   "network": "youtube",
+   "metricool_id": 484713276,
+   "scheduled": "2026-12-25T18:00:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=1860343093046691412"
+  }
+ ],
+ "networks_note": "TikTok and YouTube Shorts (approved channel UCi8oDinmbnVPe4XwDAzXGIA confirmed connected); no Instagram connected."
 }

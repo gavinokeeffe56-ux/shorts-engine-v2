@@ -311,7 +311,7 @@
   {
    "slug": "ming-giraffe",
    "date": "2026-12-24",
-   "status": "planned",
+   "status": "scheduled",
    "format": "unlikely-hero",
    "style": {
     "grade": "classic",
@@ -328,8 +328,14 @@
    "setting": "Ming China, 1414: a red-pillared palace hall with gold dragons, lattice screens and incense haze by warm morning light; courtiers in long robes and winged black caps; a cloud-filled sky with a scaled golden qilin; a towering nine-masted treasure junk with red battened sails on a teal sea; a parchment map of the Indian Ocean (Malindi, Aden, Mecca, Bengal, China); a painter's studio with a silk scroll; a dusk harbour of moored ships; a modern museum case and a modern zoo for the ending",
    "title": "China's court called a giraffe a creature from legend",
    "stats_72h": null,
-   "scheduled_for": null,
-   "metricool_post_id": null
+   "scheduled_for": "2026-12-25T18:00:00-08:00",
+   "metricool_post_id": 484713276,
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-51652921519/ming-giraffe-v2.mp4",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=1860343093046691412",
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
   }
  ]
 }
