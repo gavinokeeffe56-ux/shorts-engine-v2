@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "sources_used": [
   "collector"
  ],
- "sources_note": "Virlo is not connected and the vidIQ balance was 7 credits (rule: use only at 10+), so the only data source was the free collector, which tracks one TikTok account (historyhit). Its ranking is unchanged from Dec 20 (dog origins 7.6x, Victorian jobs 3.9x, King Arthur 2.2x, Quanzhou 2.1x). No idea has two independent signals; ranks are evergreen judgement. Inca chasqui (64) made today.",
+ "sources_note": "Virlo is not connected and the vidIQ balance was 7 credits (rule: use only at 10+), so the only data source was the free collector (one TikTok account, historyhit). No idea meets the two-signal bar; ideas marked evergreen have no trend data. 2026-12-24: zheng-he-fleet made as ming-giraffe (removed); cacao-money and turtle-ship added.",
  "ideas": [
   {
    "slug": "great-emu-war",
@@ -78,28 +78,28 @@
    "risks": "Avoid 'busiest' superlatives unless sourced; this would be another sea setting (vary after the Armada)."
   },
   {
-   "slug": "zheng-he-fleet",
-   "topic": "Zheng He's Ming treasure fleets sailed to East Africa in the early 1400s, decades before Columbus",
-   "angle": "Map race: seven voyages, a giraffe brought back to the emperor, then China stopped sailing",
-   "hook_pattern": "'<Unexpected place> got <unexpected gift> in <year>.'",
-   "draft_hook": "In 1414, a giraffe arrived at the Chinese emperor's court. It came by sea.",
-   "score": 60,
+   "slug": "cacao-money",
+   "topic": "Cacao beans were used as everyday money in the Aztec world, and people counterfeited them",
+   "angle": "A currency you could drink, and forgers who hollowed out beans and filled them with mud",
+   "hook_pattern": "'In <place>, money grew on <thing>... and people still faked it.'",
+   "draft_hook": "In the Aztec world, money grew on trees... and people still found a way to fake it.",
+   "score": 58,
    "score_breakdown": {
-    "demand": 9,
-    "freshness": 11,
-    "story": 15,
+    "demand": 10,
+    "freshness": 12,
+    "story": 16,
     "sourceable": 9,
-    "visual_fit": 8,
-    "evergreen": 8,
+    "visual_fit": 9,
+    "evergreen": 9,
     "safe": 5
    },
    "evidence": "evergreen, no trend data",
    "scene_needs": [
-    "treasure ships",
-    "Indian Ocean parchment map",
-    "giraffe at the Ming court"
+    "Mesoamerican market",
+    "cacao pods and beans",
+    "a forger with mud"
    ],
-   "risks": "Ship sizes are disputed: hedge. Another sea story: space it from naval episodes. Safe points to fill after review."
+   "risks": "check counterfeiting claims against Sahagun-based scholarship; avoid human sacrifice imagery"
   },
   {
    "slug": "timbuktu-manuscripts",
@@ -124,6 +124,30 @@
     "river boats at night"
    ],
    "risks": "Keep to the medieval scholarship story; the 2012 evacuation touches a modern conflict, so leave it out or keep it to one neutral line. Numbers vary widely: hedge."
+  },
+  {
+   "slug": "turtle-ship",
+   "topic": "Korea's turtle ships (geobukseon) and the 1592 Imjin War sea campaigns",
+   "angle": "A roofed warship covered in spikes, and what is actually known about how it looked",
+   "hook_pattern": "'<Navy> put a roof on a warship... and covered it in spikes.'",
+   "draft_hook": "In 1592, Korea sent a warship to sea with a roof on it... and spikes on the roof.",
+   "score": 56,
+   "score_breakdown": {
+    "demand": 10,
+    "freshness": 12,
+    "story": 15,
+    "sourceable": 8,
+    "visual_fit": 9,
+    "evergreen": 9,
+    "safe": 3
+   },
+   "evidence": "evergreen, no trend data",
+   "scene_needs": [
+    "turtle ship",
+    "Korean coast",
+    "parchment map of the Korean straits"
+   ],
+   "risks": "battle content: keep the payoff on design, not casualties; reconstructions are debated"
   },
   {
    "slug": "roman-beauty",
