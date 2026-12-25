@@ -1,0 +1,1083 @@
+{
+ "words": [
+  {
+   "text": "In",
+   "start": 0.07,
+   "end": 0.18
+  },
+  {
+   "text": "nineteen",
+   "start": 0.18,
+   "end": 0.623
+  },
+  {
+   "text": "thirty-two,",
+   "start": 0.623,
+   "end": 1.51
+  },
+  {
+   "text": "Australia",
+   "start": 1.51,
+   "end": 1.97
+  },
+  {
+   "text": "sent",
+   "start": 1.97,
+   "end": 2.24
+  },
+  {
+   "text": "soldiers",
+   "start": 2.24,
+   "end": 2.7
+  },
+  {
+   "text": "with",
+   "start": 2.7,
+   "end": 2.91
+  },
+  {
+   "text": "machine",
+   "start": 2.91,
+   "end": 3.32
+  },
+  {
+   "text": "guns",
+   "start": 3.32,
+   "end": 3.6
+  },
+  {
+   "text": "after",
+   "start": 3.6,
+   "end": 4.06
+  },
+  {
+   "text": "a",
+   "start": 4.06,
+   "end": 4.13
+  },
+  {
+   "text": "flock",
+   "start": 4.13,
+   "end": 4.61
+  },
+  {
+   "text": "of",
+   "start": 4.61,
+   "end": 4.8
+  },
+  {
+   "text": "emus.",
+   "start": 4.8,
+   "end": 5.2
+  },
+  {
+   "text": "They",
+   "start": 5.2,
+   "end": 5.52
+  },
+  {
+   "text": "tried",
+   "start": 5.52,
+   "end": 5.92
+  },
+  {
+   "text": "three",
+   "start": 5.92,
+   "end": 6.32
+  },
+  {
+   "text": "times...",
+   "start": 6.32,
+   "end": 7.03
+  },
+  {
+   "text": "and",
+   "start": 7.03,
+   "end": 7.15
+  },
+  {
+   "text": "by",
+   "start": 7.15,
+   "end": 7.33
+  },
+  {
+   "text": "most",
+   "start": 7.33,
+   "end": 7.69
+  },
+  {
+   "text": "accounts,",
+   "start": 7.69,
+   "end": 8.41
+  },
+  {
+   "text": "the",
+   "start": 8.41,
+   "end": 8.68
+  },
+  {
+   "text": "emus",
+   "start": 8.68,
+   "end": 9
+  },
+  {
+   "text": "won.",
+   "start": 9,
+   "end": 9.6
+  },
+  {
+   "text": "Western",
+   "start": 9.6,
+   "end": 9.99
+  },
+  {
+   "text": "Australia's",
+   "start": 9.99,
+   "end": 10.61
+  },
+  {
+   "text": "wheat",
+   "start": 10.61,
+   "end": 10.89
+  },
+  {
+   "text": "farmers,",
+   "start": 10.89,
+   "end": 11.44
+  },
+  {
+   "text": "many",
+   "start": 11.44,
+   "end": 11.61
+  },
+  {
+   "text": "of",
+   "start": 11.61,
+   "end": 11.71
+  },
+  {
+   "text": "them",
+   "start": 11.71,
+   "end": 12
+  },
+  {
+   "text": "ex-soldiers,",
+   "start": 12,
+   "end": 12.86
+  },
+  {
+   "text": "had",
+   "start": 12.86,
+   "end": 13.11
+  },
+  {
+   "text": "a",
+   "start": 13.11,
+   "end": 13.17
+  },
+  {
+   "text": "problem.",
+   "start": 13.17,
+   "end": 14
+  },
+  {
+   "text": "Around",
+   "start": 14,
+   "end": 14.4
+  },
+  {
+   "text": "twenty",
+   "start": 14.4,
+   "end": 14.965
+  },
+  {
+   "text": "thousand",
+   "start": 14.965,
+   "end": 15.53
+  },
+  {
+   "text": "emus",
+   "start": 15.53,
+   "end": 15.79
+  },
+  {
+   "text": "had",
+   "start": 15.79,
+   "end": 15.99
+  },
+  {
+   "text": "moved",
+   "start": 15.99,
+   "end": 16.34
+  },
+  {
+   "text": "in,",
+   "start": 16.34,
+   "end": 16.58
+  },
+  {
+   "text": "trampling",
+   "start": 16.58,
+   "end": 17.17
+  },
+  {
+   "text": "crops",
+   "start": 17.17,
+   "end": 17.49
+  },
+  {
+   "text": "and",
+   "start": 17.49,
+   "end": 17.7
+  },
+  {
+   "text": "breaking",
+   "start": 17.7,
+   "end": 18.22
+  },
+  {
+   "text": "fences.",
+   "start": 18.22,
+   "end": 18.72
+  },
+  {
+   "text": "So",
+   "start": 18.72,
+   "end": 18.93
+  },
+  {
+   "text": "they",
+   "start": 18.93,
+   "end": 19.12
+  },
+  {
+   "text": "asked",
+   "start": 19.12,
+   "end": 19.46
+  },
+  {
+   "text": "for",
+   "start": 19.46,
+   "end": 19.66
+  },
+  {
+   "text": "machine",
+   "start": 19.66,
+   "end": 20.09
+  },
+  {
+   "text": "guns.",
+   "start": 20.09,
+   "end": 20.8
+  },
+  {
+   "text": "The",
+   "start": 20.8,
+   "end": 20.88
+  },
+  {
+   "text": "army",
+   "start": 20.88,
+   "end": 21.19
+  },
+  {
+   "text": "sent",
+   "start": 21.19,
+   "end": 21.5
+  },
+  {
+   "text": "a",
+   "start": 21.5,
+   "end": 21.58
+  },
+  {
+   "text": "major,",
+   "start": 21.58,
+   "end": 22
+  },
+  {
+   "text": "two",
+   "start": 22,
+   "end": 22.2
+  },
+  {
+   "text": "soldiers,",
+   "start": 22.2,
+   "end": 23.03
+  },
+  {
+   "text": "two",
+   "start": 23.03,
+   "end": 23.1
+  },
+  {
+   "text": "Lewis",
+   "start": 23.1,
+   "end": 23.39
+  },
+  {
+   "text": "guns",
+   "start": 23.39,
+   "end": 23.78
+  },
+  {
+   "text": "and",
+   "start": 23.78,
+   "end": 24.1
+  },
+  {
+   "text": "ten",
+   "start": 24.1,
+   "end": 24.605
+  },
+  {
+   "text": "thousand",
+   "start": 24.605,
+   "end": 25.11
+  },
+  {
+   "text": "rounds.",
+   "start": 25.11,
+   "end": 25.76
+  },
+  {
+   "text": "Try",
+   "start": 25.86,
+   "end": 26
+  },
+  {
+   "text": "one:",
+   "start": 26,
+   "end": 26.39
+  },
+  {
+   "text": "an",
+   "start": 26.39,
+   "end": 26.77
+  },
+  {
+   "text": "ambush.",
+   "start": 26.77,
+   "end": 27.28
+  },
+  {
+   "text": "Near",
+   "start": 27.28,
+   "end": 27.68
+  },
+  {
+   "text": "a",
+   "start": 27.68,
+   "end": 27.91
+  },
+  {
+   "text": "dam,",
+   "start": 27.91,
+   "end": 28.13
+  },
+  {
+   "text": "about",
+   "start": 28.13,
+   "end": 28.49
+  },
+  {
+   "text": "a",
+   "start": 28.49,
+   "end": 29.065
+  },
+  {
+   "text": "thousand",
+   "start": 29.065,
+   "end": 29.64
+  },
+  {
+   "text": "emus",
+   "start": 29.64,
+   "end": 30
+  },
+  {
+   "text": "walked",
+   "start": 30,
+   "end": 30.3
+  },
+  {
+   "text": "into",
+   "start": 30.3,
+   "end": 30.48
+  },
+  {
+   "text": "range.",
+   "start": 30.48,
+   "end": 31.36
+  },
+  {
+   "text": "The",
+   "start": 31.36,
+   "end": 31.6
+  },
+  {
+   "text": "gunners",
+   "start": 31.6,
+   "end": 32.16
+  },
+  {
+   "text": "opened",
+   "start": 32.16,
+   "end": 32.65
+  },
+  {
+   "text": "fire...",
+   "start": 32.65,
+   "end": 33.32
+  },
+  {
+   "text": "and",
+   "start": 33.32,
+   "end": 33.37
+  },
+  {
+   "text": "the",
+   "start": 33.37,
+   "end": 33.61
+  },
+  {
+   "text": "gun",
+   "start": 33.61,
+   "end": 33.85
+  },
+  {
+   "text": "jammed.",
+   "start": 33.85,
+   "end": 34.64
+  },
+  {
+   "text": "Try",
+   "start": 34.64,
+   "end": 34.96
+  },
+  {
+   "text": "two:",
+   "start": 34.96,
+   "end": 35.57
+  },
+  {
+   "text": "a",
+   "start": 35.57,
+   "end": 35.71
+  },
+  {
+   "text": "gun",
+   "start": 35.71,
+   "end": 35.91
+  },
+  {
+   "text": "on",
+   "start": 35.91,
+   "end": 36.17
+  },
+  {
+   "text": "a",
+   "start": 36.17,
+   "end": 36.22
+  },
+  {
+   "text": "truck.",
+   "start": 36.22,
+   "end": 37.17
+  },
+  {
+   "text": "But",
+   "start": 37.17,
+   "end": 37.31
+  },
+  {
+   "text": "the",
+   "start": 37.31,
+   "end": 37.36
+  },
+  {
+   "text": "truck",
+   "start": 37.36,
+   "end": 37.57
+  },
+  {
+   "text": "couldn't",
+   "start": 37.57,
+   "end": 37.92
+  },
+  {
+   "text": "keep",
+   "start": 37.92,
+   "end": 38.29
+  },
+  {
+   "text": "up,",
+   "start": 38.29,
+   "end": 38.48
+  },
+  {
+   "text": "and",
+   "start": 38.48,
+   "end": 38.68
+  },
+  {
+   "text": "the",
+   "start": 38.68,
+   "end": 38.88
+  },
+  {
+   "text": "ride",
+   "start": 38.88,
+   "end": 39.14
+  },
+  {
+   "text": "was",
+   "start": 39.14,
+   "end": 39.34
+  },
+  {
+   "text": "too",
+   "start": 39.34,
+   "end": 39.54
+  },
+  {
+   "text": "rough",
+   "start": 39.54,
+   "end": 39.87
+  },
+  {
+   "text": "to",
+   "start": 39.87,
+   "end": 40
+  },
+  {
+   "text": "fire.",
+   "start": 40,
+   "end": 40.6
+  },
+  {
+   "text": "Try",
+   "start": 40.6,
+   "end": 40.8
+  },
+  {
+   "text": "three:",
+   "start": 40.8,
+   "end": 41.68
+  },
+  {
+   "text": "after",
+   "start": 41.68,
+   "end": 42.03
+  },
+  {
+   "text": "a",
+   "start": 42.03,
+   "end": 42.06
+  },
+  {
+   "text": "week",
+   "start": 42.06,
+   "end": 42.31
+  },
+  {
+   "text": "of",
+   "start": 42.31,
+   "end": 42.44
+  },
+  {
+   "text": "bad",
+   "start": 42.44,
+   "end": 42.62
+  },
+  {
+   "text": "press,",
+   "start": 42.62,
+   "end": 43.06
+  },
+  {
+   "text": "the",
+   "start": 43.06,
+   "end": 43.47
+  },
+  {
+   "text": "troops",
+   "start": 43.47,
+   "end": 43.63
+  },
+  {
+   "text": "were",
+   "start": 43.63,
+   "end": 43.9
+  },
+  {
+   "text": "pulled",
+   "start": 43.9,
+   "end": 44.27
+  },
+  {
+   "text": "out,",
+   "start": 44.27,
+   "end": 44.78
+  },
+  {
+   "text": "then",
+   "start": 44.78,
+   "end": 44.92
+  },
+  {
+   "text": "sent",
+   "start": 44.92,
+   "end": 45.2
+  },
+  {
+   "text": "back",
+   "start": 45.2,
+   "end": 45.43
+  },
+  {
+   "text": "for",
+   "start": 45.43,
+   "end": 45.6
+  },
+  {
+   "text": "a",
+   "start": 45.6,
+   "end": 45.68
+  },
+  {
+   "text": "month.",
+   "start": 45.68,
+   "end": 46.48
+  },
+  {
+   "text": "By",
+   "start": 46.48,
+   "end": 46.69
+  },
+  {
+   "text": "December,",
+   "start": 46.69,
+   "end": 47.2
+  },
+  {
+   "text": "nearly",
+   "start": 47.2,
+   "end": 47.56
+  },
+  {
+   "text": "ten",
+   "start": 47.56,
+   "end": 48.07
+  },
+  {
+   "text": "thousand",
+   "start": 48.07,
+   "end": 48.58
+  },
+  {
+   "text": "rounds",
+   "start": 48.58,
+   "end": 48.94
+  },
+  {
+   "text": "were",
+   "start": 48.94,
+   "end": 49.18
+  },
+  {
+   "text": "gone,",
+   "start": 49.18,
+   "end": 49.57
+  },
+  {
+   "text": "and",
+   "start": 49.57,
+   "end": 49.82
+  },
+  {
+   "text": "the",
+   "start": 49.82,
+   "end": 49.94
+  },
+  {
+   "text": "emus",
+   "start": 49.94,
+   "end": 50.18
+  },
+  {
+   "text": "were",
+   "start": 50.18,
+   "end": 50.47
+  },
+  {
+   "text": "still",
+   "start": 50.47,
+   "end": 50.74
+  },
+  {
+   "text": "there.",
+   "start": 50.74,
+   "end": 51.28
+  },
+  {
+   "text": "The",
+   "start": 51.45,
+   "end": 51.48
+  },
+  {
+   "text": "major's",
+   "start": 51.48,
+   "end": 51.94
+  },
+  {
+   "text": "verdict?",
+   "start": 51.94,
+   "end": 52.81
+  },
+  {
+   "text": "Praise",
+   "start": 52.81,
+   "end": 53.01
+  },
+  {
+   "text": "for",
+   "start": 53.01,
+   "end": 53.21
+  },
+  {
+   "text": "the",
+   "start": 53.21,
+   "end": 53.41
+  },
+  {
+   "text": "enemy.",
+   "start": 53.41,
+   "end": 54.07
+  },
+  {
+   "text": "He",
+   "start": 54.07,
+   "end": 54.29
+  },
+  {
+   "text": "said",
+   "start": 54.29,
+   "end": 54.34
+  },
+  {
+   "text": "a",
+   "start": 54.34,
+   "end": 54.52
+  },
+  {
+   "text": "division",
+   "start": 54.52,
+   "end": 54.93
+  },
+  {
+   "text": "that",
+   "start": 54.93,
+   "end": 55.2
+  },
+  {
+   "text": "could",
+   "start": 55.2,
+   "end": 55.6
+  },
+  {
+   "text": "carry",
+   "start": 55.6,
+   "end": 55.92
+  },
+  {
+   "text": "bullets",
+   "start": 55.92,
+   "end": 56.43
+  },
+  {
+   "text": "like",
+   "start": 56.43,
+   "end": 56.72
+  },
+  {
+   "text": "those",
+   "start": 56.72,
+   "end": 57.07
+  },
+  {
+   "text": "birds",
+   "start": 57.07,
+   "end": 57.44
+  },
+  {
+   "text": "could",
+   "start": 57.44,
+   "end": 57.8
+  },
+  {
+   "text": "face",
+   "start": 57.8,
+   "end": 58.09
+  },
+  {
+   "text": "any",
+   "start": 58.09,
+   "end": 58.3
+  },
+  {
+   "text": "army",
+   "start": 58.3,
+   "end": 58.59
+  },
+  {
+   "text": "on",
+   "start": 58.59,
+   "end": 58.73
+  },
+  {
+   "text": "Earth.",
+   "start": 58.73,
+   "end": 59.36
+  },
+  {
+   "text": "And",
+   "start": 59.36,
+   "end": 59.57
+  },
+  {
+   "text": "today,",
+   "start": 59.57,
+   "end": 60.06
+  },
+  {
+   "text": "an",
+   "start": 60.06,
+   "end": 60.26
+  },
+  {
+   "text": "emu",
+   "start": 60.26,
+   "end": 60.44
+  },
+  {
+   "text": "still",
+   "start": 60.44,
+   "end": 60.78
+  },
+  {
+   "text": "holds",
+   "start": 60.78,
+   "end": 61.11
+  },
+  {
+   "text": "up",
+   "start": 61.11,
+   "end": 61.27
+  },
+  {
+   "text": "Australia's",
+   "start": 61.27,
+   "end": 62.05
+  },
+  {
+   "text": "coat",
+   "start": 62.05,
+   "end": 62.3
+  },
+  {
+   "text": "of",
+   "start": 62.3,
+   "end": 62.44
+  },
+  {
+   "text": "arms.",
+   "start": 62.44,
+   "end": 62.96
+  },
+  {
+   "text": "It",
+   "start": 62.96,
+   "end": 63.18
+  },
+  {
+   "text": "was",
+   "start": 63.18,
+   "end": 63.51
+  },
+  {
+   "text": "there",
+   "start": 63.51,
+   "end": 64.06
+  },
+  {
+   "text": "before",
+   "start": 64.06,
+   "end": 64.76
+  },
+  {
+   "text": "the",
+   "start": 64.76,
+   "end": 65.05
+  },
+  {
+   "text": "war...",
+   "start": 65.05,
+   "end": 65.58
+  },
+  {
+   "text": "and",
+   "start": 65.58,
+   "end": 65.71
+  },
+  {
+   "text": "it",
+   "start": 65.71,
+   "end": 65.71
+  },
+  {
+   "text": "never",
+   "start": 65.71,
+   "end": 65.71
+  },
+  {
+   "text": "left.",
+   "start": 65.71,
+   "end": 67.52
+  }
+ ],
+ "pauses": [
+  [
+   4.8765,
+   5.23475
+  ],
+  [
+   6.617938,
+   7.037313
+  ],
+  [
+   9.039125,
+   9.494063
+  ],
+  [
+   11.235563,
+   11.434812
+  ],
+  [
+   13.577438,
+   13.983937
+  ],
+  [
+   16.207875,
+   16.363063
+  ],
+  [
+   18.35675,
+   18.773063
+  ],
+  [
+   20.20325,
+   20.653875
+  ],
+  [
+   21.85275,
+   22.114937
+  ],
+  [
+   22.831312,
+   23.036687
+  ],
+  [
+   25.43975,
+   25.85875
+  ],
+  [
+   26.422187,
+   26.778063
+  ],
+  [
+   27.530625,
+   27.963625
+  ],
+  [
+   31.020125,
+   31.412188
+  ],
+  [
+   32.896687,
+   33.327312
+  ],
+  [
+   34.34325,
+   34.78125
+  ],
+  [
+   35.399625,
+   35.712625
+  ],
+  [
+   36.752938,
+   37.195375
+  ],
+  [
+   40.181938,
+   40.591375
+  ],
+  [
+   41.244188,
+   41.665688
+  ],
+  [
+   43.24525,
+   43.47175
+  ],
+  [
+   44.551875,
+   44.778125
+  ],
+  [
+   46.0335,
+   46.512
+  ],
+  [
+   47.331,
+   47.52825
+  ],
+  [
+   49.36275,
+   49.58
+  ],
+  [
+   51.041187,
+   51.4505
+  ],
+  [
+   52.266438,
+   52.84975
+  ],
+  [
+   53.898938,
+   54.365938
+  ],
+  [
+   57.192375,
+   57.391875
+  ],
+  [
+   58.949688,
+   59.480875
+  ],
+  [
+   60.070937,
+   60.268937
+  ],
+  [
+   62.704438,
+   63.128813
+  ],
+  [
+   64.376,
+   64.74275
+  ]
+ ]
+}

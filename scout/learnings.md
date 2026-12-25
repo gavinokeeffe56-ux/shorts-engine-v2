@@ -1,0 +1,50 @@
+# Scout learnings
+
+## 2026-12-17
+- Discovery sources were thin: Virlo not connected, vidIQ under the 10-credit floor, collector watches one account (historyhit). No idea met the two-signal bar; the run used evergreen picks and says so.
+- historyhit's outliers this month are "oldest evidence of X" and "would you survive / could you do X" framings: an object or a body-level question in the first line beats a place name.
+- Grow the watchlist when Virlo or vidIQ is back: the collector can only see accounts it already knows.
+
+## 2026-12-18
+- Discovery still thin: Virlo not connected, vidIQ at 7 credits (floor is 10), collector watches one account. Picked the top evergreen queue idea (Rosetta Stone) and said so.
+- historyhit's dog-origins clip held its outlier for a second day (8.25x): animal-in-history angles are the one repeated hint; Hachiko stays next in line.
+- Hook shape used: "<ordinary object> unlocked <huge thing> nobody could <do> for <long time>". One-object format puts the object in the first and last frame for a replay loop.
+
+## 2026-12-19
+- Discovery still thin: Virlo not connected, vidIQ at 7 credits (floor 10), collector watches one account. historyhit's dog-origins clip held its outlier for a third day (8.8x), the only repeated hint, so the run made Hachiko (animal-in-history, modern Asia).
+- Hook shape used: "In <year>, <place> got a statue of <subject>... and <subject> was there to see it." A twist inside the first sentence, with the payoff (the statue's fate) held for the end.
+- Fact-check lesson: "<city> built/unveiled" implies a government project; name the place instead ("Shibuya Station got") when a monument was paid for by donations.
+
+## 2026-12-20
+- Discovery still thin: Virlo not connected, vidIQ at 7 credits (floor 10), collector watches one account. The only new hint was legend framing (historyhit "Where did the legend of King Arthur begin?", 2.2x), so the run made moai-walked: "the legend said X, the evidence suggests they were right".
+- Hook shape used: "<place> has <number> <giant things>... and the locals say <impossible thing>." Impossible claim in the first sentence, the test of it held to the middle, the debate kept honest at the end.
+- Fact-check lesson: when the confirming study comes from the same team as the original experiment, say so ("the same team ... they say it holds up"), and keep a contested hypothesis conditional in the last line.
+
+## 2026-12-21
+- Discovery still thin: Virlo not connected, vidIQ at 7 credits (floor 10; renews Jan 1), collector watches one account and showed no new outlier. Made the top queue idea (Inca chaskis) and said so.
+- Hook shape used: "<ruler> lived <far, high place>... and ate <thing that can't be there>." One concrete object (a fish) and one clock carried a story that was abstract in the queue ("messages crossed an empire").
+- Fact-check lesson: museum counts in older articles go stale. Look for the newest scholarly count before writing "hundreds" or "about 800" (khipus: over 1,000 now).
+- Early TikTok views are 41, 99 and 102 for the first three posts, with no likes, comments or shares; the numbers did not move between the Dec 20 and Dec 21 checks.
+
+## 2026-12-22
+- Discovery still thin: Virlo not connected, vidIQ at 7 credits (floor 10; renews Jan 1), collector watches one account. The only new outliers were seasonal (historyhit medieval feast 5.55x, solstice 3.81x): a seasonal hint, not a two-signal trend. Made a seasonal idea (the first Christmas card, posting Dec 23) and said so.
+- Hook shape used: "In <year>, one <person> had too many <chore>... so he <invented the thing everyone now does>." A relatable annoyance in the first clause, a familiar object as the payoff.
+- Fact-check lessons: describe where text sits on an object only from a source that says so (the greeting sits beneath the family scene; the top line reads "To:"). When sources disagree on how something sold, write "by most accounts" instead of a flat claim. A pronoun after a list ("beneath them") can point at the wrong thing when heard; name it.
+- TikTok stats unchanged: armada 41, mansa-musa 99, rosetta-stone 102 views, no likes, comments or shares; hachiko and later not yet in Metricool analytics.
+
+## 2026-12-23
+- Discovery still thin: Virlo not connected, vidIQ at 7 credits (floor 10; renews Jan 1), collector watches one account. The same seasonal outliers held (historyhit medieval feast 5.94x, solstice 3.89x): a seasonal hint, not a two-signal trend. Made an anniversary pick (Apollo 8's Earthrise, taken Dec 24, 1968, posting Dec 24) and said so.
+- Hook shape used: "On <date>, <people> went to <place> to <do X>... and the <result> everyone remembers was <the opposite thing>." The paradox sits in one sentence; a quoted line from the record ("it's not scheduled") becomes the closing button.
+- Fact-check lessons: read the primary transcript, not retellings. A line marked "(Chuckle.)" is a joke and must be framed as one; popular articles also misattribute who said what (one major outlet gives Anders' line to Borman). Avoid "the photo that mattered" style claims that belittle the rest of a mission.
+- TikTok stats unchanged: armada 41, mansa-musa 99, rosetta-stone 102 views, no likes, comments or shares; hachiko and later not yet in Metricool analytics.
+
+## 2026-12-24
+- Discovery still thin: Virlo not connected, vidIQ at 7 credits (floor 10; renews Jan 1), collector watches one account. Same seasonal outliers (historyhit medieval feast, solstice) plus a weaker China sea-trade hint (Quanzhou clip about 2x median). Made an evergreen one-animal angle on the queued Zheng He idea (the 1414 tribute giraffe called a qilin) and said so.
+- Hook shape used: "In <year>, a <familiar animal> was led into <grand place>... and the official record calls it <creature from legend>." A familiar animal plus a legend in one sentence; the button ties the legend to a word viewers still use (Japanese kirin).
+- Fact-check lessons: popular articles (Smithsonian, Science News) say Zheng He's fleet brought the 1414 giraffe; the specialist paper (Church 2004) says it came with a separate Chinese mission to Bengal. Check the specialist source before naming a famous person as the carrier. Shen Du was chiefly a calligrapher ("court artist"). "The name stuck" overclaimed: in China the giraffe is now "long-necked deer", and Japanese kirin became official only in 1907.
+- TikTok stats unchanged: armada 41, mansa-musa 99, rosetta-stone 102 views, no likes, comments or shares; hachiko and later still not in Metricool analytics.
+
+## 2026-12-25
+- Discovery still thin: Virlo not connected, vidIQ at 7 credits (floor 10; renews Jan 1), collector watches one account and showed the same seasonal outliers (medieval feast 5.97x, solstice 3.93x, Victorian jobs 3.4x). Made the top evergreen queue idea (the 1932 Emu War) and said so.
+- Hook shape used (countdown format, first use): "In <year>, <army> sent <weapon> after <animal>. They tried three times... and by most accounts, <animal> won." The number of tries goes in the hook; each try gets a TRY N stamp card; the third is the biggest (recall, return, nearly 10,000 rounds).
+- Fact-check lessons: popular articles disagree on emu speed (one quotes truck drivers at 55 mph); use the official figure (Parliament of Australia: 50 km/h) with a "~". Meredith's "bullet-carrying capacity" line was printed in 1953, two decades later: fine to paraphrase without a date, never present it as a 1932 dispatch. "By most accounts" covers a disputed outcome (Meredith claimed 986 kills; historians call it inflated).

@@ -1,0 +1,339 @@
+{
+ "id": "great-emu-war",
+ "title": "In 1932, Australia sent machine guns after emus",
+ "format": "countdown",
+ "style": {
+  "grade": "vivid",
+  "captions": "pop",
+  "transition": "cut",
+  "cards": "stamp",
+  "punch": 1.1
+ },
+ "voiceover": {
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261225_185213_c3642bc1-ba51-4e67-89f3-d5dceab6c56d.mp3",
+  "voice": "Harrison",
+  "tempo": 1.14,
+  "maxPause": 0.4
+ },
+ "music": {
+  "track": "outback_romp",
+  "volume": 0.16,
+  "endVolume": 0.4
+ },
+ "minSeconds": 61.5,
+ "narration": "In nineteen thirty-two, Australia sent soldiers with machine guns after a flock of emus. They tried three times... and by most accounts, the emus won. Western Australia's wheat farmers, many of them ex-soldiers, had a problem. Around twenty thousand emus had moved in, trampling crops and breaking fences. So they asked for machine guns. The army sent a major, two soldiers, two Lewis guns and ten thousand rounds. Try one: an ambush. Near a dam, about a thousand emus walked into range. The gunners opened fire... and the gun jammed. Try two: a gun on a truck. But the truck couldn't keep up, and the ride was too rough to fire. Try three: after a week of bad press, the troops were pulled out, then sent back for a month. By December, nearly ten thousand rounds were gone, and the emus were still there. The major's verdict? Praise for the enemy. He said a division that could carry bullets like those birds could face any army on Earth. And today, an emu still holds up Australia's coat of arms. It was there before the war... and it never left.",
+ "captionMap": [
+  {
+   "phrase": "nineteen thirty-two",
+   "text": "1932"
+  },
+  {
+   "phrase": "twenty thousand",
+   "text": "20,000"
+  },
+  {
+   "phrase": "ten thousand",
+   "text": "10,000"
+  },
+  {
+   "phrase": "a thousand",
+   "text": "1,000"
+  },
+  {
+   "phrase": "ten thousand",
+   "text": "10,000"
+  }
+ ],
+ "keywords": [
+  "1932,",
+  "machine",
+  "three",
+  "won.",
+  "ex-soldiers,",
+  "20,000",
+  "crops",
+  "fences.",
+  "guns.",
+  "major,",
+  "10,000",
+  "ambush.",
+  "1,000",
+  "jammed.",
+  "truck.",
+  "rough",
+  "press,",
+  "back",
+  "December,",
+  "still",
+  "Praise",
+  "bullets",
+  "army",
+  "today,",
+  "left."
+ ],
+ "shots": [
+  {
+   "scene": "EmuStandoff",
+   "at": "In nineteen thirty-two,",
+   "card": [
+    "1932",
+    "WESTERN AUSTRALIA"
+   ],
+   "note": "golden wheat paddock under a hard blue sky; three khaki soldiers in slouch hats crouch by a Lewis gun on a bipod at left; across the paddock a line of emus stands and stares back; heat shimmer; slow push in"
+  },
+  {
+   "scene": "ThreeTries",
+   "at": "They tried three",
+   "note": "an army field board nailed to a fence post with three empty boxes labelled 1 2 3; on 'won' a big emu footprint stamps across all three",
+   "beats": {
+    "won": "won."
+   }
+  },
+  {
+   "scene": "WheatFarmers",
+   "at": "Western Australia's wheat",
+   "note": "a tin-roofed farmhouse with a windmill; two farmers (one with an old army slouch hat) look out over their wheat, worried; windmill turning"
+  },
+  {
+   "scene": "EmuInvasion",
+   "at": "Around twenty thousand",
+   "card": [
+    "~20,000",
+    "EMUS"
+   ],
+   "note": "wide: a river of emus pours over a low red ridge into the wheat, dust rising; more keep coming"
+  },
+  {
+   "scene": "FenceTrample",
+   "at": "trampling crops and",
+   "note": "low angle: emu legs stomp through wheat stalks; on 'fences' a post-and-wire fence bursts and posts tip over",
+   "beats": {
+    "fence": "fences."
+   }
+  },
+  {
+   "scene": "RequestLetter",
+   "at": "So they asked",
+   "note": "a desk: a typed letter 'RE: EMUS' slides in; on 'guns' a red APPROVED stamp slams down",
+   "beats": {
+    "stamp": "guns."
+   }
+  },
+  {
+   "scene": "ArmyKit",
+   "at": "The army sent",
+   "card": [
+    "10,000",
+    "ROUNDS"
+   ],
+   "note": "parade line-up on red dirt: the major steps in, then two soldiers, then two Lewis guns on stands, then a stack of ammunition crates, each landing on its word",
+   "beats": {
+    "major": "major,",
+    "soldiers": "two soldiers,",
+    "guns": "Lewis",
+    "rounds": "rounds."
+   }
+  },
+  {
+   "scene": "DamAmbush",
+   "at": "Try one: an",
+   "card": [
+    "TRY 1",
+    "THE AMBUSH"
+   ],
+   "note": "dusk at a farm dam ringed by gum trees; soldiers crouch behind an earth bank with the Lewis gun, peeking over"
+  },
+  {
+   "scene": "DamFlock",
+   "at": "Near a dam,",
+   "card": [
+    "~1,000",
+    "EMUS AT THE DAM"
+   ],
+   "note": "the emus wander down to the water in a long line, dozens drinking, more arriving, reflections in the dam"
+  },
+  {
+   "scene": "GunJam",
+   "at": "The gunners opened",
+   "note": "close on the Lewis gun and gunner: muzzle flashes pointed off-frame toward the sky line; on 'jammed' a clunk, a puff of smoke, a spring pops out, the gunner's shocked face; birds scatter in the background",
+   "beats": {
+    "jam": "jammed."
+   }
+  },
+  {
+   "scene": "TruckChase",
+   "at": "Try two: a",
+   "card": [
+    "TRY 2",
+    "THE TRUCK"
+   ],
+   "note": "side view: a 1930s flatbed truck with the gun mounted on the tray bounces across the paddock in a cloud of dust; emus run ahead, pulling away"
+  },
+  {
+   "scene": "TruckBounce",
+   "at": "But the truck",
+   "card": [
+    "~50 KM/H",
+    "EMU TOP SPEED"
+   ],
+   "note": "close on the truck tray: the gunner is thrown up and down, hat flying, gun pointing at the sky; speed lines; the emus are specks on the horizon",
+   "beats": {
+    "bounce": "rough"
+   }
+  },
+  {
+   "scene": "BadPress",
+   "at": "Try three: after",
+   "card": [
+    "TRY 3",
+    "THE RETURN"
+   ],
+   "note": "a breakfast table: newspapers drop one after another with EMU WAR headlines and emu cartoons; a teacup rattles"
+  },
+  {
+   "scene": "PullOutBack",
+   "at": "the troops were",
+   "card": [
+    "NOV 8: OUT",
+    "NOV 13: BACK"
+   ],
+   "note": "the army truck drives off left down a dirt road; on 'sent back' it screeches and reverses back into frame",
+   "beats": {
+    "back": "sent back"
+   }
+  },
+  {
+   "scene": "AmmoGone",
+   "at": "By December, nearly",
+   "card": [
+    "9,860",
+    "ROUNDS FIRED"
+   ],
+   "note": "inside a tent: empty ammunition crates stacked high, lids open, a tally sheet with marks filling up"
+  },
+  {
+   "scene": "EmusStill",
+   "at": "and the emus",
+   "note": "sunset paddock: emus calmly grazing in the wheat; one lifts its head and blinks at camera"
+  },
+  {
+   "scene": "MajorReport",
+   "at": "The major's verdict?",
+   "note": "night: the major writes his report at a camp desk under a hurricane lamp, pen scratching, moths around the light"
+  },
+  {
+   "scene": "MajorSalute",
+   "at": "Praise for the",
+   "note": "the major stands and salutes; across the paddock an emu tilts its head at him"
+  },
+  {
+   "scene": "EmuDivision",
+   "at": "He said a",
+   "card": [
+    "\"BULLET-CARRYING",
+    "CAPACITY\""
+   ],
+   "note": "a column of emus marches in step through red dust like an armoured column, heads high, low camera, epic"
+  },
+  {
+   "scene": "CoatOfArms",
+   "at": "And today, an",
+   "card": [
+    "SINCE 1908",
+    "COAT OF ARMS"
+   ],
+   "note": "a simplified, original drawing of a shield held up by a kangaroo and an emu on a grassy mound against a clear sky; the emu blinks"
+  },
+  {
+   "scene": "LoneEmu",
+   "at": "It was there",
+   "note": "golden hour: the same paddock as the opening, empty of soldiers; one emu stands where the gun was, looks into camera; echoes the first shot"
+  }
+ ],
+ "sfx": [
+  {
+   "id": "whoosh",
+   "at": "In nineteen thirty-two,",
+   "offset": 0,
+   "volume": 0.2
+  },
+  {
+   "id": "impact",
+   "at": "won.",
+   "offset": 0,
+   "volume": 0.3
+  },
+  {
+   "id": "wind",
+   "at": "Western Australia's wheat",
+   "offset": 0,
+   "volume": 0.3
+  },
+  {
+   "id": "run_steps",
+   "at": "Around twenty thousand",
+   "offset": 0,
+   "volume": 0.35
+  },
+  {
+   "id": "impact",
+   "at": "fences.",
+   "offset": 0,
+   "volume": 0.22
+  },
+  {
+   "id": "impact",
+   "at": "guns. The",
+   "offset": 0,
+   "volume": 0.3
+  },
+  {
+   "id": "whoosh",
+   "at": "Try one:",
+   "offset": -0.15,
+   "volume": 0.2
+  },
+  {
+   "id": "impact",
+   "at": "jammed.",
+   "offset": 0,
+   "volume": 0.32
+  },
+  {
+   "id": "whoosh",
+   "at": "Try two:",
+   "offset": -0.15,
+   "volume": 0.2
+  },
+  {
+   "id": "run_steps",
+   "at": "keep up,",
+   "offset": 0,
+   "volume": 0.3
+  },
+  {
+   "id": "whoosh",
+   "at": "Try three:",
+   "offset": -0.15,
+   "volume": 0.2
+  },
+  {
+   "id": "impact",
+   "at": "gone,",
+   "offset": 0,
+   "volume": 0.26
+  },
+  {
+   "id": "whoosh",
+   "at": "And today,",
+   "offset": -0.15,
+   "volume": 0.2
+  },
+  {
+   "id": "impact",
+   "at": "left.",
+   "offset": 0,
+   "volume": 0.3
+  }
+ ]
+}

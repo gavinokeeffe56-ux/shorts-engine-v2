@@ -1,0 +1,24 @@
+{
+  "slug": "mansa-musa",
+  "idea": "Mansa Musa's 1324 stop in Cairo made gold cheap there for about twelve years, and he reportedly had to borrow money to get home",
+  "format": "hidden-reason",
+  "style": {"grade": "vivid", "captions": "chunk", "transition": "zoom", "cards": "parchment", "punch": 1.1},
+  "music": "NEW: desert_caravan - warm West African desert caravan groove, kora and hand drums, wry and curious, leaves room for a narrator",
+  "narrator": "Harrison",
+  "tone": "wry",
+  "era": "medieval",
+  "region": "Africa",
+  "setting": "Medieval Sahara and Cairo by day: golden dunes under a hot sun, camel caravan, Mali royal court, a Cairo market with domes and minarets, a scribe's lamp-lit room, ending at dusk. No sea, no night storms.",
+  "reasons": {
+    "idea": "Explore: discovery data was unavailable (Virlo not connected, vidIQ under its floor), so the top evergreen idea with a clear turn (the gold-flooding king had to borrow) and strong sourcing in a primary account (al-Umari).",
+    "format": "Explore: hidden-reason fits 'why did gold get cheap in Cairo?' and differs from the last episode's paradox.",
+    "grade": "Explore: vivid suits a bright, gold-heavy adventure and cannot repeat last episode's classic.",
+    "captions": "Explore: chunk (gold keyword in 2-3 word groups) instead of last episode's pop.",
+    "transition": "Explore: zoom punches through on the reveals (the visitor, the price drop, the twist).",
+    "cards": "Explore: parchment suits medieval money and maps.",
+    "music": "A new desert track: none of the three library beds (naval, mystery, storm) fit a sunny wry caravan story; it joins the library.",
+    "narrator": "Keep Harrison, the channel's main voice (episode 2).",
+    "setting": "Medieval Africa by day breaks from the previous early-modern European night sea.",
+    "learning": "Fewer than 10 episodes have 72-hour stats, so no exploit/explore scoring yet."
+  }
+}

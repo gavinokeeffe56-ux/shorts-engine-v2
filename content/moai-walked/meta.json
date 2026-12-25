@@ -1,0 +1,66 @@
+{
+ "title": "The islanders said their statues walked. Then a replica did",
+ "tiktok_title": "Easter Island has around a thousand stone giants, and the islanders say they walked",
+ "caption": "Outsiders guessed sleds and logs. The statues left different clues. #history #easterisland #rapanui #moai #archaeology",
+ "first_comment": "The biggest moai ever started never left the quarry: an unfinished giant about 21 metres (69 ft) long still lies in the rock at Rano Raraku. How many people would it take to walk that one?",
+ "hook_options": [
+  "Easter Island has around a thousand stone giants... and the islanders say they walked.",
+  "The people of Rapa Nui said their statues walked. In 2012, one did.",
+  "Nobody believed the islanders when they said the statues walked."
+ ],
+ "hook_scores": {
+  "Easter Island has around a thousand stone giants... and the islanders say they walked": "spec 4, gap 5, stakes 4, clear 5, picture 5 = 23",
+  "The people of Rapa Nui said their statues walked. In 2012, one did": "spec 4, gap 4, stakes 3, clear 4, picture 4 = 19 (spoils the experiment)",
+  "Nobody believed the islanders when they said the statues walked": "spec 2, gap 5, stakes 4, clear 4, picture 3 = 18 (overclaims 'nobody')",
+  "A 70-ton statue can't walk. Rapa Nui's islanders said theirs did": "spec 4, gap 4, stakes 3, clear 3, picture 4 = 18",
+  "Everything you know about Easter Island's statues might be backwards": "spec 2, gap 4, stakes 3, clear 4, picture 3 = 16",
+  "How do you move a stone giant across an island with no wheels?": "spec 3, gap 4, stakes 3, clear 4, picture 3 = 17 (question hook, no paradox)",
+  "Easter Island's statues left tracks": "spec 2, gap 4, stakes 2, clear 3, picture 3 = 14",
+  "The heads on Easter Island have bodies, and the bodies have feet": "spec 2, gap 4, stakes 2, clear 3, picture 4 = 15 (feet is false)",
+  "Eighteen people and three ropes solved a 500-year-old mystery": "spec 4, gap 3, stakes 3, clear 4, picture 3 = 17 (overclaims solved)",
+  "The islanders had the answer all along. Archaeologists took 300 years to hear it": "spec 3, gap 4, stakes 3, clear 3, picture 2 = 15 (unsourced timeline)"
+ },
+ "word_count": 190,
+ "est_seconds": 67.5,
+ "factcheck": "independent agent: 37 items checked (19 script claims, 9 cards, 10 caption maps, 4 post-copy items); 5 fixes (rocking-chair base, 'still call it a stunt', 2025 study framed as the same team's claim, conditional ending, title 'Then a replica did'); re-check ALL PASS (plus optional 'spiritual' applied)",
+ "renders": {
+  "v1": "87.4 s, QA fail: Harrison take ran slow (79.3 s voice at 1.08x, about 2.4 words/s) and whisper timings drifted about 2 s late at the end (caption sync fail, long silent tail). Contact sheet looked right.",
+  "v2": "72.3 s, QA pass; Harrison at 1.16x with 0.35 s pause cap (73.9 s -> 69.8 s voice)"
+ },
+ "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-50666921254/moai-walked-v2.mp4",
+ "render_run": 50666921254,
+ "duration": 72.3,
+ "qa": {
+  "pass": true,
+  "fails": [],
+  "notes": [
+   "duration 72.30s",
+   "loudness -14.1 LUFS",
+   "true peak -1.5 dBTP",
+   "black stretches: none",
+   "frozen picture at: none",
+   "caption words starting inside pauses: [('moved', 9.67)] (minor, not a fail)"
+  ],
+  "contact_sheet": "checked by eye: pass; end-of-video caption sync checked against the speech envelope (within 0.2 s)"
+ },
+ "credits": {
+  "higgsfield": 15.35,
+  "vidiq": 0,
+  "virlo": 0
+ },
+ "posts": [
+  {
+   "network": "tiktok",
+   "metricool_id": 477680862,
+   "scheduled": "2026-12-21T18:00:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=4767143700292650075"
+  },
+  {
+   "network": "youtube",
+   "metricool_id": 477680862,
+   "scheduled": "2026-12-21T18:00:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=4767143700292650075"
+  }
+ ],
+ "networks_note": "TikTok and YouTube Shorts: owner asked to post this episode to the connected YouTube channel (one-off exception to the RUN.md rule); no Instagram connected."
+}

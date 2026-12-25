@@ -1,0 +1,153 @@
+{
+ "updated": "2026-12-25",
+ "sources_used": [
+  "collector"
+ ],
+ "sources_note": "Virlo is not connected and the vidIQ balance was 7 credits (rule: use only at 10+; renews Jan 1), so the only data source was the free collector (one TikTok account, historyhit), which showed the same seasonal outliers as Dec 24. No idea meets the two-signal bar; ideas marked evergreen have no trend data. 2026-12-25: great-emu-war made (removed).",
+ "ideas": [
+  {
+   "slug": "nazca-puquios",
+   "topic": "Spiral wells (puquios) in the Nazca desert of Peru that still bring underground water to the surface",
+   "angle": "Hidden reason: the desert spirals that look like art are plumbing",
+   "hook_pattern": "'<Place>'s <strange shapes> aren't art. They're <practical thing>.'",
+   "draft_hook": "These spirals in the Nazca desert aren't art. They're plumbing, and some still work.",
+   "score": 61,
+   "score_breakdown": {
+    "demand": 8,
+    "freshness": 12,
+    "story": 15,
+    "sourceable": 8,
+    "visual_fit": 9,
+    "evergreen": 8,
+    "safe": 1
+   },
+   "evidence": "evergreen, no trend data",
+   "scene_needs": [
+    "spiral stone wells",
+    "desert plain",
+    "cutaway of an underground channel"
+   ],
+   "risks": "Construction date is debated; wind-pump explanation is one team's 2016 satellite study: hedge it. Another Peru story: wait at least 4 episodes after inca-chasqui."
+  },
+  {
+   "slug": "quanzhou-zayton",
+   "topic": "Quanzhou (Zayton) was one of the world's great ports under the Song and Yuan dynasties",
+   "angle": "Hidden reason: why medieval travellers called a Chinese port the greatest harbour on Earth",
+   "hook_pattern": "'The biggest port in the medieval world wasn't in Europe.'",
+   "draft_hook": "The busiest port of the 1200s wasn't Venice. It was in China.",
+   "score": 60,
+   "score_breakdown": {
+    "demand": 9,
+    "freshness": 12,
+    "story": 12,
+    "sourceable": 8,
+    "visual_fit": 8,
+    "evergreen": 8,
+    "safe": 3
+   },
+   "evidence": "collector hint only: historyhit Quanzhou video, 2.15x that account's median (one account, not a trend)",
+   "scene_needs": [
+    "junks in harbour",
+    "warehouses",
+    "map of Indian Ocean trade"
+   ],
+   "risks": "Avoid 'busiest' superlatives unless sourced; this would be another sea setting (vary after the Armada)."
+  },
+  {
+   "slug": "cacao-money",
+   "topic": "Cacao beans were used as everyday money in the Aztec world, and people counterfeited them",
+   "angle": "A currency you could drink, and forgers who hollowed out beans and filled them with mud",
+   "hook_pattern": "'In <place>, money grew on <thing>... and people still faked it.'",
+   "draft_hook": "In the Aztec world, money grew on trees... and people still found a way to fake it.",
+   "score": 58,
+   "score_breakdown": {
+    "demand": 10,
+    "freshness": 12,
+    "story": 16,
+    "sourceable": 9,
+    "visual_fit": 9,
+    "evergreen": 9,
+    "safe": 5
+   },
+   "evidence": "evergreen, no trend data",
+   "scene_needs": [
+    "Mesoamerican market",
+    "cacao pods and beans",
+    "a forger with mud"
+   ],
+   "risks": "check counterfeiting claims against Sahagun-based scholarship; avoid human sacrifice imagery"
+  },
+  {
+   "slug": "timbuktu-manuscripts",
+   "topic": "Families in Timbuktu hid thousands of medieval manuscripts for generations",
+   "angle": "Unlikely hero: librarians and families who kept a city's books in chests",
+   "hook_pattern": "'<City>'s greatest treasure wasn't <expected>. It was <unexpected>.'",
+   "draft_hook": "Timbuktu's greatest treasure wasn't gold. It was books.",
+   "score": 58,
+   "score_breakdown": {
+    "demand": 8,
+    "freshness": 11,
+    "story": 15,
+    "sourceable": 9,
+    "visual_fit": 8,
+    "evergreen": 7,
+    "safe": 0
+   },
+   "evidence": "evergreen, no trend data",
+   "scene_needs": [
+    "mud-brick library",
+    "manuscript chests",
+    "river boats at night"
+   ],
+   "risks": "Keep to the medieval scholarship story; the 2012 evacuation touches a modern conflict, so leave it out or keep it to one neutral line. Numbers vary widely: hedge."
+  },
+  {
+   "slug": "turtle-ship",
+   "topic": "Korea's turtle ships (geobukseon) and the 1592 Imjin War sea campaigns",
+   "angle": "A roofed warship covered in spikes, and what is actually known about how it looked",
+   "hook_pattern": "'<Navy> put a roof on a warship... and covered it in spikes.'",
+   "draft_hook": "In 1592, Korea sent a warship to sea with a roof on it... and spikes on the roof.",
+   "score": 56,
+   "score_breakdown": {
+    "demand": 10,
+    "freshness": 12,
+    "story": 15,
+    "sourceable": 8,
+    "visual_fit": 9,
+    "evergreen": 9,
+    "safe": 3
+   },
+   "evidence": "evergreen, no trend data",
+   "scene_needs": [
+    "turtle ship",
+    "Korean coast",
+    "parchment map of the Korean straits"
+   ],
+   "risks": "battle content: keep the payoff on design, not casualties; reconstructions are debated"
+  },
+  {
+   "slug": "roman-beauty",
+   "topic": "Ancient Roman beauty routines (tweezers, depilatories, lead-based cosmetics)",
+   "angle": "Myth vs reality: Romans were not as rugged as the films show",
+   "hook_pattern": "'Everything you think about <X> is backwards.'",
+   "draft_hook": "Roman soldiers carried tweezers.",
+   "score": 55,
+   "score_breakdown": {
+    "demand": 10,
+    "freshness": 9,
+    "story": 10,
+    "sourceable": 8,
+    "visual_fit": 8,
+    "evergreen": 7,
+    "safe": 3
+   },
+   "evidence": "collector hint only: historyhit 'Ancient Roman beauty kit' 4.19x that account's median (one account)",
+   "scene_needs": [
+    "Roman bathhouse",
+    "grooming kit objects"
+   ],
+   "risks": "Needs museum-sourced finds; weak turn."
+  }
+ ],
+ "note": "2026-12-21: made inca-chasqui (removed from queue). Added two evergreen ideas outside Europe."
+}

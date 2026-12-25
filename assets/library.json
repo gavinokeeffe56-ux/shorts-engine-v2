@@ -1,0 +1,36 @@
+{
+  "_note": "Reusable sound library, generated once on Higgsfield (ElevenLabs Music v2.5 and Mirelo SFX). The render workflow downloads what a storyboard uses into video/public/lib/.",
+  "music": {
+    "epic_naval": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_031703_a5731f0f-090d-4c2e-92e4-01db4db1bff1.mp3",
+    "dark_mystery": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_031702_479f5fae-bf81-4658-88f2-094306278532.mp3",
+    "storm_resolve": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_031703_d9d01148-4a8e-4fe2-b36b-4230f83f1947.mp3",
+    "desert_caravan": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_185413_58f14b1f-b60c-44d1-be4d-88772d425fe6.mp3",
+    "tender_waiting": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261219_184400_8c647091-f364-423a-b777-54dc30d8ab43.mp3",
+    "island_walk": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261220_184343_a0c93427-a6eb-4a66-952e-cfd0453136e4.mp3",
+    "andean_run": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261221_184641_ef4ff120-4b40-4919-803f-a532fccb7521.mp3",
+    "victorian_card": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261222_183849_2b410a87-5658-411c-af24-55761562b546.mp3",
+    "lunar_wonder": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261223_184309_4179e814-2b92-4c76-a31c-0ee26d4371a6.mp3",
+    "ming_court": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261224_190017_9a09d7e8-5397-4953-824e-d33806302b2f.mp3",
+    "outback_romp": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261225_185219_87ba0c40-8620-4c0e-8ce7-a1260d54e17c.mp3"
+  },
+  "sfx": {
+    "whoosh": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_031702_a92d06c5-a813-4b58-a17a-b9be7887cdca.mp3",
+    "impact": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_031703_d9f56c71-3fa6-4f2f-8c26-7cc8719f506f.mp3",
+    "ignite": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_031703_bf455148-fec7-4cf4-bf96-1b5b235be683.mp3",
+    "fire_loop": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_031808_6ed411b2-ddb8-41fd-99fc-aef4b6491907.mp3",
+    "waves": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_031808_25522f30-b638-408d-bbfd-375217b86a44.mp3",
+    "thunder": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_031808_a9716d12-7573-4064-9de8-bd3938887274.mp3",
+    "cannon": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_031809_c3465692-d6ab-42e5-8f96-c09eeba0329e.mp3",
+    "rope_chop": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_031807_05f26722-adc1-470b-bae6-03e562e57eb8.mp3",
+    "wind": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_031808_5bb29f14-c8a3-42c4-bc2d-9aaed06e77c2.mp3",
+    "coins": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_185447_de36dce8-29d5-48e5-8943-5422d107e353.mp3",
+    "bazaar": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_185449_fc09adc5-be91-46d7-a39f-c56a3b2db5af.mp3",
+    "train_arrive": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261219_184409_fff21027-f8c8-41c9-a381-5d21fff2ce58.mp3",
+    "stone_step": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261220_184347_7edff91b-d552-4277-9938-75bacc7e3bf4.mp3",
+    "rope_creak": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261220_184349_f2323970-a889-4242-9da2-041237bc5ecf.mp3",
+    "pututu": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261221_184643_ee8aa16a-b34f-486a-b96b-1eeee788722a.mp3",
+    "run_steps": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261221_184645_a0866a80-bc64-4bbd-bd02-c7a445ba9277.mp3",
+    "shutter": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261223_184312_488781f9-ab62-4622-80f0-9b52a9d63fd6_mirelo/0/0.wav",
+    "gong": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261224_190047_57c9bdad-03d4-48a2-977f-4cd9d6fa52b4_mirelo/0/0.wav"
+  }
+}

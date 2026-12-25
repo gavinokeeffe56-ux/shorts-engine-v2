@@ -1,0 +1,31 @@
+{
+ "slug": "ming-giraffe",
+ "idea": "1414: a giraffe from Bengal (most likely from East Africa first) reached the Yongle Emperor's court on the Zheng He era voyages; the record calls it a qilin, Shen Du painted it with scales, the emperor played it down and refused congratulations, more giraffes came, the voyages ended in 1433, and Japanese still calls the giraffe kirin",
+ "format": "unlikely-hero",
+ "style": {
+  "grade": "classic",
+  "captions": "boxed",
+  "transition": "zoom",
+  "cards": "parchment",
+  "punch": 1.0
+ },
+ "music": "NEW: ming_court - instrumental Ming court wonder: guzheng plucks, soft dizi flute, light frame drum and a small gong, warm strings swelling at the end, about 80 bpm, gentle and curious, leaves room for a narrator",
+ "narrator": "Harrison",
+ "tone": "wry",
+ "era": "medieval",
+ "region": "Asia",
+ "setting": "Ming China, 1414: a red-pillared palace hall with gold dragons, lattice screens and incense haze by warm morning light; courtiers in long robes and winged black caps; a cloud-filled sky with a scaled golden qilin; a towering nine-masted treasure junk with red battened sails on a teal sea; a parchment map of the Indian Ocean (Malindi, Aden, Mecca, Bengal, China); a painter's studio with a silk scroll; a dusk harbour of moored ships; a modern museum case and a modern zoo for the ending",
+ "reasons": {
+  "idea": "Evergreen, with weak hints only: the queue's zheng-he-fleet idea given a sharper one-animal angle, historyhit's Quanzhou (Song/Yuan sea trade) clip at about 2x its median, and the animal-in-history hint from the dog-origins outlier earlier this month. One account, so not a trend. Virlo not connected; vidIQ at 7 credits (floor 10). Strongly sourced (Church 2004, Smithsonian, Science News).",
+  "format": "Unlikely hero (a giraffe became a sign of heaven); not used in the last 2 (paradox, one-object), last used 5 episodes ago (hachiko). Explore: fewer than 10 episodes have stats.",
+  "grade": "Classic: keeps the red, gold and giraffe ochre true; previous episode was vivid.",
+  "captions": "Boxed: busy court and map scenes; last two were chunk and pop.",
+  "transition": "Zoom: punches through on the reveals (giraffe, qilin, kirin).",
+  "cards": "Parchment suits a medieval map-and-scroll story; full look classic/boxed/zoom/parchment is new within the last 7.",
+  "music": "Explore: the library has nothing East Asian; ming_court is reusable for later China, Korea and Japan episodes.",
+  "narrator": "Back to Harrison, the channel's default voice, after one Sterling episode.",
+  "tone": "Wry: an emperor handed a living omen who refuses to boast about it.",
+  "setting": "First China episode; medieval Asia is not among the last 3 era-region pairs (modern Americas, modern Europe, early-modern Americas); 6 of the last 7 are outside Europe.",
+  "learning": "Fewer than 10 episodes have 72-hour stats, so no exploit/explore scoring yet."
+ }
+}
