@@ -336,6 +336,29 @@
     "tiktok",
     "youtube"
    ]
+  },
+  {
+   "slug": "great-emu-war",
+   "date": "2026-12-25",
+   "status": "planned",
+   "title": "In 1932, Australia sent machine guns after emus",
+   "format": "countdown",
+   "style": {
+    "grade": "vivid",
+    "captions": "pop",
+    "transition": "cut",
+    "cards": "stamp",
+    "punch": 1.1
+   },
+   "music": "outback_romp (new)",
+   "narrator": "Harrison",
+   "tone": "wry",
+   "era": "modern",
+   "region": "Oceania",
+   "setting": "Western Australian wheatbelt, November 1932: hard blue sky, golden wheat paddocks, red-brown dirt tracks, a tin-roofed farmhouse with a windmill, post-and-wire fences, a farm dam with gum trees at dusk, a 1930s flatbed truck with a gun mount kicking up dust; soldiers in khaki with slouch hats; newspapers on a breakfast table; an officer's tent desk under a hurricane lamp; a coat-of-arms ending against a clear sky, then a lone emu at golden hour in the empty paddock",
+   "post_date": null,
+   "scheduled_for": "2026-12-26T18:00:00-08:00",
+   "stats_72h": null
   }
  ]
 }

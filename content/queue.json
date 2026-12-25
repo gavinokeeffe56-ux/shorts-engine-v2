@@ -1,34 +1,10 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "sources_used": [
   "collector"
  ],
- "sources_note": "Virlo is not connected and the vidIQ balance was 7 credits (rule: use only at 10+), so the only data source was the free collector (one TikTok account, historyhit). No idea meets the two-signal bar; ideas marked evergreen have no trend data. 2026-12-24: zheng-he-fleet made as ming-giraffe (removed); cacao-money and turtle-ship added.",
+ "sources_note": "Virlo is not connected and the vidIQ balance was 7 credits (rule: use only at 10+; renews Jan 1), so the only data source was the free collector (one TikTok account, historyhit), which showed the same seasonal outliers as Dec 24. No idea meets the two-signal bar; ideas marked evergreen have no trend data. 2026-12-25: great-emu-war made (removed).",
  "ideas": [
-  {
-   "slug": "great-emu-war",
-   "topic": "Australia's 1932 'Emu War': soldiers with machine guns sent against emus in Western Australia, and the emus mostly won",
-   "angle": "Paradox: an army operation that ended with the birds still in the fields",
-   "hook_pattern": "'In <year>, <army> lost a war to <animal>.'",
-   "draft_hook": "In 1932, soldiers with machine guns went to war with birds. The birds won.",
-   "score": 62,
-   "score_breakdown": {
-    "demand": 12,
-    "freshness": 6,
-    "story": 17,
-    "sourceable": 9,
-    "visual_fit": 9,
-    "evergreen": 7,
-    "safe": 2
-   },
-   "evidence": "evergreen, no trend data",
-   "scene_needs": [
-    "Western Australian wheat fields",
-    "emus",
-    "1930s army truck"
-   ],
-   "risks": "Heavily covered: needs a fresher angle; no shooting shown on screen; casualty numbers are disputed, hedge them. Passed over on 2026-12-22 and 2026-12-23 for seasonal picks; still the top evergreen idea."
-  },
   {
    "slug": "nazca-puquios",
    "topic": "Spiral wells (puquios) in the Nazca desert of Peru that still bring underground water to the surface",

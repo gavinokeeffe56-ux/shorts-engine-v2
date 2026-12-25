@@ -17,7 +17,7 @@ export type Expression =
   | "laugh"
   | "thinking";
 
-export type Hat = "none" | "morion" | "tudorCap" | "tricorn" | "crown" | "captain" | "plumed" | "sailorCap" | "turban" | "kufi" | "fedora" | "schoolCap" | "chaskiFeathers" | "mascapaicha" | "chullo" | "topHat" | "bonnet" | "wusha" | "yishan";
+export type Hat = "none" | "morion" | "tudorCap" | "tricorn" | "crown" | "captain" | "plumed" | "sailorCap" | "turban" | "kufi" | "fedora" | "schoolCap" | "chaskiFeathers" | "mascapaicha" | "chullo" | "topHat" | "bonnet" | "wusha" | "yishan" | "slouch";
 export type Holding = "none" | "torch" | "axe" | "spyglass" | "barrel" | "hourglass" | "staff" | "quill" | "coin" | "briefcase" | "umbrella" | "newspaper" | "camera" | "flowers" | "shell" | "khipu" | "basket" | "scroll" | "brush" | "tablet";
 export type Beard = "none" | "pointed" | "full" | "mustache";
 
@@ -270,6 +270,17 @@ const HatShape: React.FC<{hat: Hat; color: string}> = ({hat, color}) => {
           <ellipse cx={0} cy={-58} rx={92} ry={16} fill={color} {...s} />
           <path d="M -54 -62 Q -58 -120 -20 -122 Q 0 -110 20 -122 Q 58 -120 54 -62 Z" fill={color} {...s} />
           <rect x={-54} y={-78} width={108} height={14} fill="#1A1A1A" stroke={INK} strokeWidth={3} />
+        </g>
+      );
+    case "slouch": // Australian army slouch hat: wide brim, one side turned up with a badge, puggaree band
+      return (
+        <g>
+          <path d="M -40 -54 Q 30 -70 104 -56 Q 112 -50 100 -44 Q 30 -38 -40 -46 Z" fill={color} {...s} />
+          <path d="M -56 -60 Q -62 -122 -18 -124 Q 0 -110 18 -124 Q 62 -122 56 -60 Z" fill={color} {...s} />
+          <path d="M -56 -64 L 56 -64 L 56 -84 L -56 -84 Z" fill="#C9B48A" stroke={INK} strokeWidth={3} />
+          <path d="M -56 -71 L 56 -71 M -56 -77 L 56 -77" stroke="#9C8762" strokeWidth={2.5} />
+          <path d="M -54 -58 Q -100 -64 -110 -128 Q -78 -118 -56 -96 Z" fill={color} {...s} />
+          <circle cx={-84} cy={-104} r={10} fill={palette.gold} stroke={INK} strokeWidth={3} />
         </g>
       );
     case "schoolCap": // peaked uniform cap (station staff, students)
