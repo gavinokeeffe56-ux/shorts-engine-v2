@@ -40,7 +40,7 @@
     "likes": 0,
     "comments": 0,
     "shares": 0,
-    "checked": "2026-12-23"
+    "checked": "2026-12-25"
    },
    "stats_note": "Read 2026-12-21 (about 88 h after posting); Metricool showed the same 41 views on Dec 20, so its count may lag."
   },
@@ -84,7 +84,7 @@
     "likes": 0,
     "comments": 0,
     "shares": 0,
-    "checked": "2026-12-23"
+    "checked": "2026-12-25"
    },
    "networks_note": "TikTok and YouTube Shorts (owner approved the connected YouTube channel for this episode); no Instagram connected.",
    "stats_note": "2026-12-21: TikTok views so far 99 (0 likes, comments, shares) per Metricool, unchanged from Dec 20; 72-hour mark not reached at this run."
@@ -123,7 +123,7 @@
     "likes": 0,
     "comments": 0,
     "shares": 0,
-    "checked": "2026-12-23"
+    "checked": "2026-12-25"
    },
    "networks_note": "TikTok only: the brand's connected YouTube channel is the excluded one; no Instagram connected.",
    "stats_note": "2026-12-21: TikTok views so far 102 (0 likes, comments, shares) per Metricool, unchanged from Dec 20; 72-hour mark not reached at this run."
@@ -156,7 +156,14 @@
      "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-1032423563705627040"
     }
    ],
-   "stats_72h": null,
+   "stats_72h": {
+    "network": "tiktok",
+    "views": 83,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "checked": "2026-12-25"
+   },
    "networks_note": "TikTok only: the brand's connected YouTube channel is the excluded one; no Instagram connected.",
    "stats_note": "2026-12-21: published on TikTok Dec 20 18:00 PT; no stats in Metricool yet."
   },
@@ -194,7 +201,14 @@
      "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=4767143700292650075"
     }
    ],
-   "stats_72h": null,
+   "stats_72h": {
+    "network": "tiktok",
+    "views": 48,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "checked": "2026-12-25"
+   },
    "networks_note": "TikTok and YouTube Shorts: owner asked to post this episode to the connected YouTube channel (one-off exception to the RUN.md rule); no Instagram connected."
   },
   {
@@ -340,7 +354,7 @@
   {
    "slug": "great-emu-war",
    "date": "2026-12-25",
-   "status": "planned",
+   "status": "scheduled",
    "title": "In 1932, Australia sent machine guns after emus",
    "format": "countdown",
    "style": {
@@ -358,7 +372,14 @@
    "setting": "Western Australian wheatbelt, November 1932: hard blue sky, golden wheat paddocks, red-brown dirt tracks, a tin-roofed farmhouse with a windmill, post-and-wire fences, a farm dam with gum trees at dusk, a 1930s flatbed truck with a gun mount kicking up dust; soldiers in khaki with slouch hats; newspapers on a breakfast table; an officer's tent desk under a hurricane lamp; a coat-of-arms ending against a clear sky, then a lone emu at golden hour in the empty paddock",
    "post_date": null,
    "scheduled_for": "2026-12-26T18:00:00-08:00",
-   "stats_72h": null
+   "stats_72h": null,
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-51833508085/great-emu-war-v1.mp4",
+   "metricool_post_id": 485910485,
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=8412947929864291502",
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
   }
  ]
 }

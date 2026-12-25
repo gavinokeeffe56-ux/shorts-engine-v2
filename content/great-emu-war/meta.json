@@ -20,5 +20,44 @@
   "Australia's army had three tries at beating a flock of emus in 1932. Here's how each one went.",
   "Three soldiers, two machine guns, ten thousand rounds... versus twenty thousand emus."
  ],
- "est_seconds": 66.3
+ "est_seconds": 66.3,
+ "factcheck": "independent agent: 35 claims (narration, 12 cards, drawn text, 5 caption maps, titles, caption, first comment), all PASS on the first round, no fixes; checked against Wikipedia, Australian Geographic, History Hit, National Geographic, Scientific American, Parliament of Australia and PM&C coat-of-arms pages, 1932 newspaper reports (Papers Past) and Cook & Jovanovic 2019. See factcheck.md.",
+ "credits": {
+  "higgsfield": 14.05,
+  "vidiq": 0,
+  "virlo": 0
+ },
+ "credits_note": "voiceover 3.15 + music 10.9; a new truck sound (1.4) was skipped to stay under the 15-credit cap",
+ "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-51833508085/great-emu-war-v1.mp4",
+ "render_run": 51833508085,
+ "duration": 68.8,
+ "qa": {
+  "pass": true,
+  "fails": [],
+  "notes": [
+   "duration 68.80s",
+   "loudness -14.0 LUFS",
+   "true peak -1.4 dBTP",
+   "black stretches: none",
+   "frozen picture at: none",
+   "caption words starting inside pauses: none"
+  ],
+  "contact_sheet": "checked by eye: pass",
+  "v2": "render 51834615931 at tempo 1.14 also passed QA but ran 70.1 s: whisper placed the last five words past the end of the audio (captions about 1 s late), so v1 at tempo 1.12 was shipped"
+ },
+ "posts": [
+  {
+   "network": "tiktok",
+   "metricool_id": 485910485,
+   "scheduled": "2026-12-26T18:00:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=8412947929864291502"
+  },
+  {
+   "network": "youtube",
+   "metricool_id": 485910485,
+   "scheduled": "2026-12-26T18:00:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=8412947929864291502"
+  }
+ ],
+ "networks_note": "TikTok and YouTube Shorts (approved channel UCi8oDinmbnVPe4XwDAzXGIA confirmed connected); no Instagram connected."
 }
