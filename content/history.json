@@ -245,7 +245,15 @@
      "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-5802666872573834385"
     }
    ],
-   "stats_72h": null,
+   "stats_72h": {
+    "network": "tiktok",
+    "views": 88,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "checked": "2026-12-26",
+    "url": "https://www.tiktok.com/@uploadknowledge/video/7722313943087140127"
+   },
    "networks_note": "TikTok and YouTube Shorts (approved channel UCi8oDinmbnVPe4XwDAzXGIA confirmed connected); no Instagram connected."
   },
   {
