@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "sources_used": [
   "collector"
  ],
@@ -52,30 +52,6 @@
     "map of Indian Ocean trade"
    ],
    "risks": "Avoid 'busiest' superlatives unless sourced; this would be another sea setting (vary after the Armada)."
-  },
-  {
-   "slug": "cacao-money",
-   "topic": "Cacao beans were used as everyday money in the Aztec world, and people counterfeited them",
-   "angle": "A currency you could drink, and forgers who hollowed out beans and filled them with mud",
-   "hook_pattern": "'In <place>, money grew on <thing>... and people still faked it.'",
-   "draft_hook": "In the Aztec world, money grew on trees... and people still found a way to fake it.",
-   "score": 58,
-   "score_breakdown": {
-    "demand": 10,
-    "freshness": 12,
-    "story": 16,
-    "sourceable": 9,
-    "visual_fit": 9,
-    "evergreen": 9,
-    "safe": 5
-   },
-   "evidence": "evergreen, no trend data",
-   "scene_needs": [
-    "Mesoamerican market",
-    "cacao pods and beans",
-    "a forger with mud"
-   ],
-   "risks": "check counterfeiting claims against Sahagun-based scholarship; avoid human sacrifice imagery"
   },
   {
    "slug": "timbuktu-manuscripts",
@@ -147,6 +123,78 @@
     "grooming kit objects"
    ],
    "risks": "Needs museum-sourced finds; weak turn."
+  },
+  {
+   "slug": "great-stink-1858",
+   "topic": "London's Great Stink of 1858 pushed Parliament to fund Bazalgette's sewers",
+   "angle": "Worst day: MPs soaked curtains in lime to work through the smell, and finally voted the money",
+   "hook_pattern": "<powerful people> couldn't <do their job> because of <humble nuisance>",
+   "draft_hook": "In 1858, Britain's Parliament could barely sit... because of a smell.",
+   "score": 57,
+   "score_breakdown": {
+    "demand": 10,
+    "freshness": 10,
+    "story": 17,
+    "sourceable": 10,
+    "visual_fit": 8,
+    "evergreen": 9,
+    "safe": 5
+   },
+   "evidence": "evergreen, no trend data",
+   "scene_needs": [
+    "Thames at low tide",
+    "Westminster interior with curtains",
+    "tunnel works"
+   ],
+   "risks": "Europe again; keep miasma theory framed as what people believed then"
+  },
+  {
+   "slug": "tulip-bulbs-sailor",
+   "topic": "A story about a sailor who ate a tulip bulb thinking it was an onion during tulip mania",
+   "angle": "Myth vs reality: the famous tulip-mania tales come from moralising pamphlets; check what historians (Goldgar) say",
+   "hook_pattern": "Everything you know about <famous bubble> came from <unexpected source>",
+   "draft_hook": "The craziest stories about tulip mania... may never have happened.",
+   "score": 54,
+   "score_breakdown": {
+    "demand": 10,
+    "freshness": 10,
+    "story": 16,
+    "sourceable": 9,
+    "visual_fit": 9,
+    "evergreen": 9,
+    "safe": 5
+   },
+   "evidence": "evergreen, no trend data",
+   "scene_needs": [
+    "Dutch tavern auction",
+    "tulip fields",
+    "printing press pamphlets"
+   ],
+   "risks": "Finance-adjacent; keep it about stories and sources, not investing"
+  },
+  {
+   "slug": "benin-bronzes-casting",
+   "topic": "Lost-wax casting by Benin's guild of brass casters (Igun Eronmwon)",
+   "angle": "One object: how a city guild cast plaques with a technique still used on its street today",
+   "hook_pattern": "This <object> was made by melting away <material>",
+   "draft_hook": "Every Benin bronze began as a sculpture made of wax.",
+   "score": 52,
+   "score_breakdown": {
+    "demand": 8,
+    "freshness": 11,
+    "story": 14,
+    "sourceable": 9,
+    "visual_fit": 8,
+    "evergreen": 9,
+    "safe": 4
+   },
+   "evidence": "evergreen, no trend data",
+   "scene_needs": [
+    "Benin City palace walls",
+    "casting workshop",
+    "plaques"
+   ],
+   "risks": "Avoid the 1897 looting as a violent payoff; restitution debates are contested, keep to craft"
   }
  ],
  "note": "2026-12-21: made inca-chasqui (removed from queue). Added two evergreen ideas outside Europe."

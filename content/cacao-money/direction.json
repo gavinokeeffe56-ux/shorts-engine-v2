@@ -1,0 +1,25 @@
+{
+ "slug": "cacao-money",
+ "idea": "In Aztec-era central Mexico, cacao beans were everyday money (a 1545 Tlaxcala price list: a tamale or a large tomato one bean, a small rabbit 30, a good turkey hen 100); cheats counterfeited them with wax, amaranth dough and avocado pits hidden in real cacao hulls (Florentine Codex); nobles and warriors drank the money as frothy chocolate; the beans outlasted the empire and were still small change in the early 1800s (Humboldt: ~72 beans to the smallest silver coin)",
+ "format": "hidden-reason",
+ "style": {"grade": "sepia", "captions": "chunk", "transition": "whip", "cards": "parchment", "punch": 1.0},
+ "music": "NEW: maize_market - instrumental, curious and lightly mysterious Mesoamerican market groove: clay ocarina and cane flute motif, soft slit-drum and hand drums, seed-pod rattles, a low warm drone, about 96 bpm, playful but not comic, leaves room for a narrator",
+ "narrator": "Harrison",
+ "tone": "mysterious",
+ "era": "early modern",
+ "region": "Americas",
+ "setting": "Central Mexico around 1500-1550: a night workshop lit by a clay oil lamp where a cheat shapes fake beans; a hot lowland cacao grove with pods growing straight from the trunks; a vast open-air market by bright morning light (reed-mat stalls in rows, canoes on a canal, two snow-capped volcanoes on the horizon, crowds in white cotton cloaks); market stalls of tamales, tomatoes, rabbits in baskets, turkeys; a judge's mat with a painted price sheet; a noble's terrace at dusk with a woman grinding on a metate and chocolate poured from jar to jar; a colonial arcade with Spanish silver on a market counter; a modern kitchen table with a chocolate bar for the ending",
+ "reasons": {
+  "idea": "Top idea in the queue (cacao-money, 58) that passes every variety rule. nazca-puquios scores 61 but is ancient/medieval Americas right after inca-chasqui and its dating is disputed; quanzhou-zayton (60) would repeat the medieval-Asia pair from two episodes ago. Evergreen, no trend data: Virlo not connected, vidIQ at 7 credits (floor 10), collector shows only one account's seasonal outliers.",
+  "format": "Hidden reason (explore): used once (mansa-musa, 9 episodes ago); not either of the last two (countdown, unlikely-hero). The story is an oddity (forged beans) explained step by step.",
+  "grade": "Sepia (explore): warm, aged codex tones for a 16th-century market and price list; previous episode was vivid.",
+  "captions": "Chunk: 2-3 words with the prices in gold; the last two were pop and boxed.",
+  "transition": "Whip: brisk market-to-market cuts; last two were cut and zoom. Full look sepia/chunk/whip/parchment is new within the last 7.",
+  "cards": "Parchment: price-list cards (1 TAMALE = 1 BEAN) on aged paper suit a written price list.",
+  "music": "Explore: no Mesoamerican or market track in the library; maize_market is reusable for later Americas stories.",
+  "narrator": "Harrison (default; Sterling was used three episodes ago and comes back within the next one or two).",
+  "tone": "Mysterious: it opens as a small crime story (who forges a bean?) and resolves into a reveal; breaks three wry episodes in a row.",
+  "setting": "Early modern Americas: not among the last 3 era-region pairs (modern Oceania, medieval Asia, modern Americas); 9 of the last 10 episodes are outside Europe. First market-and-food world on the channel.",
+  "learning": "Fewer than 10 episodes have 72-hour stats, so no exploit/explore scoring yet."
+ }
+}

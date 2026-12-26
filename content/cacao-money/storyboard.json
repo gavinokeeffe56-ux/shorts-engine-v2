@@ -1,0 +1,298 @@
+{
+ "id": "cacao-money",
+ "title": "Why people in old Mexico forged cacao beans",
+ "format": "hidden-reason",
+ "style": {
+  "grade": "sepia",
+  "captions": "chunk",
+  "transition": "whip",
+  "cards": "parchment",
+  "punch": 1.0
+ },
+ "voiceover": {
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261226_185251_5c454682-bac2-452f-bd13-e11233c20071.mp3",
+  "voice": "Harrison",
+  "tempo": 1.12,
+  "maxPause": 0.4
+ },
+ "music": {
+  "track": "maize_market",
+  "volume": 0.16,
+  "endVolume": 0.4
+ },
+ "minSeconds": 61.5,
+ "narration": "About five hundred years ago in Mexico, cheats were making fake beans... out of wax. Not gold. Not jewels. Cacao beans, the seeds that chocolate comes from. They shaped fakes from wax, amaranth dough, even avocado pits, then hid them inside real cacao skins. So why forge a bean? Because in the great markets of central Mexico, a cacao bean was money. A price list from fifteen forty-five, just after the conquest, spells it out. One tamale, one bean. A large tomato, one bean. A small rabbit, thirty beans. A good turkey hen, one hundred. Big deals were paid in cotton cloaks, but for everyday shopping, you counted beans. And money that grows on trees has one weakness. Anyone can try to copy it. Then comes the strangest part. Nobles and warriors took their money, ground it up... and drank it, as a frothy, bitter chocolate. And the beans outlasted the empire. Even after Spanish silver arrived, they stayed small change. In Mexico City, people still shopped with beans into the early eighteen hundreds. So the next time you unwrap chocolate... remember, people once forged it.",
+ "captionMap": [
+  {
+   "phrase": "five hundred",
+   "text": "500"
+  },
+  {
+   "phrase": "fifteen forty-five",
+   "text": "1545"
+  },
+  {
+   "phrase": "thirty",
+   "text": "30"
+  },
+  {
+   "phrase": "one hundred",
+   "text": "100"
+  },
+  {
+   "phrase": "eighteen hundreds",
+   "text": "1800s"
+  }
+ ],
+ "keywords": [
+  "fake",
+  "wax.",
+  "Cacao",
+  "chocolate",
+  "avocado",
+  "skins.",
+  "forge",
+  "money.",
+  "1545",
+  "tamale,",
+  "tomato,",
+  "rabbit,",
+  "100.",
+  "cloaks,",
+  "counted",
+  "trees",
+  "copy",
+  "strangest",
+  "drank",
+  "outlasted",
+  "silver",
+  "forged",
+  "beans"
+ ],
+ "shots": [
+  {
+   "scene": "NightForger",
+   "at": "About five hundred",
+   "card": [
+    "~500 YEARS AGO",
+    "CENTRAL MEXICO"
+   ],
+   "note": "night workshop: a cheat in a white cotton cloak hunched over a reed mat lit by a clay oil lamp, rolling a small bean from a lump of wax; a row of finished fake beans; lamp flame flickers, shadows sway; slow push in"
+  },
+  {
+   "scene": "NotGold",
+   "at": "Not gold. Not",
+   "note": "a reed mat: a gold disc and a green jade necklace slide out of frame on 'Not gold' / 'Not jewels', then a single cacao bean drops into a warm spotlight",
+   "beats": {
+    "gold": "gold.",
+    "jewels": "jewels.",
+    "bean": "Cacao"
+   }
+  },
+  {
+   "scene": "CacaoGrove",
+   "at": "the seeds that",
+   "note": "hot green lowland grove: a cacao tree with big ridged pods growing straight from its trunk; one pod cracks open to show pale beans in white pulp; parrots, dappled light",
+   "beats": {
+    "crack": "chocolate"
+   }
+  },
+  {
+   "scene": "FakeKit",
+   "at": "They shaped fakes",
+   "note": "close top-down on the mat: a lump of wax, a ball of amaranth dough and an avocado pit pop in on their words, each pressed into a bean shape",
+   "beats": {
+    "wax": "wax,",
+    "dough": "amaranth",
+    "pit": "avocado"
+   }
+  },
+  {
+   "scene": "SkinHide",
+   "at": "then hid them",
+   "note": "close-up: an empty cacao skin opens like a shell, a fake slides inside, the skin closes; it now looks real"
+  },
+  {
+   "scene": "WhyForge",
+   "at": "So why forge",
+   "note": "the cheat holds a bean up to the lamp, squinting, a big question-mark glow behind"
+  },
+  {
+   "scene": "GreatMarket",
+   "at": "Because in the",
+   "card": [
+    "CACAO",
+    "= MONEY"
+   ],
+   "note": "wide bright morning: a vast open-air market, rows of reed-mat stalls and awnings, crowds in white cloaks, canoes on a canal, two snow-capped volcanoes on the horizon; on 'money' a bean in a buyer's palm glints gold",
+   "beats": {
+    "glint": "money."
+   }
+  },
+  {
+   "scene": "PriceSheet",
+   "at": "A price list",
+   "card": [
+    "1545",
+    "TLAXCALA PRICE LIST"
+   ],
+   "note": "a judge's mat under an awning: a long painted paper sheet unrolls with drawn goods and rows of bean dots"
+  },
+  {
+   "scene": "TamaleStall",
+   "at": "One tamale, one",
+   "card": [
+    "1 TAMALE",
+    "= 1 BEAN"
+   ],
+   "note": "a tamale seller's stall, steam rising from a pot; a buyer's hand passes one bean, gets one tamale",
+   "beats": {
+    "swap": "bean."
+   }
+  },
+  {
+   "scene": "TomatoStall",
+   "at": "A large tomato,",
+   "note": "a heap of red tomatoes; one large tomato rolls forward, one bean clicks down beside it",
+   "beats": {
+    "bean": "bean."
+   }
+  },
+  {
+   "scene": "RabbitStall",
+   "at": "A small rabbit,",
+   "card": [
+    "SMALL RABBIT",
+    "= 30 BEANS"
+   ],
+   "note": "a rabbit in a woven basket twitching its nose; beside it a neat pile of 30 beans counts up"
+  },
+  {
+   "scene": "TurkeyStall",
+   "at": "A good turkey",
+   "card": [
+    "TURKEY HEN",
+    "= 100 BEANS"
+   ],
+   "note": "a plump turkey hen struts on a mat; a big heap of beans pours down beside it on 'hundred'",
+   "beats": {
+    "pour": "hundred."
+   }
+  },
+  {
+   "scene": "CloakDeal",
+   "at": "Big deals were",
+   "note": "two merchants under an awning: a stack of folded white cotton cloaks is handed over for a big jar"
+  },
+  {
+   "scene": "BeanCounting",
+   "at": "but for everyday",
+   "note": "a market woman counts beans into small piles on a mat, finger tapping, a little basket of tomatoes beside her"
+  },
+  {
+   "scene": "MoneyTree",
+   "at": "And money that",
+   "note": "back in the grove, the cacao tree with pods that glint like coins; a breeze sways the leaves"
+  },
+  {
+   "scene": "FakeCaught",
+   "at": "Anyone can try",
+   "note": "a buyer at a stall snaps a bean in two: grey wax inside; the seller's eyes go wide, sweat drop",
+   "beats": {
+    "snap": "copy"
+   }
+  },
+  {
+   "scene": "DuskTerrace",
+   "at": "Then comes the",
+   "note": "a noble's flat-roofed terrace at dusk, warm lamps, volcano silhouette; a seated noble in an embroidered cloak and a warrior in quilted cotton armour"
+  },
+  {
+   "scene": "GrindMoney",
+   "at": "took their money,",
+   "note": "a woman grinds beans on a stone metate, dark paste building up; the noble watches",
+   "beats": {
+    "grind": "ground"
+   }
+  },
+  {
+   "scene": "FrothPour",
+   "at": "and drank it,",
+   "note": "chocolate poured from a raised jar into a lower one, a tall froth rising; the noble lifts a gourd cup and sips",
+   "beats": {
+    "pour": "drank",
+    "sip": "bitter"
+   }
+  },
+  {
+   "scene": "EmpireAfter",
+   "at": "And the beans",
+   "note": "the market again, but now with colonial stone arches behind and a Spanish ship's sails far off on a lake shore; the bean stalls still busy"
+  },
+  {
+   "scene": "SilverCounter",
+   "at": "Even after Spanish",
+   "note": "a market counter: shiny Spanish silver coins clink down next to a pile of cacao beans; a buyer pays with beans for a small item",
+   "beats": {
+    "clink": "silver"
+   }
+  },
+  {
+   "scene": "CityBeans",
+   "at": "In Mexico City,",
+   "card": [
+    "EARLY 1800s",
+    "STILL SMALL CHANGE"
+   ],
+   "note": "a late-colonial Mexico City street stall under stone arches: a buyer counts a few cacao beans onto the counter for a bunch of herbs, a tiny silver coin sits beside the bean pile; slow push"
+  },
+  {
+   "scene": "ChocolateEnd",
+   "at": "So the next",
+   "note": "a modern table: a hand unwraps a chocolate bar, foil glinting; on 'forged' the lamp-lit wax bean from the first shot appears beside it",
+   "beats": {
+    "forged": "forged"
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "id": "whoosh",
+   "at": "Because in the"
+  },
+  {
+   "id": "bazaar",
+   "at": "Because in the",
+   "volume": 0.35
+  },
+  {
+   "id": "coins",
+   "at": "one hundred"
+  },
+  {
+   "id": "impact",
+   "at": "a cacao bean was money"
+  },
+  {
+   "id": "impact",
+   "at": "Anyone can try"
+  },
+  {
+   "id": "whoosh",
+   "at": "Then comes the"
+  },
+  {
+   "id": "coins",
+   "at": "Spanish silver"
+  },
+  {
+   "id": "impact",
+   "at": "people once forged"
+  },
+  {
+   "id": "fire_loop",
+   "at": "About five hundred",
+   "volume": 0.25
+  }
+ ]
+}
