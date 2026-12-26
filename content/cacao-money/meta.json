@@ -20,5 +20,44 @@
   "In fifteen forty-five, a tamale in Mexico cost exactly one bean.",
   "Before banknotes, people in Mexico were forging... chocolate."
  ],
- "est_seconds": 67.6
+ "est_seconds": 67.6,
+ "factcheck": "independent agent: 42 claims (16 narration sentences, 7 cards, 6 caption maps, 7 drawn elements, 6 post items); 34 PASS and 8 FIX in round 1 (1545 list framed as just after the conquest; unconfirmed Humboldt '72 beans = smallest silver coin' line replaced with a sourced Mexico City small-change line; card, caption map and scale drawing to match; 'About' restored in both titles; first comment 'bad beans' -> 'two prices'); all 7 changed items PASS in round 2. Sources include the Florentine Codex Book 10 (via Gutiérrez, Carrasco/Mexicolore), Beyond the Codices Doc. 34 (via Wired Humanities, Mexicolore), Coe & Coe (via NYRB), Revista Iztapalapa, Richard & Giráldez, the Cambridge chapter on colonial cacao small change. See factcheck.md.",
+ "credits": {
+  "higgsfield": 14.2,
+  "vidiq": 0,
+  "virlo": 0
+ },
+ "credits_note": "voiceover + music (maize_market); no new sound effects to stay under the 15-credit cap",
+ "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-51995804501/cacao-money-v2.mp4",
+ "render_run": 51995804501,
+ "duration": 67.2,
+ "qa": {
+  "pass": true,
+  "fails": [],
+  "notes": [
+   "duration 67.20s",
+   "loudness -14.0 LUFS",
+   "true peak -1.5 dBTP",
+   "black stretches: none",
+   "frozen picture at: none",
+   "caption words starting inside pauses: none"
+  ],
+  "contact_sheet": "checked by eye: pass",
+  "v1": "render 51994158114 (tempo 1.12) passed QA but ran 72.0 s, over the 68 s target, and chunked captions merged '100' into the next sentence; v2 at tempo 1.18, maxPause 0.3, with periods kept on mapped captions"
+ },
+ "posts": [
+  {
+   "network": "tiktok",
+   "metricool_id": 487193066,
+   "scheduled": "2026-12-27T18:00:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6581192770741583174"
+  },
+  {
+   "network": "youtube",
+   "metricool_id": 487193066,
+   "scheduled": "2026-12-27T18:00:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6581192770741583174"
+  }
+ ],
+ "networks_note": "TikTok and YouTube Shorts (approved channel UCi8oDinmbnVPe4XwDAzXGIA confirmed connected); no Instagram connected."
 }

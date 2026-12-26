@@ -392,7 +392,7 @@
   {
    "slug": "cacao-money",
    "date": "2026-12-26",
-   "status": "planned",
+   "status": "scheduled",
    "title": "Why people in old Mexico forged cacao beans",
    "format": "hidden-reason",
    "style": {
@@ -408,7 +408,16 @@
    "era": "early modern",
    "region": "Americas",
    "setting": "Central Mexico around 1500-1550: a night workshop lit by a clay oil lamp where a cheat shapes fake beans; a hot lowland cacao grove with pods growing straight from the trunks; a vast open-air market by bright morning light (reed-mat stalls in rows, canoes on a canal, two snow-capped volcanoes on the horizon, crowds in white cotton cloaks); market stalls of tamales, tomatoes, rabbits in baskets, turkeys; a judge's mat with a painted price sheet; a noble's terrace at dusk with a woman grinding on a metate and chocolate poured from jar to jar; a colonial arcade with Spanish silver on a market counter; a modern kitchen table with a chocolate bar for the ending",
-   "stats_72h": null
+   "stats_72h": null,
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-51995804501/cacao-money-v2.mp4",
+   "metricool_post_id": 487193066,
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6581192770741583174",
+   "scheduled": "2026-12-27T18:00:00-08:00",
+   "networks": [
+    "tiktok",
+    "youtube"
+   ],
+   "duration": 67.2
   }
  ]
 }
