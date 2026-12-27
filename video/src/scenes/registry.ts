@@ -25,8 +25,10 @@ import * as EmuWarA from "./great-emu-war/ScenesA";
 import * as EmuWarB from "./great-emu-war/ScenesB";
 import * as CacaoA from "./cacao-money/ScenesA";
 import * as CacaoB from "./cacao-money/ScenesB";
+import * as StinkA from "./great-stink/ScenesA";
+import * as StinkB from "./great-stink/ScenesB";
 
-const modules: Record<string, unknown>[] = [ArmadaA, ArmadaB, MansaMusaA, MansaMusaB, RosettaA, RosettaB, HachikoA, HachikoB, MoaiA, MoaiB, IncaA, IncaB, XmasCardA, XmasCardB, EarthriseA, EarthriseB, MingGiraffeA, MingGiraffeB, EmuWarA, EmuWarB, CacaoA, CacaoB];
+const modules: Record<string, unknown>[] = [ArmadaA, ArmadaB, MansaMusaA, MansaMusaB, RosettaA, RosettaB, HachikoA, HachikoB, MoaiA, MoaiB, IncaA, IncaB, XmasCardA, XmasCardB, EarthriseA, EarthriseB, MingGiraffeA, MingGiraffeB, EmuWarA, EmuWarB, CacaoA, CacaoB, StinkA, StinkB];
 
 export const SCENES: Record<string, React.FC<SceneProps>> = Object.assign(
   {},

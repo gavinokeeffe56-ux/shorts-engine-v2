@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "sources_used": [
   "collector"
  ],
- "sources_note": "Virlo is not connected and the vidIQ balance was 7 credits (rule: use only at 10+; renews Jan 1), so the only data source was the free collector (one TikTok account, historyhit), which showed the same seasonal outliers as Dec 24. No idea meets the two-signal bar; ideas marked evergreen have no trend data. 2026-12-25: great-emu-war made (removed).",
+ "sources_note": "Virlo is not connected and the vidIQ balance was 7 credits (rule: use only at 10+; renews Jan 1), so the only data source was the free collector (one TikTok account, historyhit): the same seasonal outliers plus a one-account Victorian-Britain hint (3.55x). great-stink-1858 was made on Dec 27 and removed from the queue.",
  "ideas": [
   {
    "slug": "nazca-puquios",
@@ -123,30 +123,6 @@
     "grooming kit objects"
    ],
    "risks": "Needs museum-sourced finds; weak turn."
-  },
-  {
-   "slug": "great-stink-1858",
-   "topic": "London's Great Stink of 1858 pushed Parliament to fund Bazalgette's sewers",
-   "angle": "Worst day: MPs soaked curtains in lime to work through the smell, and finally voted the money",
-   "hook_pattern": "<powerful people> couldn't <do their job> because of <humble nuisance>",
-   "draft_hook": "In 1858, Britain's Parliament could barely sit... because of a smell.",
-   "score": 57,
-   "score_breakdown": {
-    "demand": 10,
-    "freshness": 10,
-    "story": 17,
-    "sourceable": 10,
-    "visual_fit": 8,
-    "evergreen": 9,
-    "safe": 5
-   },
-   "evidence": "evergreen, no trend data",
-   "scene_needs": [
-    "Thames at low tide",
-    "Westminster interior with curtains",
-    "tunnel works"
-   ],
-   "risks": "Europe again; keep miasma theory framed as what people believed then"
   },
   {
    "slug": "tulip-bulbs-sailor",

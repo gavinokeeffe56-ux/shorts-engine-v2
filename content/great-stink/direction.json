@@ -1,0 +1,31 @@
+{
+ "slug": "great-stink",
+ "idea": "In the hot summer of 1858 the sewage-filled Thames stank so badly (the Great Stink) that Parliament, on the riverbank, soaked its curtains in chloride of lime and then rushed a sewer bill into law in 18 days. Experts believed cholera spread through bad air (miasma), so the smell itself seemed deadly; John Snow had shown it spread through dirty water and died that June, largely ignored. Bazalgette's 80+ miles of intercepting sewers, built to carry the stink away, also kept sewage out of drinking water; London's last cholera epidemic (1866) struck an East London area not yet connected. The right cure for the wrong reason.",
+ "format": "paradox",
+ "style": {
+  "grade": "dusk",
+  "captions": "boxed",
+  "transition": "cut",
+  "cards": "stamp",
+  "punch": 1.1
+ },
+ "music": "NEW: thames_stink - instrumental Victorian chamber piece, wry and slightly queasy at first (pizzicato strings, bassoon, a wobbly clarinet), building into a confident brass-and-strings engineering march, then a warm resolve; about 100 bpm, leaves room for a narrator",
+ "narrator": "Sterling",
+ "tone": "wry",
+ "era": "modern",
+ "region": "Europe",
+ "setting": "Victorian London, summer 1858: a blazing white sun and heat haze over a low, brown Thames with exposed mudbanks and green stink wisps; a riverside with warehouses and a crowded bridge of people holding handkerchiefs to their noses; the Gothic Palace of Westminster on the river (clock tower still in scaffolding); a committee room with tall windows and curtains being dunked in buckets; a doctor's study with a map and a street water pump; a busy chamber emptying in panic; a brick tunnel construction site with navvies and a huge egg-shaped brick sewer; a parchment map of London's new sewer lines; an East London street in 1866; a modern sewer worker with a headlamp in the same brick tunnel; a clean river at dusk for the ending",
+ "reasons": {
+  "idea": "Not in the queue's top slot (nazca-puquios 61 would put Peru a week after inca-chasqui and its dating is disputed; quanzhou-zayton 60 repeats the medieval-Asia pair from three episodes ago; timbuktu-manuscripts 58 leans on a 2012 armed-conflict story). great-stink (57) passes every variety rule and gets a weak extra hint today: historyhit's 'Victorian Britain's most difficult jobs' clip at 3.55x its median (one account, not a trend). Evergreen, no trend data: Virlo not connected, vidIQ at 7 credits (floor 10).",
+  "format": "Paradox (exploit-lean): a big cause (fighting a smell) produced an unexpected win (cholera beaten); not either of the last two formats (hidden-reason, countdown); last used 4 episodes ago.",
+  "grade": "Dusk (explore, used once): magenta-orange heat haze for a sweltering summer and the late-day ending; previous episode was sepia.",
+  "captions": "Boxed: busy, bright riverside and crowd scenes need a dark caption plate; the last two were chunk and pop.",
+  "transition": "Cut: hard cuts with a flash suit the rising panic; the last two were whip and cut, and no rule limits transitions beyond the full look. Full look dusk/boxed/cut/stamp is new within the last 7.",
+  "cards": "Stamp: official verdicts and dates (18 DAYS, 1866) read as red stamps on a Parliamentary bill.",
+  "music": "Explore: victorian_card is a gentle Christmas track; a wry-to-triumphant engineering piece fits this tone and is reusable for later 19th-century industry stories.",
+  "narrator": "Sterling: Harrison has voiced the last three episodes; Sterling's deep, measured voice suits a Victorian civic story and keeps the 3-4 episode alternation.",
+  "tone": "Wry: MPs with handkerchiefs and a fix that worked for the wrong reason; breaks the mysterious tone of the last episode.",
+  "setting": "Modern Europe: not among the last 3 era-region pairs (early modern Americas, modern Oceania, medieval Asia); 6 of the last 7 episodes are outside Europe. Summer daylight London is new (the Christmas-card episode was snowy night London 1843).",
+  "learning": "Fewer than 10 episodes have 72-hour stats, so no exploit/explore scoring yet."
+ }
+}
