@@ -1,0 +1,316 @@
+{
+ "id": "tulip-mania",
+ "title": "The Dutch tulip crash you know is mostly a story",
+ "format": "myth-reality",
+ "style": {
+  "grade": "classic",
+  "captions": "pop",
+  "transition": "whip",
+  "cards": "stamp",
+  "punch": 1.0
+ },
+ "voiceover": {
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261228_185422_f4f07da3-a032-4588-9b61-e92c62478943.mp3",
+  "voice": "Harrison",
+  "tempo": 1.16,
+  "maxPause": 0.35
+ },
+ "music": {
+  "track": "tulip_baroque",
+  "volume": 0.16,
+  "endVolume": 0.4
+ },
+ "minSeconds": 61.5,
+ "narration": "Everything you've heard about the Dutch tulip crash... is mostly a story. Here's the version you know. In sixteen thirty-seven, tulip fever gripped Holland. Even chimney sweeps bought bulbs. A sailor ate one, thinking it was an onion, and was jailed for months. Then prices crashed, and merchants were reduced to beggars. But historian Anne Goldgar dug through the Dutch records: notaries, courts, wills. Some of it was real. Rare bulbs really did sell for the price of a house. And in early sixteen thirty-seven, prices really did collapse. But the buyers weren't chimney sweeps. They were mostly merchants and master craftsmen. Many deals were just promises to pay later, made in taverns. When prices fell, buyers simply refused to pay, and the courts wouldn't enforce the deals. Goldgar found almost nobody ruined by tulips. The Dutch economy kept growing. So where did the ruin come from? Pamphlets and songs from sixteen thirty-seven, mocking tulip greed. Two centuries later, a Scottish journalist, Charles Mackay, retold them as fact in a famous book about the madness of crowds. History's favourite story about people believing anything... is one we all believed.",
+ "captionMap": [
+  {
+   "phrase": "sixteen thirty-seven,",
+   "text": "1637,"
+  },
+  {
+   "phrase": "sixteen thirty-seven,",
+   "text": "1637,"
+  },
+  {
+   "phrase": "sixteen thirty-seven,",
+   "text": "1637,"
+  }
+ ],
+ "keywords": [
+  "Everything",
+  "story.",
+  "1637,",
+  "chimney",
+  "sailor",
+  "onion,",
+  "jailed",
+  "crashed,",
+  "beggars.",
+  "Goldgar",
+  "real.",
+  "house.",
+  "collapse.",
+  "merchants",
+  "promises",
+  "refused",
+  "courts",
+  "nobody",
+  "growing.",
+  "Pamphlets",
+  "Mackay,",
+  "crowds.",
+  "believed."
+ ],
+ "shots": [
+  {
+   "scene": "TulipOpen",
+   "at": "Everything you've heard",
+   "note": "a single red-and-white striped tulip in a blue-and-white Delft jar on a dark table, lit by a window; slow push; on 'crash' its petals droop",
+   "card": [
+    "TULIP MANIA",
+    "THE LEGEND"
+   ],
+   "beats": {
+    "droop": "crash..."
+   }
+  },
+  {
+   "scene": "LegendBook",
+   "at": "is mostly a",
+   "note": "a big old leather book with a tulip on the cover slams open; on 'story' a red MYTH? stamp lands on the page",
+   "beats": {
+    "stamp": "story."
+   }
+  },
+  {
+   "scene": "LegendFrame",
+   "at": "Here's the version",
+   "note": "an ornate gold picture frame flies in and fills the screen: inside, a painted stage curtain parts on a Dutch street; everything inside the frame is the legend"
+  },
+  {
+   "scene": "HaarlemFever",
+   "at": "In sixteen thirty-seven,",
+   "note": "(inside the gold frame) a winter Dutch street of stepped-gable brick houses along a frozen canal; excited townspeople in ruffs and hats rush past waving tulips; a price sign above a shop flips higher and higher",
+   "card": [
+    "1637",
+    "HOLLAND"
+   ]
+  },
+  {
+   "scene": "SweepBulb",
+   "at": "Even chimney sweeps",
+   "note": "(inside the frame) a soot-covered chimney sweep on a snowy rooftop with his brush, proudly holding up a tulip bulb; smoke curls from the chimney"
+  },
+  {
+   "scene": "SailorOnion",
+   "at": "A sailor ate",
+   "note": "(inside the frame) a winter quay by a moored ship: a sailor in a striped shirt and cap sits on a coil of rope with a herring and bites a tulip bulb like an onion; the merchant in black runs up behind him, horrified",
+   "beats": {
+    "bite": "onion,"
+   }
+  },
+  {
+   "scene": "SailorJail",
+   "at": "and was jailed",
+   "note": "(inside the frame) the sailor behind iron bars, chin in hands; chalk tally marks fill the wall; a small barred window shows snow then rain",
+   "beats": {
+    "bars": "jailed"
+   }
+  },
+  {
+   "scene": "PriceCrash",
+   "at": "Then prices crashed,",
+   "note": "(inside the frame) a red price line drawn on parchment climbs steeply then plunges off the bottom; a tulip on top of the line falls",
+   "beats": {
+    "plunge": "crashed,"
+   }
+  },
+  {
+   "scene": "MerchantBeggar",
+   "at": "and merchants were",
+   "note": "(inside the frame) a once-rich merchant in a torn black coat and drooping ruff sits in the snow with a begging bowl beside his locked house"
+  },
+  {
+   "scene": "FrameShatter",
+   "at": "But historian Anne",
+   "note": "the gold frame swings away into a modern archive reading room: a woman historian with glasses at a table under a green lamp, stacks of old bound records",
+   "card": [
+    "ANNE GOLDGAR",
+    "HISTORIAN"
+   ]
+  },
+  {
+   "scene": "RecordStack",
+   "at": "notaries, courts, wills.",
+   "note": "three old documents slide onto the desk one by one on each word, each with a wax seal: a notary's deed, a court roll, a will",
+   "beats": {
+    "one": "notaries,",
+    "two": "courts,",
+    "three": "wills."
+   }
+  },
+  {
+   "scene": "BulbHouse",
+   "at": "Some of it",
+   "note": "a balance scale on the archive desk: a single striped tulip bulb on one pan, a small Dutch gabled house on the other; the pans settle level",
+   "card": [
+    "REAL",
+    "A BULB FOR A HOUSE"
+   ],
+   "beats": {
+    "level": "house."
+   }
+  },
+  {
+   "scene": "EmptyAuction",
+   "at": "And in early",
+   "note": "a candlelit Dutch tavern auction room: the auctioneer raises his hammer and calls, but the benches of bidders sit with arms folded; nobody bids; a candle gutters (an unnamed Haarlem-style tavern sale; not labelled Alkmaar)",
+   "card": [
+    "FEB 1637",
+    "PRICES COLLAPSE"
+   ]
+  },
+  {
+   "scene": "SweepCrossOut",
+   "at": "But the buyers",
+   "note": "the chimney sweep from the legend appears as a sepia sketch on a page; a red X slashes across him",
+   "card": [
+    "MYTH",
+    "NOT CHIMNEY SWEEPS"
+   ],
+   "beats": {
+    "cross": "sweeps."
+   }
+  },
+  {
+   "scene": "MerchantsGuild",
+   "at": "They were mostly",
+   "note": "a warm interior: a row of well-dressed merchants in black, most with white ruffs and one with a flat falling collar, and a master craftsman in a leather apron, each holding a slip of paper; confident nods"
+  },
+  {
+   "scene": "TavernDeal",
+   "at": "Many deals were",
+   "note": "a smoky tavern back room by firelight: two men shake hands across a table with tankards; prices chalked on a slate behind them; the tulips themselves are nowhere, only paper slips",
+   "beats": {
+    "shake": "promises"
+   }
+  },
+  {
+   "scene": "RefusePay",
+   "at": "When prices fell,",
+   "note": "a seller holds out a paper bill; the buyer folds his arms and turns away; behind them the heavy doors of a court building swing shut",
+   "beats": {
+    "turn": "refused",
+    "doors": "enforce"
+   }
+  },
+  {
+   "scene": "BankruptLedger",
+   "at": "Goldgar found almost",
+   "note": "an archive ledger labelled BANKRUPTCIES flips through nearly blank pages; the historian raises an eyebrow",
+   "card": [
+    "BANKRUPTED BY TULIPS?",
+    "ALMOST NOBODY"
+   ]
+  },
+  {
+   "scene": "BusyHarbour",
+   "at": "The Dutch economy",
+   "note": "a busy Amsterdam harbour in bright daylight: tall ships unloading barrels and bales, cranes swinging, flags snapping"
+  },
+  {
+   "scene": "EmptyFrame",
+   "at": "So where did",
+   "note": "the empty gold frame hangs alone on a dark wall; a spotlight on it"
+  },
+  {
+   "scene": "PamphletPress",
+   "at": "Pamphlets and songs",
+   "note": "a 1600s printing press: a printer pulls the lever and lifts a sheet with a tulip woodcut and a jester's cap; a street singer waves a printed song sheet",
+   "card": [
+    "1637",
+    "PAMPHLETS & SONGS"
+   ],
+   "beats": {
+    "pull": "Pamphlets"
+   }
+  },
+  {
+   "scene": "MackayDesk",
+   "at": "Two centuries later,",
+   "note": "an 1841 writer's study by lamplight: a young man (late twenties) in a dark frock coat and cravat writes with a quill; a printed book thumps onto the desk; the gold frame's legend pages fly into it",
+   "card": [
+    "1841",
+    "CHARLES MACKAY"
+   ],
+   "beats": {
+    "book": "famous"
+   }
+  },
+  {
+   "scene": "TulipFieldEnd",
+   "at": "History's favourite story",
+   "note": "a modern tulip field in red and white stripes at golden hour with a windmill; people walk the path; the gold frame drops in around the scene and settles",
+   "beats": {
+    "frame": "believed."
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "id": "impact",
+   "at": "a story."
+  },
+  {
+   "id": "whoosh",
+   "at": "Here's the version"
+  },
+  {
+   "id": "wind",
+   "at": "thirty-seven, tulip fever",
+   "volume": 0.3
+  },
+  {
+   "id": "impact",
+   "at": "and was jailed"
+  },
+  {
+   "id": "impact",
+   "at": "Then prices crashed,"
+  },
+  {
+   "id": "whoosh",
+   "at": "But historian Anne"
+  },
+  {
+   "id": "coins",
+   "at": "Rare bulbs really",
+   "volume": 0.4
+  },
+  {
+   "id": "impact",
+   "at": "But the buyers"
+  },
+  {
+   "id": "fire_loop",
+   "at": "Many deals were",
+   "volume": 0.3
+  },
+  {
+   "id": "impact",
+   "at": "courts wouldn't enforce"
+  },
+  {
+   "id": "whoosh",
+   "at": "So where did"
+  },
+  {
+   "id": "whoosh",
+   "at": "Two centuries later,"
+  },
+  {
+   "id": "impact",
+   "at": "is one we"
+  }
+ ]
+}

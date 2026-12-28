@@ -17,7 +17,7 @@ export type Expression =
   | "laugh"
   | "thinking";
 
-export type Hat = "none" | "morion" | "tudorCap" | "tricorn" | "crown" | "captain" | "plumed" | "sailorCap" | "turban" | "kufi" | "fedora" | "schoolCap" | "chaskiFeathers" | "mascapaicha" | "chullo" | "topHat" | "bonnet" | "wusha" | "yishan" | "slouch";
+export type Hat = "none" | "morion" | "tudorCap" | "tricorn" | "crown" | "captain" | "plumed" | "sailorCap" | "turban" | "kufi" | "fedora" | "schoolCap" | "chaskiFeathers" | "mascapaicha" | "chullo" | "topHat" | "bonnet" | "wusha" | "yishan" | "slouch" | "capotain";
 export type Holding = "none" | "torch" | "axe" | "spyglass" | "barrel" | "hourglass" | "staff" | "quill" | "coin" | "briefcase" | "umbrella" | "newspaper" | "camera" | "flowers" | "shell" | "khipu" | "basket" | "scroll" | "brush" | "tablet";
 export type Beard = "none" | "pointed" | "full" | "mustache";
 
@@ -50,6 +50,9 @@ export type Outfit = {
   feet?: string; // shoe colour (default ink)
   robe?: boolean; // long ankle-length robe (Ming court) with a contrasting hem
   badge?: string; // square rank badge on the chest (Ming officials)
+  collar?: boolean; // flat white falling collar (1630s Dutch)
+  glasses?: boolean; // round spectacles
+  longHair?: string; // colour of shoulder-length hair falling behind the head
 };
 
 export type CharacterProps = {
@@ -270,6 +273,15 @@ const HatShape: React.FC<{hat: Hat; color: string}> = ({hat, color}) => {
           <ellipse cx={0} cy={-58} rx={92} ry={16} fill={color} {...s} />
           <path d="M -54 -62 Q -58 -120 -20 -122 Q 0 -110 20 -122 Q 58 -120 54 -62 Z" fill={color} {...s} />
           <rect x={-54} y={-78} width={108} height={14} fill="#1A1A1A" stroke={INK} strokeWidth={3} />
+        </g>
+      );
+    case "capotain": // 1630s Dutch tall felt hat: tapered crown, wide flat brim
+      return (
+        <g>
+          <ellipse cx={0} cy={-58} rx={100} ry={17} fill={color} {...s} />
+          <path d="M -54 -62 L -46 -150 Q 0 -160 46 -150 L 54 -62 Z" fill={color} {...s} />
+          <path d="M -52 -76 L 52 -76" stroke="#3A2A1A" strokeWidth={10} />
+          <path d="M -30 -138 L -34 -92" stroke="#FFFFFF" strokeWidth={5} opacity={0.15} strokeLinecap="round" />
         </g>
       );
     case "slouch": // Australian army slouch hat: wide brim, one side turned up with a badge, puggaree band
@@ -572,6 +584,9 @@ export const Character: React.FC<CharacterProps> = ({
     feet: INK,
     robe: false,
     badge: "",
+    collar: false,
+    glasses: false,
+    longHair: "",
     ...outfit,
   };
 
@@ -637,6 +652,12 @@ export const Character: React.FC<CharacterProps> = ({
         )}
         {/* head */}
         <g transform={`translate(0 -350) rotate(${p.headTilt})`}>
+          {o.longHair && (
+            <path d="M -70 -20 Q -84 70 -60 96 L 60 96 Q 84 70 70 -20 Z" fill={o.longHair} stroke={INK} strokeWidth={LINE - 2} strokeLinejoin="round" />
+          )}
+          {o.collar && (
+            <path d="M -66 62 Q -70 96 -20 100 L 0 84 L 20 100 Q 70 96 66 62 Q 0 80 -66 62 Z" fill={palette.white} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+          )}
           {o.ruff && (
             <ellipse cx={0} cy={72} rx={62} ry={18} fill={palette.white} stroke={INK} strokeWidth={5} strokeDasharray="10 4" />
           )}
@@ -659,6 +680,13 @@ export const Character: React.FC<CharacterProps> = ({
             <path d="M -26 16 Q -12 8 0 14 Q 12 8 26 16 Q 12 22 0 18 Q -12 22 -26 16 Z" fill="#3A2A1E" stroke={INK} strokeWidth={3} />
           )}
           <Mouth expression={expression} talk={talk} />
+          {o.glasses && (
+            <g fill="none" stroke={INK} strokeWidth={4}>
+              <circle cx={-24} cy={-8} r={17} />
+              <circle cx={24} cy={-8} r={17} />
+              <path d="M -7 -10 Q 0 -16 7 -10" />
+            </g>
+          )}
           {o.earDiscs &&
             [-70, 70].map((ex) => (
               <g key={ex}>

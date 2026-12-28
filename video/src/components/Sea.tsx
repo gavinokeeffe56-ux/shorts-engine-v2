@@ -290,7 +290,8 @@ export const Galleon: React.FC<{
   tilt?: number; // extra list in degrees (storms, wrecks)
   broken?: boolean; // mainmast snapped
   rough?: number; // 1 = calm, >1 bigger roll and heave
-}> = ({x, y, scale = 1, frame, seed = 0, spanish = true, dim = 0.35, burning = 0, flag, billow = 0.4, tilt = 0, broken = false, rough = 1}) => {
+  plain?: boolean; // no national emblem on the sails (merchant ships)
+}> = ({x, y, scale = 1, frame, seed = 0, spanish = true, dim = 0.35, burning = 0, flag, billow = 0.4, tilt = 0, broken = false, rough = 1, plain = false}) => {
   const roll = Math.sin(frame / 22 + seed) * 2.2 * rough + tilt;
   const heave = Math.sin(frame / 17 + seed * 2) * 5 * rough;
   const dark = dim > 0.7;
@@ -344,13 +345,13 @@ export const Galleon: React.FC<{
             />
             {/* fold shading */}
             <path d={`M ${mx + w * 0.18} ${top + 8} Q ${mx + w * 0.24 + b * 0.6} ${top + h / 2} ${mx + w * 0.18} ${top + h - 4}`} stroke="#000" strokeOpacity={0.14} strokeWidth={10} fill="none" />
-            {spanish && h > 85 && (
+            {spanish && !plain && h > 85 && (
               <g stroke={palette.crimson} strokeWidth={9} strokeLinecap="round" opacity={dark ? 0.4 : 0.9}>
                 <line x1={mx - w * 0.28} y1={top + h * 0.2} x2={mx + w * 0.28 + b * 0.3} y2={top + h * 0.8} />
                 <line x1={mx + w * 0.28 + b * 0.3} y1={top + h * 0.2} x2={mx - w * 0.28} y2={top + h * 0.8} />
               </g>
             )}
-            {!spanish && h > 85 && (
+            {!spanish && !plain && h > 85 && (
               <g stroke="#C8102E" strokeWidth={9} opacity={dark ? 0.4 : 0.85}>
                 <line x1={mx + b * 0.3} y1={top + h * 0.12} x2={mx + b * 0.3} y2={top + h * 0.9} />
                 <line x1={mx - w * 0.36} y1={top + h * 0.5} x2={mx + w * 0.36 + b * 0.3} y2={top + h * 0.5} />
