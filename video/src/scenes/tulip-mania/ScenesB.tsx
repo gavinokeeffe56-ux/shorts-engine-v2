@@ -402,7 +402,7 @@ export const MackayDesk: React.FC<SceneProps> = ({dur, beats}) => {
           {new Array(6).fill(0).map((_, i) => {
             const t = Math.min(1, Math.max(0, fly * 1.4 - i * 0.08));
             const sx = 120 + i * 160;
-            const sy = 300 + (i % 2) * 140;
+            const sy = 520 + (i % 2) * 140;
             return (
               <g key={i} transform={`translate(${lerp(t, 0, 1, sx, 640)} ${lerp(t, 0, 1, sy, 1060)}) rotate(${(1 - t) * (i * 40 - 100)}) scale(${1 - t * 0.6})`} opacity={1 - t * 0.9}>
                 <rect x={-60} y={-80} width={120} height={160} fill={DT.paper} stroke={DT.gilt} strokeWidth={8} />

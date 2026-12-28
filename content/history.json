@@ -456,6 +456,27 @@
     "youtube"
    ],
    "duration": 62.6
+  },
+  {
+   "slug": "tulip-mania",
+   "date": "2026-12-28",
+   "status": "planned",
+   "title": "The Dutch tulip crash you know is mostly a story",
+   "format": "myth-reality",
+   "style": {
+    "grade": "classic",
+    "captions": "pop",
+    "transition": "whip",
+    "cards": "stamp",
+    "punch": 1.0
+   },
+   "music": "tulip_baroque (new)",
+   "narrator": "Harrison",
+   "tone": "wry",
+   "era": "early modern",
+   "region": "Europe",
+   "setting": "Dutch Republic, winter 1636-37: Haarlem's stepped-gable brick houses along a frozen canal with skaters under a pale grey-blue sky; a warm smoky tavern back room by candle and fire light where merchants in black with white ruff collars shake hands over chalked prices; a merchant's counting house with a bulb on a table and a sailor with a herring; flower-painting-style tulips (striped red-and-white) in a spring field with a windmill; a notary's office piled with ledgers and wax seals; a printing press turning out pamphlets; an 1841 London writer's desk with a quill and a printed book; a busy Amsterdam harbour of tall ships for the economy beat; a modern tulip field at golden hour for the ending",
+   "stats_72h": null
   }
  ]
 }

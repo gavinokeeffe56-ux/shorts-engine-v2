@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "sources_used": [
   "collector"
  ],
@@ -123,30 +123,6 @@
     "grooming kit objects"
    ],
    "risks": "Needs museum-sourced finds; weak turn."
-  },
-  {
-   "slug": "tulip-bulbs-sailor",
-   "topic": "A story about a sailor who ate a tulip bulb thinking it was an onion during tulip mania",
-   "angle": "Myth vs reality: the famous tulip-mania tales come from moralising pamphlets; check what historians (Goldgar) say",
-   "hook_pattern": "Everything you know about <famous bubble> came from <unexpected source>",
-   "draft_hook": "The craziest stories about tulip mania... may never have happened.",
-   "score": 54,
-   "score_breakdown": {
-    "demand": 10,
-    "freshness": 10,
-    "story": 16,
-    "sourceable": 9,
-    "visual_fit": 9,
-    "evergreen": 9,
-    "safe": 5
-   },
-   "evidence": "evergreen, no trend data",
-   "scene_needs": [
-    "Dutch tavern auction",
-    "tulip fields",
-    "printing press pamphlets"
-   ],
-   "risks": "Finance-adjacent; keep it about stories and sources, not investing"
   },
   {
    "slug": "benin-bronzes-casting",

@@ -12,8 +12,8 @@
  "voiceover": {
   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261228_185422_f4f07da3-a032-4588-9b61-e92c62478943.mp3",
   "voice": "Harrison",
-  "tempo": 1.16,
-  "maxPause": 0.35
+  "tempo": 1.2,
+  "maxPause": 0.3
  },
  "music": {
   "track": "tulip_baroque",
