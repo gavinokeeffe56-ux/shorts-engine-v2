@@ -506,7 +506,7 @@
   {
    "slug": "nazca-puquios",
    "date": "2026-12-29",
-   "status": "planned",
+   "status": "scheduled",
    "title": "The Nazca desert's giant spirals aren't art",
    "format": "hidden-reason",
    "style": {
@@ -522,7 +522,16 @@
    "era": "ancient",
    "region": "Americas",
    "setting": "Nazca desert, southern Peru: a blazing white noon sun over pale ochre desert and bare brown hills; a hummingbird geoglyph seen from above for the opening; a line of stone-lined spiral funnels stepping across a green valley edge; dry cracked riverbeds with heat shimmer; a cutaway cross-section of the ground (sand layers, a blue aquifer band, a low stone-lined tunnel); Nazca farmers in woven tunics with painted pottery; cotton and maize fields fed by a small reservoir; a dust-devil wind sweeping into a spiral; a 1990s archaeologist with a clipboard and measuring tape; a modern farmer in a straw hat opening a canal gate at golden hour",
-   "stats_72h": null
+   "stats_72h": null,
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-52592409227/nazca-puquios-v2.mp4",
+   "metricool_post_id": 492714978,
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-7314464826298318594",
+   "scheduled": "2026-12-30T18:00:00-08:00",
+   "networks": [
+    "tiktok",
+    "youtube"
+   ],
+   "duration": 64.0
   }
  ]
 }

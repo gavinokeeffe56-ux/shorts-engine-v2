@@ -22,5 +22,44 @@
  ],
  "hook_scores": "10 hooks scored on specificity, curiosity gap, stakes, 2-second clarity and opening picture (max 25): 'same desert as the Nazca Lines... aren't art' 22; 'full of giant stone spirals... still doing their job' 20; 'pictures for the sky, best work points down' 19 (claims the Lines' purpose: dropped); 'driest place on Earth, farmers grew cotton' 18; 'holes in the desert 1,500 years old still pump water' 18 (wind pump is one team's idea: dropped); 'Why does the Nazca desert have spiral holes?' 17; 'Forget the Nazca Lines' 16; 'ancient plumbing still working' 16; 'tunnels too low to stand in' 14; 'what a satellite found in Peru' 14.",
  "word_count": 190,
- "est_seconds": 66
+ "est_seconds": 66,
+ "factcheck": "independent agent, 3 rounds: round 1 about 45 items (narration, 8 cards, 4 caption maps, 24 drawn shots, 5 post items), main FIX: the spiral walls at Cantalloc were added in a 1987 refurbishment for tourists (Schreiber & Lancho Rojas 1995 p.239; Proulx), so every line, card and shot presenting spirals as ancient design was changed to funnels and the 1987 walls became the twist; also 'no river water' -> 'no surface water', 'they still run' -> 'many still run', card NO RIVER WATER -> DRY RIVERBEDS, first comment spirals -> funnels. Round 2: all PASS except 'walk down' -> 'walk down more easily'. Round 3: all changed lines PASS. See factcheck.md.",
+ "credits": {
+  "higgsfield": 16.25,
+  "vidiq": 0,
+  "virlo": 0
+ },
+ "credits_note": "voiceover 3.45 + music nazca_wells 10.9 + water_trickle sfx 1.9 (Mirelo SFX 2.0). 1.25 over the 15-credit cap: costs were not estimated before submitting; estimate first next time.",
+ "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-52592409227/nazca-puquios-v2.mp4",
+ "render_run": 52592409227,
+ "duration": 64.0,
+ "qa": {
+  "pass": true,
+  "fails": [],
+  "notes": [
+   "duration 64.00s",
+   "loudness -14.0 LUFS",
+   "true peak -1.5 dBTP",
+   "black stretches: none",
+   "frozen picture at: none",
+   "caption words starting inside pauses: none"
+  ],
+  "contact_sheet": "checked by eye: pass",
+  "v1": "render 52591234191 (tempo 1.22) passed QA at 61.6 s, too close to the 61 s line; v2 at tempo 1.14"
+ },
+ "posts": [
+  {
+   "network": "tiktok",
+   "metricool_id": 492714978,
+   "scheduled": "2026-12-30T18:00:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-7314464826298318594"
+  },
+  {
+   "network": "youtube",
+   "metricool_id": 492714978,
+   "scheduled": "2026-12-30T18:00:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-7314464826298318594"
+  }
+ ],
+ "networks_note": "TikTok and YouTube Shorts (approved channel UCi8oDinmbnVPe4XwDAzXGIA confirmed connected); no Instagram connected."
 }
