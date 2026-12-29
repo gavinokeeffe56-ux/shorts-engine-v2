@@ -17,8 +17,8 @@ export type Expression =
   | "laugh"
   | "thinking";
 
-export type Hat = "none" | "morion" | "tudorCap" | "tricorn" | "crown" | "captain" | "plumed" | "sailorCap" | "turban" | "kufi" | "fedora" | "schoolCap" | "chaskiFeathers" | "mascapaicha" | "chullo" | "topHat" | "bonnet" | "wusha" | "yishan" | "slouch" | "capotain";
-export type Holding = "none" | "torch" | "axe" | "spyglass" | "barrel" | "hourglass" | "staff" | "quill" | "coin" | "briefcase" | "umbrella" | "newspaper" | "camera" | "flowers" | "shell" | "khipu" | "basket" | "scroll" | "brush" | "tablet";
+export type Hat = "none" | "morion" | "tudorCap" | "tricorn" | "crown" | "captain" | "plumed" | "sailorCap" | "turban" | "kufi" | "fedora" | "schoolCap" | "chaskiFeathers" | "mascapaicha" | "chullo" | "topHat" | "bonnet" | "wusha" | "yishan" | "slouch" | "capotain" | "hardHat" | "straw" | "sunHat";
+export type Holding = "none" | "torch" | "axe" | "spyglass" | "barrel" | "hourglass" | "staff" | "quill" | "coin" | "briefcase" | "umbrella" | "newspaper" | "camera" | "flowers" | "shell" | "khipu" | "basket" | "scroll" | "brush" | "tablet" | "clipboard" | "stick";
 export type Beard = "none" | "pointed" | "full" | "mustache";
 
 export type Pose = {
@@ -295,6 +295,34 @@ const HatShape: React.FC<{hat: Hat; color: string}> = ({hat, color}) => {
           <circle cx={-84} cy={-104} r={10} fill={palette.gold} stroke={INK} strokeWidth={3} />
         </g>
       );
+    case "hardHat": // modern work helmet: domed shell, ridge, short brim all round
+      return (
+        <g>
+          <path d="M -60 -58 Q -64 -128 0 -132 Q 64 -128 60 -58 Z" fill={color} {...s} />
+          <path d="M -86 -56 Q 0 -70 86 -56 Q 88 -46 78 -44 Q 0 -54 -78 -44 Q -88 -46 -86 -56 Z" fill={color} {...s} />
+          <path d="M 0 -128 L 0 -62" stroke={INK} strokeWidth={5} opacity={0.35} />
+          <path d="M -36 -112 Q -44 -90 -44 -72" stroke="#FFFFFF" strokeWidth={6} opacity={0.35} fill="none" strokeLinecap="round" />
+        </g>
+      );
+    case "straw": // farmer's woven straw hat: wide brim, low crown, dark band
+      return (
+        <g>
+          <ellipse cx={0} cy={-58} rx={110} ry={20} fill={color} {...s} />
+          <path d="M -52 -62 Q -56 -116 0 -118 Q 56 -116 52 -62 Z" fill={color} {...s} />
+          <rect x={-52} y={-80} width={104} height={13} fill="#5A3A22" stroke={INK} strokeWidth={3} />
+          {[-80, -50, -20, 10, 40, 70].map((x) => (
+            <path key={x} d={`M ${x} -66 L ${x + 14} -50`} stroke="#A8823E" strokeWidth={3} opacity={0.7} />
+          ))}
+        </g>
+      );
+    case "sunHat": // field researcher's soft bucket hat
+      return (
+        <g>
+          <path d="M -84 -50 Q 0 -78 84 -50 Q 74 -40 0 -54 Q -74 -40 -84 -50 Z" fill={color} {...s} />
+          <path d="M -56 -58 Q -58 -118 0 -120 Q 58 -118 56 -58 Z" fill={color} {...s} />
+          <path d="M -55 -70 Q 0 -78 55 -70" stroke="#6A5A3A" strokeWidth={7} fill="none" />
+        </g>
+      );
     case "schoolCap": // peaked uniform cap (station staff, students)
       return (
         <g>
@@ -512,6 +540,24 @@ const HeldProp: React.FC<{kind: Holding; x: number; y: number; angle: number; fr
           <rect x={-22} y={-66} width={44} height={14} rx={6} fill="#7A4A2C" {...s} strokeWidth={4} />
           <rect x={-22} y={52} width={44} height={14} rx={6} fill="#7A4A2C" {...s} strokeWidth={4} />
           <path d="M -6 -40 L -6 40 M 6 -40 L 6 30" stroke={INK} strokeWidth={3} opacity={0.35} strokeDasharray="8 6" />
+        </g>
+      );
+    case "clipboard": // field clipboard with a sheet and a clip
+      return (
+        <g transform={`translate(${x} ${y}) rotate(-12)`}>
+          <rect x={-40} y={-104} width={80} height={110} rx={6} fill="#8A5E3A" {...s} />
+          <rect x={-32} y={-92} width={64} height={90} fill="#FFFDF7" stroke={INK} strokeWidth={3} />
+          {[-76, -62, -48, -34].map((yy) => (
+            <path key={yy} d={`M -24 ${yy} L 24 ${yy}`} stroke="#9AA6B2" strokeWidth={3} />
+          ))}
+          <rect x={-16} y={-112} width={32} height={14} rx={4} fill="#B8BCC2" stroke={INK} strokeWidth={3} />
+        </g>
+      );
+    case "stick": // plain wooden digging stick
+      return (
+        <g transform={`translate(${x} ${y})`}>
+          <rect x={-7} y={-170} width={14} height={250} rx={6} fill="#7A5232" {...s} />
+          <path d="M -7 70 L 0 96 L 7 70 Z" fill="#5A3A22" {...s} strokeWidth={3} />
         </g>
       );
     case "tablet": // court audience tablet (hu), held upright

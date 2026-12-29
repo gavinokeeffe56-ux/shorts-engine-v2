@@ -1,0 +1,332 @@
+{
+ "id": "nazca-puquios",
+ "title": "The Nazca desert's giant spirals aren't art",
+ "format": "hidden-reason",
+ "style": {
+  "grade": "vivid",
+  "captions": "boxed",
+  "transition": "zoom",
+  "cards": "parchment",
+  "punch": 1.0
+ },
+ "voiceover": {
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261229_184709_13911eeb-58ff-430f-8d8d-7bad20ac7ca5.mp3",
+  "voice": "Harrison",
+  "tempo": 1.22,
+  "maxPause": 0.3
+ },
+ "music": {
+  "track": "nazca_wells",
+  "volume": 0.16,
+  "endVolume": 0.4
+ },
+ "minSeconds": 61.5,
+ "narration": "In the same Peruvian desert as the Nazca Lines, giant stone spirals are dug into the ground... and they aren't art. This is one of the driest places on Earth. In most years, the middle of these valleys gets no surface water. So how did anyone farm here? Look down. Each one is a funnel of stones, sloping down to a tunnel too low to stand in. The tunnel taps water about ten meters underground and carries it to the fields. They're called puquios, from a Quechua word for spring. Most archaeologists think the Nazca people built them, around fifteen hundred years ago. Why such giant funnels? First, they're doors. Workers climb down for the yearly cleaning. Second, one team, using satellite images, thinks they catch the wind, pushing air in to help water flow. And the spirals? Here's the twist. At the famous site, the spiral walls were added in nineteen eighty-seven, so tourists could walk down more easily. The tunnels are the real wonder. A nineteen ninety-five study counted thirty-six still working... and farmers still use them today. They were never art. They're plumbing... and many still run.",
+ "captionMap": [
+  {
+   "phrase": "ten",
+   "text": "10"
+  },
+  {
+   "phrase": "fifteen hundred",
+   "text": "1,500"
+  },
+  {
+   "phrase": "nineteen eighty-seven",
+   "text": "1987"
+  },
+  {
+   "phrase": "nineteen ninety-five",
+   "text": "1995"
+  },
+  {
+   "phrase": "thirty-six",
+   "text": "36"
+  }
+ ],
+ "keywords": [
+  "Nazca",
+  "spirals",
+  "art.",
+  "driest",
+  "farm",
+  "down.",
+  "funnel",
+  "tunnel",
+  "10",
+  "fields.",
+  "puquios,",
+  "spring.",
+  "1,500",
+  "funnels?",
+  "doors.",
+  "cleaning.",
+  "wind,",
+  "spirals?",
+  "twist.",
+  "1987",
+  "tourists",
+  "36",
+  "today.",
+  "plumbing...",
+  "run."
+ ],
+ "sfx": [
+  {
+   "id": "whoosh",
+   "at": "giant stone spirals"
+  },
+  {
+   "id": "impact",
+   "at": "aren't art."
+  },
+  {
+   "id": "wind",
+   "at": "This is one",
+   "volume": 0.35
+  },
+  {
+   "id": "whoosh",
+   "at": "Look down."
+  },
+  {
+   "id": "stone_step",
+   "at": "Each one is",
+   "volume": 0.4
+  },
+  {
+   "id": "water_trickle",
+   "at": "carries it to",
+   "volume": 0.5
+  },
+  {
+   "id": "stone_step",
+   "at": "Most archaeologists think",
+   "volume": 0.35
+  },
+  {
+   "id": "impact",
+   "at": "Why such giant"
+  },
+  {
+   "id": "water_trickle",
+   "at": "Workers climb down",
+   "volume": 0.35
+  },
+  {
+   "id": "whoosh",
+   "at": "Second, one team,"
+  },
+  {
+   "id": "wind",
+   "at": "thinks they catch",
+   "volume": 0.45
+  },
+  {
+   "id": "impact",
+   "at": "Here's the twist."
+  },
+  {
+   "id": "shutter",
+   "at": "so tourists could",
+   "volume": 0.4
+  },
+  {
+   "id": "water_trickle",
+   "at": "The tunnels are",
+   "volume": 0.4
+  },
+  {
+   "id": "water_trickle",
+   "at": "and farmers still",
+   "volume": 0.5
+  },
+  {
+   "id": "impact",
+   "at": "They're plumbing..."
+  }
+ ],
+ "shots": [
+  {
+   "scene": "NazcaAerial",
+   "at": "In the same",
+   "note": "high aerial view of pale ochre desert under a white noon sun: a huge hummingbird geoglyph drawn in light lines on the dark desert crust; a small bird shadow glides over; slow push down",
+   "card": [
+    "NAZCA DESERT",
+    "SOUTHERN PERU"
+   ]
+  },
+  {
+   "scene": "SpiralRow",
+   "at": "giant stone spirals",
+   "note": "ground-level, low oblique: a line of stone-lined spiral funnels (as the site looks today) stepping across a valley edge toward green fields, bare brown hills behind; heat shimmer; on 'spirals' the nearest spiral's stones ripple into view",
+   "beats": {
+    "rise": "spirals"
+   }
+  },
+  {
+   "scene": "NotArtFrame",
+   "at": "and they aren't",
+   "note": "top-down on one spiral, framed by a gilt museum frame with an 'ART?' label; on 'art' the frame drops away",
+   "beats": {
+    "drop": "art."
+   }
+  },
+  {
+   "scene": "DrySun",
+   "at": "This is one",
+   "note": "a blazing white sun over cracked desert earth; heat waves; a lizard darts into a crack; a dry thorn bush"
+  },
+  {
+   "scene": "DryRiver",
+   "at": "In most years,",
+   "note": "a wide dry riverbed of pale stones and sand running down a valley between brown hills; dust blows along it; a bleached branch",
+   "card": [
+    "MOST YEARS",
+    "DRY RIVERBEDS"
+   ]
+  },
+  {
+   "scene": "FarmerPuzzle",
+   "at": "So how did",
+   "note": "a Nazca farmer in a woven tunic holding a digging stick looks from the dry riverbed (left) to a green maize and cotton field (right), puzzled"
+  },
+  {
+   "scene": "LookDown",
+   "at": "Look down.",
+   "note": "camera tilts straight down into a stone-lined funnel: the cobble rings turn as we push in toward a dark opening at the bottom"
+  },
+  {
+   "scene": "FunnelCutaway",
+   "at": "Each one is",
+   "note": "a cutaway cross-section of the ground: a cone-shaped funnel with cobble-lined sloping sides narrows down to a low stone-lined tunnel; a worker crouches inside, too low to stand",
+   "beats": {
+    "tunnel": "a tunnel"
+   }
+  },
+  {
+   "scene": "AquiferCutaway",
+   "at": "The tunnel taps",
+   "note": "wider cross-section: sand and gravel layers above a glowing blue water-bearing layer about 10 m down; a measuring line drops from the surface to the water; the tunnel runs into it and water flows along it toward a reservoir and fields at the right",
+   "card": [
+    "~10 M",
+    "DOWN TO WATER"
+   ],
+   "beats": {
+    "drop": "ten"
+   }
+  },
+  {
+   "scene": "PuquioName",
+   "at": "They're called puquios,",
+   "note": "a parchment field-note page on a sun-warmed rock: the word PUQUIO in ink with a little sketch of a spring; a painted Nazca pot beside it",
+   "card": [
+    "PUQUIO",
+    "QUECHUA: 'SPRING'"
+   ]
+  },
+  {
+   "scene": "NazcaBuilders",
+   "at": "Most archaeologists think",
+   "note": "Nazca builders in woven tunics line a deep funnel-shaped pit with river cobbles; one passes a stone down; a painted Nazca pot with an orca motif on the rim of the pit",
+   "card": [
+    "~1,500 YEARS AGO",
+    "DATE DEBATED"
+   ]
+  },
+  {
+   "scene": "WhyFunnels",
+   "at": "Why such giant",
+   "note": "from above, three huge funnel pits in a line across the valley; a big question mark drawn in the dust"
+  },
+  {
+   "scene": "FunnelDoor",
+   "at": "First, they're doors.",
+   "note": "a worker climbs down the steep cobbled side of a funnel toward the dark tunnel mouth, a basket on his back",
+   "card": [
+    "REASON 1",
+    "A WAY IN"
+   ]
+  },
+  {
+   "scene": "TunnelClean",
+   "at": "Workers climb down",
+   "note": "inside the low tunnel, lit from the opening above: two workers scoop sand and silt into baskets; clear water runs along the floor",
+   "beats": {
+    "scoop": "yearly"
+   }
+  },
+  {
+   "scene": "SatelliteView",
+   "at": "Second, one team,",
+   "note": "a satellite glides over the curve of the Earth above Peru; a scan beam sweeps down; an inset image shows the funnels as dots in a line",
+   "card": [
+    "REASON 2?",
+    "A WIND PUMP"
+   ]
+  },
+  {
+   "scene": "WindFunnel",
+   "at": "thinks they catch",
+   "note": "a gust of desert wind (dust and wind lines) swirls into the funnel and down; arrows push air along the tunnel; the water ripples forward",
+   "beats": {
+    "wind": "wind,"
+   }
+  },
+  {
+   "scene": "SpiralsQuestion",
+   "at": "And the spirals?",
+   "note": "close on a neat spiral stone wall winding down a funnel; a question mark; then a pause"
+  },
+  {
+   "scene": "Tourists1987",
+   "at": "At the famous",
+   "note": "1987: workers in hard hats and modern clothes build a neat spiral retaining wall of cobbles inside an old funnel; a tourist with a camera walks down the finished spiral path",
+   "card": [
+    "CANTALLOC, 1987",
+    "SPIRAL WALLS ADDED"
+   ],
+   "beats": {
+    "walk": "tourists"
+   }
+  },
+  {
+   "scene": "TunnelWonder",
+   "at": "The tunnels are",
+   "note": "cutaway of the old tunnel running under the fields, water glowing and flowing through it"
+  },
+  {
+   "scene": "Survey1995",
+   "at": "A nineteen ninety-five",
+   "note": "a 1990s archaeologist in a sun hat with a clipboard and tape measure at a funnel marks a tally; a field truck behind",
+   "card": [
+    "1995 STUDY",
+    "36 STILL WORKING"
+   ],
+   "beats": {
+    "tally": "thirty-six"
+   }
+  },
+  {
+   "scene": "ModernFarmer",
+   "at": "and farmers still",
+   "note": "golden hour: a modern farmer in a straw hat lifts a small wooden gate and water rushes into a field furrow",
+   "beats": {
+    "gate": "farmers"
+   }
+  },
+  {
+   "scene": "NeverArt",
+   "at": "They were never",
+   "note": "the hummingbird geoglyph from the opening, a small sightseeing plane circling it, then the view drops down to the funnel row in the valley at golden hour"
+  },
+  {
+   "scene": "PlumbingEnd",
+   "at": "They're plumbing...",
+   "note": "looking down into a funnel at golden hour: at the bottom, water glints and flows out of the tunnel; the camera pulls back up toward the desert, ready to loop",
+   "beats": {
+    "glint": "still run."
+   }
+  }
+ ]
+}
