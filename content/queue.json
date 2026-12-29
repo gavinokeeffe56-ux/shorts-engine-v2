@@ -1,34 +1,10 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "sources_used": [
   "collector"
  ],
  "sources_note": "Virlo is not connected and the vidIQ balance was 7 credits (rule: use only at 10+; renews Jan 1), so the only data source was the free collector (one TikTok account, historyhit): the same seasonal outliers plus a one-account Victorian-Britain hint (3.55x). great-stink-1858 was made on Dec 27 and removed from the queue.",
  "ideas": [
-  {
-   "slug": "nazca-puquios",
-   "topic": "Spiral wells (puquios) in the Nazca desert of Peru that still bring underground water to the surface",
-   "angle": "Hidden reason: the desert spirals that look like art are plumbing",
-   "hook_pattern": "'<Place>'s <strange shapes> aren't art. They're <practical thing>.'",
-   "draft_hook": "These spirals in the Nazca desert aren't art. They're plumbing, and some still work.",
-   "score": 61,
-   "score_breakdown": {
-    "demand": 8,
-    "freshness": 12,
-    "story": 15,
-    "sourceable": 8,
-    "visual_fit": 9,
-    "evergreen": 8,
-    "safe": 1
-   },
-   "evidence": "evergreen, no trend data",
-   "scene_needs": [
-    "spiral stone wells",
-    "desert plain",
-    "cutaway of an underground channel"
-   ],
-   "risks": "Construction date is debated; wind-pump explanation is one team's 2016 satellite study: hedge it. Another Peru story: wait at least 4 episodes after inca-chasqui."
-  },
   {
    "slug": "quanzhou-zayton",
    "topic": "Quanzhou (Zayton) was one of the world's great ports under the Song and Yuan dynasties",
@@ -147,6 +123,31 @@
     "plaques"
    ],
    "risks": "Avoid the 1897 looting as a violent payoff; restitution debates are contested, keep to craft"
+  },
+  {
+   "slug": "ashurbanipal-library",
+   "topic": "The library of Ashurbanipal at Nineveh: clay tablets that survived because the palace burned",
+   "angle": "Paradox: the fire that destroyed the library is why we can still read it",
+   "hook_pattern": "'<the thing that destroyed X> is the reason X survived'",
+   "draft_hook": "In 612 BC, a library burned to the ground... and that's why we can still read it.",
+   "score": 57,
+   "score_breakdown": {
+    "demand": 10,
+    "freshness": 12,
+    "story": 17,
+    "sourceable": 9,
+    "visual_fit": 8,
+    "evergreen": 9,
+    "safe": 4
+   },
+   "evidence": "evergreen, no trend data",
+   "scene_needs": [
+    "Assyrian palace and library shelves",
+    "clay tablets in a kiln-like fire",
+    "19th-century excavation",
+    "museum case"
+   ],
+   "risks": "Check the 'fire baked the tablets' claim against the British Museum: many tablets were already sun-dried or baked; hedge. Keep the sack of Nineveh off-screen (no violence as payoff). Middle East ancient era-region is unused so far."
   }
  ],
  "note": "2026-12-21: made inca-chasqui (removed from queue). Added two evergreen ideas outside Europe."
