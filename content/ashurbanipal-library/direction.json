@@ -1,0 +1,31 @@
+{
+ "slug": "ashurbanipal-library",
+ "idea": "The library of Ashurbanipal at Nineveh: when the palaces burned in 612 BC, heat baked many clay tablets harder (lucky break 1), the rubble buried the broken tablets for ~2,500 years (lucky break 2), and in 1872 the self-taught George Smith read a fragment that turned out to be the flood story in the Epic of Gilgamesh (lucky break 3)",
+ "format": "countdown",
+ "style": {
+  "grade": "dusk",
+  "captions": "boxed",
+  "transition": "cut",
+  "cards": "parchment",
+  "punch": 1.0
+ },
+ "music": "NEW: nineveh_embers - instrumental ancient Mesopotamian mystery at dusk: plucked lyre motif, low bowed drone, soft frame drum and clay-pot pulse, distant reed flute, ember crackle, ~84 bpm, leaves room for a narrator",
+ "narrator": "Sterling",
+ "tone": "mysterious",
+ "era": "ancient",
+ "region": "Middle East",
+ "setting": "Nineveh, Assyria, 7th century BC to today: a magenta-orange dusk over the city mound on the Tigris (crenellated mud-brick walls, a palace with glazed frieze, palms in silhouette); a library room of wall niches stacked with clay tablets; a palace hall with carved stone reliefs and a gilded throne; scribes on reed mats; a close-up of a reed pressing wet clay; the city glowing and smoking at dusk (no fighting); a potter's kiln at dusk; collapsing mud-brick walls; a soil cross-section of the buried mound; a time-lapse of sun, moon and a shepherd over the grassy mound; a sunny 1850s dig with local workers and crates; a dim, daylit 1872 British Museum room with planks on trestles and grey window light (no gas lamps); a flood story drawn as a boat on a mountain and a bird over water; a museum case today",
+ "reasons": {
+  "idea": "Explore the queue's strongest story (story 17/20) over the top raw score: quanzhou-zayton (60) leads ashurbanipal-library (57) by 3 points on a one-account hint, its 'greatest port' turn rests on a superlative that is hard to source, and it would repeat ming-giraffe's Chinese treasure-junk harbour within 7 episodes. Ancient Middle East is new to the channel and passes every variety rule (last 3 era-region pairs: ancient Americas, early modern Europe, modern Europe). Evergreen, no trend data: Virlo not connected, vidIQ at 2 credits (floor 10), and the free collector run stayed queued on GitHub Actions.",
+  "format": "Countdown (exploit): first run with 10 episodes of 72-hour stats; countdown scores 1.08x median (great-emu-war, 91 views), top half of formats; not either of the last two (hidden-reason, myth-reality). Three lucky breaks, the third (a reader) the strongest.",
+  "grade": "Dusk (exploit): 0.98x median, second-best grade; vivid (best) is barred after nazca. A burning city at sunset suits it.",
+  "captions": "Boxed (exploit): best caption style at 1.09x median; firelit and busy frames need the dark plate; last two were boxed and pop, so not three in a row.",
+  "transition": "Cut (exploit): best transition at 1.15x median; hard cuts with flash suit a tense fire-and-collapse story.",
+  "cards": "Parchment (exploit): best card style at 1.08x median; aged paper suits an ancient library. Full look dusk/boxed/cut/parchment is new within the last 7 (great-stink was dusk/boxed/cut/stamp).",
+  "music": "Explore: new nineveh_embers bed (lyre, drone, frame drum); no ancient Middle East track in the library yet.",
+  "narrator": "Sterling (explore, 0.82x over 2 episodes vs Harrison 0.90x): a deep, measured voice for an ancient king's library; last Sterling episode was great-stink, 3 episodes ago.",
+  "tone": "Mysterious: a riddle (how do you read a library that burned?) resolved in three steps, ending with a wry beat (the undressing anecdote).",
+  "setting": "First Mesopotamian world on the channel: dusk mud-brick city, firelit library, then a Victorian museum room in grey daylight; the last three were winter Holland, summer London and noon Nazca desert.",
+  "learning": "10 episodes now have 72-hour TikTok stats (median 84.5 views). Format averages: hidden-reason 1.17, countdown 1.08, map-race 1.04, unlikely-hero 1.00, one-object 0.90, paradox 0.57, myth-reality 0.57. Grade: vivid 0.99, dusk 0.98, sepia 0.90, classic 0.69. Captions: boxed 1.09, chunk 0.80, pop 0.79. Transition: cut 1.15, zoom 0.92, slide 0.82, whip 0.77. Cards: parchment 1.08, stamp 0.95, gold 0.68. No format has 4+ episodes below half the median, so none retired. Exploit on format and look; explore on idea, music and narrator."
+ }
+}

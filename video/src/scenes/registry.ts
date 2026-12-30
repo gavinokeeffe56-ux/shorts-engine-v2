@@ -31,8 +31,10 @@ import * as TulipA from "./tulip-mania/ScenesA";
 import * as TulipB from "./tulip-mania/ScenesB";
 import * as NazcaA from "./nazca-puquios/ScenesA";
 import * as NazcaB from "./nazca-puquios/ScenesB";
+import * as AshurA from "./ashurbanipal-library/ScenesA";
+import * as AshurB from "./ashurbanipal-library/ScenesB";
 
-const modules: Record<string, unknown>[] = [ArmadaA, ArmadaB, MansaMusaA, MansaMusaB, RosettaA, RosettaB, HachikoA, HachikoB, MoaiA, MoaiB, IncaA, IncaB, XmasCardA, XmasCardB, EarthriseA, EarthriseB, MingGiraffeA, MingGiraffeB, EmuWarA, EmuWarB, CacaoA, CacaoB, StinkA, StinkB, TulipA, TulipB, NazcaA, NazcaB];
+const modules: Record<string, unknown>[] = [ArmadaA, ArmadaB, MansaMusaA, MansaMusaB, RosettaA, RosettaB, HachikoA, HachikoB, MoaiA, MoaiB, IncaA, IncaB, XmasCardA, XmasCardB, EarthriseA, EarthriseB, MingGiraffeA, MingGiraffeB, EmuWarA, EmuWarB, CacaoA, CacaoB, StinkA, StinkB, TulipA, TulipB, NazcaA, NazcaB, AshurA, AshurB];
 
 export const SCENES: Record<string, React.FC<SceneProps>> = Object.assign(
   {},

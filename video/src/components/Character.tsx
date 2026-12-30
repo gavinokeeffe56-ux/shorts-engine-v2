@@ -17,9 +17,9 @@ export type Expression =
   | "laugh"
   | "thinking";
 
-export type Hat = "none" | "morion" | "tudorCap" | "tricorn" | "crown" | "captain" | "plumed" | "sailorCap" | "turban" | "kufi" | "fedora" | "schoolCap" | "chaskiFeathers" | "mascapaicha" | "chullo" | "topHat" | "bonnet" | "wusha" | "yishan" | "slouch" | "capotain" | "hardHat" | "straw" | "sunHat";
+export type Hat = "none" | "morion" | "tudorCap" | "tricorn" | "crown" | "captain" | "plumed" | "sailorCap" | "turban" | "kufi" | "fedora" | "schoolCap" | "chaskiFeathers" | "mascapaicha" | "chullo" | "topHat" | "bonnet" | "wusha" | "yishan" | "slouch" | "capotain" | "hardHat" | "straw" | "sunHat" | "assyrianCrown" | "fillet";
 export type Holding = "none" | "torch" | "axe" | "spyglass" | "barrel" | "hourglass" | "staff" | "quill" | "coin" | "briefcase" | "umbrella" | "newspaper" | "camera" | "flowers" | "shell" | "khipu" | "basket" | "scroll" | "brush" | "tablet" | "clipboard" | "stick";
-export type Beard = "none" | "pointed" | "full" | "mustache";
+export type Beard = "none" | "pointed" | "full" | "mustache" | "assyrian";
 
 export type Pose = {
   // angles in degrees; 0 = limb hangs straight down, positive = swings forward (toward facing)
@@ -206,6 +206,25 @@ const HatShape: React.FC<{hat: Hat; color: string}> = ({hat, color}) => {
       );
     case "tricorn":
       return <path d="M -96 -52 Q -40 -40 0 -66 Q 40 -40 96 -52 Q 60 -112 0 -108 Q -60 -112 -96 -52 Z" fill={color} {...s} />;
+    case "assyrianCrown": // Neo-Assyrian royal tiara: tall truncated cone, banded, with a small peak
+      return (
+        <g>
+          <path d="M -58 -50 L -50 -150 Q 0 -162 50 -150 L 58 -50 Q 0 -60 -58 -50 Z" fill={color} {...s} />
+          <path d="M -16 -156 L 0 -192 L 16 -156 Z" fill={color} {...s} />
+          <path d="M -55 -76 Q 0 -86 55 -76" stroke={palette.gold} strokeWidth={12} fill="none" />
+          <path d="M -52 -122 Q 0 -132 52 -122" stroke={palette.gold} strokeWidth={8} fill="none" />
+          {[-34, -12, 12, 34].map((rx) => (
+            <circle key={rx} cx={rx} cy={-101} r={6} fill={palette.gold} stroke={INK} strokeWidth={2.5} />
+          ))}
+        </g>
+      );
+    case "fillet": // scribe's or courtier's plain headband over dark hair
+      return (
+        <g>
+          <path d="M -68 -26 Q -70 -80 0 -82 Q 70 -80 68 -26 Q 50 -50 0 -52 Q -50 -50 -68 -26 Z" fill="#2A1C14" stroke={INK} strokeWidth={5} />
+          <path d="M -66 -40 Q 0 -60 66 -40" stroke={color} strokeWidth={11} fill="none" strokeLinecap="round" />
+        </g>
+      );
     case "crown":
       return (
         <path d="M -52 -62 L -56 -112 L -28 -86 L 0 -122 L 28 -86 L 56 -112 L 52 -62 Z" fill={palette.gold} {...s} />
@@ -718,6 +737,15 @@ export const Character: React.FC<CharacterProps> = ({
           <Eyes expression={expression} blink={blink} look={look} />
           {o.beard === "pointed" && (
             <path d="M -20 40 Q 0 92 20 40 Q 0 52 -20 40 Z" fill="#3A2A1E" stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+          )}
+          {o.beard === "assyrian" && (
+            <g>
+              <path d="M -62 8 Q -64 70 -44 132 L 44 132 Q 64 70 62 8 Q 40 46 0 48 Q -40 46 -62 8 Z" fill="#24170F" stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+              {[70, 96, 120].map((by) => (
+                <path key={by} d={`M -44 ${by} q 11 -10 22 0 q 11 -10 22 0 q 11 -10 22 0 q 11 -10 22 0`} stroke="#6A4A30" strokeWidth={4} fill="none" />
+              ))}
+              <path d="M -26 16 Q -12 8 0 14 Q 12 8 26 16 Q 12 24 0 19 Q -12 24 -26 16 Z" fill="#24170F" stroke={INK} strokeWidth={3} />
+            </g>
           )}
           {o.beard === "full" && (
             <path d="M -60 10 Q -58 84 0 90 Q 58 84 60 10 Q 40 50 0 50 Q -40 50 -60 10 Z" fill="#4A3524" stroke={INK} strokeWidth={4} strokeLinejoin="round" />
