@@ -543,7 +543,7 @@
   },
   {
    "slug": "ashurbanipal-library",
-   "status": "planned",
+   "status": "held",
    "date": "2026-12-30",
    "scheduled_for": null,
    "format": "countdown",
@@ -560,7 +560,11 @@
    "era": "ancient",
    "region": "Middle East",
    "setting": "Nineveh, Assyria, 7th century BC to today: a magenta-orange dusk over the city mound on the Tigris (crenellated mud-brick walls, a palace with glazed frieze, palms in silhouette); a library room of wall niches stacked with clay tablets; a palace hall with carved stone reliefs and a gilded throne; scribes on reed mats; a close-up of a reed pressing wet clay; the city glowing and smoking at dusk (no fighting); a potter's kiln at dusk; collapsing mud-brick walls; a soil cross-section of the buried mound; a time-lapse of sun, moon and a shepherd over the grassy mound; a sunny 1850s dig with local workers and crates; a dim, daylit 1872 British Museum room with planks on trestles and grey window light (no gas lamps); a flood story drawn as a boat on a mountain and a bird over water; a museum case today",
-   "stats_72h": null
+   "stats_72h": null,
+   "title": "A burned library we can still read",
+   "video_url": null,
+   "posts": [],
+   "stats_note": "Held 2026-12-30: GitHub Actions never started a job (scout run queued 60 min then cancelled; render run 52819107845 queued 32 min then cancelled; render run 52824616450 still queued after 46 min). Script, fact-check (PASS), voiceover, music, storyboard and scenes are done and stills checked. To finish: when render 52824616450 (or a new one) completes, run qa.py, look at the contact sheet, then schedule for the next free 18:00 slot."
   }
  ]
 }

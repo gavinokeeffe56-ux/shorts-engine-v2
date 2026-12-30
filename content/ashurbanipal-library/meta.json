@@ -31,5 +31,13 @@
   "vidiq": 0,
   "virlo": 0
  },
- "credits_note": "voiceover 3.3 (Sterling, 1,087 characters) + music nineveh_embers 10.9 (both priced with estimate_audio_cost first); no new SFX (library reused)."
+ "credits_note": "voiceover 3.3 (Sterling, 1,087 characters) + music nineveh_embers 10.9 (both priced with estimate_audio_cost first); no new SFX (library reused).",
+ "render_run": 52824616450,
+ "qa": {
+  "pass": null,
+  "notes": [
+   "not rendered yet: GitHub Actions jobs stayed queued (see history.json)"
+  ],
+  "stills": "23 local stills checked by eye (estimated timing): pass after fixes (visitor placement, mound band above captions, bigger bird, Gilgamesh label clear of captions, reed hand)"
+ }
 }

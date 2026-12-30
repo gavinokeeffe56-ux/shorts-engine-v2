@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "sources_used": [
-  "collector"
+  "none (collector run stuck in the GitHub Actions queue; Virlo not connected; vidIQ at 2 credits, floor 10)"
  ],
  "sources_note": "Virlo is not connected and the vidIQ balance was 7 credits (rule: use only at 10+; renews Jan 1), so the only data source was the free collector (one TikTok account, historyhit): the same seasonal outliers plus a one-account Victorian-Britain hint (3.55x). great-stink-1858 was made on Dec 27 and removed from the queue.",
  "ideas": [
@@ -27,7 +27,7 @@
     "warehouses",
     "map of Indian Ocean trade"
    ],
-   "risks": "Avoid 'busiest' superlatives unless sourced; this would be another sea setting (vary after the Armada)."
+   "risks": "Avoid 'busiest' superlatives unless sourced; this would be another sea setting (vary after the Armada). Passed over on 2026-12-30: one-account hint, hard-to-source superlative turn, and Chinese junk harbour too close to ming-giraffe; find a sourced turn before making it."
   },
   {
    "slug": "timbuktu-manuscripts",
@@ -123,31 +123,6 @@
     "plaques"
    ],
    "risks": "Avoid the 1897 looting as a violent payoff; restitution debates are contested, keep to craft"
-  },
-  {
-   "slug": "ashurbanipal-library",
-   "topic": "The library of Ashurbanipal at Nineveh: clay tablets that survived because the palace burned",
-   "angle": "Paradox: the fire that destroyed the library is why we can still read it",
-   "hook_pattern": "'<the thing that destroyed X> is the reason X survived'",
-   "draft_hook": "In 612 BC, a library burned to the ground... and that's why we can still read it.",
-   "score": 57,
-   "score_breakdown": {
-    "demand": 10,
-    "freshness": 12,
-    "story": 17,
-    "sourceable": 9,
-    "visual_fit": 8,
-    "evergreen": 9,
-    "safe": 4
-   },
-   "evidence": "evergreen, no trend data",
-   "scene_needs": [
-    "Assyrian palace and library shelves",
-    "clay tablets in a kiln-like fire",
-    "19th-century excavation",
-    "museum case"
-   ],
-   "risks": "Check the 'fire baked the tablets' claim against the British Museum: many tablets were already sun-dried or baked; hedge. Keep the sack of Nineveh off-screen (no violence as payoff). Middle East ancient era-region is unused so far."
   }
  ],
  "note": "2026-12-21: made inca-chasqui (removed from queue). Added two evergreen ideas outside Europe."
