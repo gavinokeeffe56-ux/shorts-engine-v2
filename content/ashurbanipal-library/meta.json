@@ -34,10 +34,32 @@
  "credits_note": "voiceover 3.3 (Sterling, 1,087 characters) + music nineveh_embers 10.9 (both priced with estimate_audio_cost first); no new SFX (library reused).",
  "render_run": 52824616450,
  "qa": {
-  "pass": null,
+  "pass": true,
+  "fails": [],
   "notes": [
-   "not rendered yet: GitHub Actions jobs stayed queued (see history.json)"
+   "duration 68.80s",
+   "loudness -14.1 LUFS",
+   "true peak -1.5 dBTP",
+   "black stretches: none",
+   "frozen picture at: none",
+   "caption words starting inside pauses: none"
   ],
-  "stills": "23 local stills checked by eye (estimated timing): pass after fixes (visitor placement, mound band above captions, bigger bird, Gilgamesh label clear of captions, reed hand)"
- }
+  "contact_sheet": "passed by eye 2026-12-31 (library shelves read as clay tablets on edge, captions clear, no cropping)"
+ },
+ "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-52824616450/ashurbanipal-library-v1.mp4",
+ "duration": 68.8,
+ "posts": [
+  {
+   "network": "tiktok",
+   "metricool_post_id": 496646576,
+   "scheduled": "2026-12-31T18:00:00-08:00",
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-9075455152897439180"
+  },
+  {
+   "network": "youtube",
+   "metricool_post_id": 496646576,
+   "scheduled": "2026-12-31T18:00:00-08:00",
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-9075455152897439180"
+  }
+ ]
 }

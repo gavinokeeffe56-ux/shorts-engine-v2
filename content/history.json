@@ -440,7 +440,15 @@
    "era": "early modern",
    "region": "Americas",
    "setting": "Central Mexico around 1500-1550: a night workshop lit by a clay oil lamp where a cheat shapes fake beans; a hot lowland cacao grove with pods growing straight from the trunks; a vast open-air market by bright morning light (reed-mat stalls in rows, canoes on a canal, two snow-capped volcanoes on the horizon, crowds in white cotton cloaks); market stalls of tamales, tomatoes, rabbits in baskets, turkeys; a judge's mat with a painted price sheet; a noble's terrace at dusk with a woman grinding on a metate and chocolate poured from jar to jar; a colonial arcade with Spanish silver on a market counter; a modern kitchen table with a chocolate bar for the ending",
-   "stats_72h": null,
+   "stats_72h": {
+    "network": "tiktok",
+    "views": 180,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "checked": "2026-12-31",
+    "url": "https://www.tiktok.com/@uploadknowledge/video/7724169286066965790"
+   },
    "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-51995804501/cacao-money-v2.mp4",
    "metricool_post_id": 487193066,
    "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6581192770741583174",
@@ -479,7 +487,12 @@
     "tiktok",
     "youtube"
    ],
-   "duration": 62.6
+   "duration": 62.6,
+   "publish_result": {
+    "tiktok": "published https://www.tiktok.com/@uploadknowledge/video/7724540894157819167",
+    "youtube": "ERROR: YouTube daily upload quota exceeded",
+    "checked": "2026-12-31"
+   }
   },
   {
    "slug": "tulip-mania",
@@ -509,7 +522,12 @@
     "tiktok",
     "youtube"
    ],
-   "duration": 67.1
+   "duration": 67.1,
+   "publish_result": {
+    "tiktok": "published https://www.tiktok.com/@uploadknowledge/video/7724911572753206541",
+    "youtube": "ERROR: YouTube daily upload quota exceeded",
+    "checked": "2026-12-31"
+   }
   },
   {
    "slug": "nazca-puquios",
@@ -539,13 +557,18 @@
     "tiktok",
     "youtube"
    ],
-   "duration": 64.0
+   "duration": 64.0,
+   "publish_result": {
+    "tiktok": "published https://www.tiktok.com/@uploadknowledge/video/7725283529684208927",
+    "youtube": "ERROR: Metricool Free plan: 4 YouTube videos a month",
+    "checked": "2026-12-31"
+   }
   },
   {
    "slug": "ashurbanipal-library",
-   "status": "held",
+   "status": "scheduled",
    "date": "2026-12-30",
-   "scheduled_for": null,
+   "scheduled_for": "2026-12-31T18:00:00-08:00",
    "format": "countdown",
    "style": {
     "grade": "dusk",
@@ -562,9 +585,19 @@
    "setting": "Nineveh, Assyria, 7th century BC to today: a magenta-orange dusk over the city mound on the Tigris (crenellated mud-brick walls, a palace with glazed frieze, palms in silhouette); a library room of wall niches stacked with clay tablets; a palace hall with carved stone reliefs and a gilded throne; scribes on reed mats; a close-up of a reed pressing wet clay; the city glowing and smoking at dusk (no fighting); a potter's kiln at dusk; collapsing mud-brick walls; a soil cross-section of the buried mound; a time-lapse of sun, moon and a shepherd over the grassy mound; a sunny 1850s dig with local workers and crates; a dim, daylit 1872 British Museum room with planks on trestles and grey window light (no gas lamps); a flood story drawn as a boat on a mountain and a bird over water; a museum case today",
    "stats_72h": null,
    "title": "A burned library we can still read",
-   "video_url": null,
-   "posts": [],
-   "stats_note": "Held 2026-12-30: GitHub Actions never started a job (scout run queued 60 min then cancelled; render run 52819107845 queued 32 min then cancelled; render run 52824616450 still queued after 46 min). Script, fact-check (PASS), voiceover, music, storyboard and scenes are done and stills checked. To finish: when render 52824616450 (or a new one) completes, run qa.py, look at the contact sheet, then schedule for the next free 18:00 slot."
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-52824616450/ashurbanipal-library-v1.mp4",
+   "posts": [
+    {
+     "network": "tiktok"
+    },
+    {
+     "network": "youtube",
+     "channel": "UCi8oDinmbnVPe4XwDAzXGIA"
+    }
+   ],
+   "stats_note": "Held 2026-12-30 (Actions queue stalled); render 52824616450 finished later that day. 2026-12-31: qa.py PASS (68.8 s, -14.1 LUFS), contact sheet passed by eye, scheduled TikTok + YouTube Shorts for Dec 31 18:00 PT. YouTube may fail: the last three YouTube uploads errored (quota / Metricool Free plan 4 videos a month).",
+   "metricool_post_id": 496646576,
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-9075455152897439180"
   }
  ]
 }
