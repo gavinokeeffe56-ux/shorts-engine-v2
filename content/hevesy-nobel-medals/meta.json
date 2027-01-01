@@ -31,5 +31,11 @@
   "qa": "pass",
   "duration": 74.8,
   "why_not_shipped": "74.8 s is over the 61-68 s target (Harrison read slower than 2.8 words/s, with long mid-sentence pauses); white captions hard to read over the pale lab walls"
+ },
+ "render_v2": {
+  "run": 53185822337,
+  "qa": "pass",
+  "duration": 69.9,
+  "why_not_shipped": "69.9 s, still over the 61-68 s target; captions now legible"
  }
 }
