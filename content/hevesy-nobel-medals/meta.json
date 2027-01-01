@@ -1,7 +1,7 @@
 {
  "title": "Two Nobel Prizes hidden in a flask of acid",
  "tiktok_title": "In 1940, two Nobel Prizes vanished. Their hiding place was a flask of acid",
- "youtube_title": "Two Nobel Prizes hidden in a flask of acid #shorts",
+ "youtube_title": "In 1940, two Nobel Prizes vanished. Their hiding place was a flask of acid #shorts",
  "caption": "In 1940, two gold Nobel medals in Copenhagen had to disappear, fast. A chemist found the strangest hiding place in the building. #history #chemistry #nobelprize #sciencehistory #historytok",
  "first_comment": "Those medals were 23-carat gold, about 66 mm across and around 200 g each, so dissolving them took a while. Would you have checked the orange flask?",
  "youtube_tags": [
@@ -25,7 +25,7 @@
  ],
  "hook_scores": "10 hooks scored on specificity, curiosity gap, stakes, 2-second clarity and opening picture (max 25): 'two Nobel Prizes vanished... hiding place was a flask of acid' 22; 'best hiding place was a flask of orange acid' 20 (no date or stakes); 'dissolved two Nobel Prizes to save them' 20 (closest to the trigger video's line, so not used); 'the Nazis searched for gold and missed a flask' 18 (a search is disputed in sources); 'two gold medals, one shelf, five years' 17; 'the chemist who made two Nobel Prizes disappear' 17; 'why a Nobel Prize turned orange' 16; 'gold you could pour' 15; 'Niels Bohr's strangest hiding place' 15 (Bohr's role varies by source); 'a chemistry trick that beat an army' 13 (overclaims).",
  "word_count": 189,
- "est_seconds": 67,
+ "est_seconds": 65,
  "render_v1": {
   "run": 53184548392,
   "qa": "pass",
@@ -37,5 +37,43 @@
   "qa": "pass",
   "duration": 69.9,
   "why_not_shipped": "69.9 s, still over the 61-68 s target; captions now legible"
- }
+ },
+ "factcheck": "independent agent, 2 rounds: 19 narration sentences, 2 caption maps, 8 cards, 21 shots, 5 post items. Round 1: 3 FIX ('too obvious' -> 'too risky'; shot 5 stamp on the rule not a parcel; shot 21 no flask) + 1 note (route from Germany, not Berlin). Round 2: all 4 PASS. See factcheck.md.",
+ "credits": {
+  "higgsfield": 14.2,
+  "vidiq": 5,
+  "virlo": 0
+ },
+ "credits_note": "voiceover 3.3 (Harrison, 1,117 characters) + music copenhagen_flask 10.9 (both priced with estimate_audio_cost first); no new SFX. vidIQ: one outlier search (5).",
+ "render_run": 53187011697,
+ "qa": {
+  "pass": true,
+  "fails": [],
+  "notes": [
+   "duration 67.80s",
+   "loudness -14.0 LUFS",
+   "true peak -1.5 dBTP",
+   "black stretches: none",
+   "frozen picture at: none",
+   "caption words starting inside pauses: none"
+  ],
+  "contact_sheet": "passed by eye 2027-01-01 (captions legible on the pale lab shots after the v2 shade, orange solution reads under noir, no cropping)"
+ },
+ "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-53187011697/hevesy-nobel-medals-v3.mp4",
+ "duration": 67.8,
+ "posts": [
+  {
+   "network": "tiktok",
+   "metricool_post_id": 498227414,
+   "scheduled": "2027-01-01T18:00:00-08:00",
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=1233096428566300233"
+  },
+  {
+   "network": "youtube",
+   "channel": "UCi8oDinmbnVPe4XwDAzXGIA",
+   "metricool_post_id": 498227414,
+   "scheduled": "2027-01-01T18:00:00-08:00",
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=1233096428566300233"
+  }
+ ]
 }

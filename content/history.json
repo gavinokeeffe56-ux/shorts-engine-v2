@@ -609,9 +609,9 @@
   },
   {
    "slug": "hevesy-nobel-medals",
-   "status": "planned",
+   "status": "scheduled",
    "date": "2027-01-01",
-   "scheduled_for": null,
+   "scheduled_for": "2027-01-01T18:00:00-08:00",
    "format": "unlikely-hero",
    "style": {
     "grade": "noir",
@@ -627,7 +627,20 @@
    "region": "Europe",
    "setting": "Copenhagen, April 1940 to 1945, then Stockholm: a pre-dawn lab bench with an open velvet medal case; a physics institute laboratory with tiled lower walls, wooden benches, shelves of reagent bottles and a tall window onto red-brick gables and a copper-green spire; a cold grey cobbled street with troops in plain grey-green silhouettes (no insignia); a walled institute garden with a spade; a wood-panelled study for the two physicists; a generic 1930s office notice; parchment maps (Germany to Copenhagen, Copenhagen to Stockholm); the empty lab at night in moonlight; a spring-daylight doorway; a mint workshop with a screw press; a warm Stockholm study with snow outside",
    "stats_72h": null,
-   "title": "Two Nobel Prizes hidden in a flask of acid"
+   "title": "Two Nobel Prizes hidden in a flask of acid",
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-53187011697/hevesy-nobel-medals-v3.mp4",
+   "posts": [
+    {
+     "network": "tiktok"
+    },
+    {
+     "network": "youtube",
+     "channel": "UCi8oDinmbnVPe4XwDAzXGIA"
+    }
+   ],
+   "metricool_post_id": 498227414,
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=1233096428566300233",
+   "stats_note": "v1 74.8 s and v2 69.9 s passed qa.py but ran over the 61-68 s target; v3 (tempo 1.16, pauses capped at 0.35 s) 67.8 s, qa PASS, contact sheet passed by eye."
   }
  ]
 }
