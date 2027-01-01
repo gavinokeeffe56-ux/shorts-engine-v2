@@ -598,6 +598,28 @@
    "stats_note": "Held 2026-12-30 (Actions queue stalled); render 52824616450 finished later that day. 2026-12-31: qa.py PASS (68.8 s, -14.1 LUFS), contact sheet passed by eye, scheduled TikTok + YouTube Shorts for Dec 31 18:00 PT. YouTube may fail: the last three YouTube uploads errored (quota / Metricool Free plan 4 videos a month).",
    "metricool_post_id": 496646576,
    "planner_url": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-9075455152897439180"
+  },
+  {
+   "slug": "hevesy-nobel-medals",
+   "status": "planned",
+   "date": "2027-01-01",
+   "scheduled_for": null,
+   "format": "unlikely-hero",
+   "style": {
+    "grade": "noir",
+    "captions": "chunk",
+    "transition": "whip",
+    "cards": "stamp",
+    "punch": 1.0
+   },
+   "music": "copenhagen_flask (new)",
+   "narrator": "Harrison",
+   "tone": "triumphant",
+   "era": "modern",
+   "region": "Europe",
+   "setting": "Copenhagen, April 1940 to 1945, then Stockholm: a pre-dawn lab bench with an open velvet medal case; a physics institute laboratory with tiled lower walls, wooden benches, shelves of reagent bottles and a tall window onto red-brick gables and a copper-green spire; a cold grey cobbled street with troops in plain grey-green silhouettes (no insignia); a walled institute garden with a spade; a wood-panelled study for the two physicists; a generic 1930s office notice; parchment maps (Germany to Copenhagen, Copenhagen to Stockholm); the empty lab at night in moonlight; a spring-daylight doorway; a mint workshop with a screw press; a warm Stockholm study with snow outside",
+   "stats_72h": null,
+   "title": "Two Nobel Prizes hidden in a flask of acid"
   }
  ]
 }
