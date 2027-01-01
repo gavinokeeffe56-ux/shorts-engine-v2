@@ -1,0 +1,268 @@
+{
+ "id": "earthrise",
+ "title": "They went to photograph the Moon. Earth stole the show.",
+ "format": "paradox",
+ "style": {
+  "grade": "vivid",
+  "captions": "chunk",
+  "transition": "slide",
+  "cards": "gold",
+  "punch": 0.9
+ },
+ "voiceover": {
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261223_184307_862f9b17-fa52-48c7-aae8-c27e1b67f892.mp3",
+  "voice": "Sterling",
+  "tempo": 1.13,
+  "maxPause": 0.4
+ },
+ "music": {
+  "track": "lunar_wonder",
+  "volume": 0.16,
+  "endVolume": 0.4
+ },
+ "minSeconds": 61.5,
+ "narration": "On Christmas Eve, nineteen sixty-eight, three men circled the Moon with cameras... and the photo everyone remembers was of Earth. Apollo Eight was the first crew ever to orbit the Moon. Ten times around. Bill Anders had the cameras. His job: photograph the grey surface below, including possible landing sites. Three times, the Earth rose over the Moon's edge... and nobody saw it. The ship was facing the wrong way. On the fourth orbit, Frank Borman rolled the ship, as planned. And there it was, in Anders' window. A blue and white world, rising. \"Oh my God,\" Anders said. \"Look at that picture over there!\" Borman joked, \"Don't take that, it's not scheduled.\" Anders took one, in black and white. Then: \"Hand me that roll of color, quick!\" Jim Lovell found the film. Click. That frame became Earthrise, one of the most famous photos in history. It's often credited with helping launch the environmental movement. Anders later said: \"We came all this way to explore the Moon, and the most important thing is that we discovered the Earth.\" Not bad, for a picture that wasn't scheduled.",
+ "captionMap": [
+  {
+   "phrase": "nineteen sixty-eight",
+   "text": "1968"
+  },
+  {
+   "phrase": "Apollo Eight",
+   "text": "Apollo 8"
+  },
+  {
+   "phrase": "Ten times",
+   "text": "10 times"
+  }
+ ],
+ "keywords": [
+  "1968,",
+  "cameras...",
+  "Earth.",
+  "first",
+  "10",
+  "grey",
+  "Three",
+  "nobody",
+  "wrong",
+  "fourth",
+  "rolled",
+  "blue",
+  "rising.",
+  "God,",
+  "joked,",
+  "scheduled.",
+  "black",
+  "color,",
+  "Click.",
+  "Earthrise,",
+  "famous",
+  "environmental",
+  "discovered",
+  "scheduled."
+ ],
+ "shots": [
+  {
+   "scene": "OrbitApproach",
+   "at": "On Christmas Eve,",
+   "card": [
+    "DEC 24, 1968",
+    "APOLLO 8"
+   ],
+   "note": "the Apollo ship glides over a grey scrolling Moon under a starfield; slow pull out"
+  },
+  {
+   "scene": "EarthTease",
+   "at": "and the photo",
+   "beats": {
+    "earth": "Earth."
+   },
+   "note": "Earth over the lunar horizon; white viewfinder corners snap around it on 'Earth' with a flash"
+  },
+  {
+   "scene": "TrajectoryChart",
+   "at": "Apollo Eight was",
+   "card": [
+    "FIRST CREW",
+    "TO ORBIT THE MOON"
+   ],
+   "note": "blueprint-grid chart: a gold route draws from Earth to the Moon, a tiny ship flying it"
+  },
+  {
+   "scene": "TenOrbits",
+   "at": "Ten times around.",
+   "card": [
+    "10 ORBITS"
+   ],
+   "note": "the ship loops the Moon; ten tally bars light up gold"
+  },
+  {
+   "scene": "CabinCameras",
+   "at": "Bill Anders had",
+   "card": [
+    "HASSELBLAD CAMERAS",
+    "LANDING-SITE PHOTOS"
+   ],
+   "note": "cabin, zero-g: Anders with a camera, a long-lens camera and film magazines float; Borman and Lovell either side"
+  },
+  {
+   "scene": "SurfacePhotos",
+   "at": "His job: photograph",
+   "note": "through the viewfinder: grey surface scrolls by, a dashed gold landing-site ring slides through, shutter blinks"
+  },
+  {
+   "scene": "UnseenRises",
+   "at": "Three times, the",
+   "card": [
+    "ORBITS 1, 2, 3",
+    "EARTH RISES, UNSEEN"
+   ],
+   "note": "outside: the ship points nose-down at the surface, its window light on the ground, while Earth climbs behind it"
+  },
+  {
+   "scene": "FacingWrongWay",
+   "at": "The ship was",
+   "note": "inside: all three look down at the grey Moon in the main window; a tiny Earth glimmers in a porthole behind them"
+  },
+  {
+   "scene": "RollManeuver",
+   "at": "On the fourth",
+   "card": [
+    "ORBIT 4",
+    "JUST AFTER 10:30 AM, HOUSTON TIME"
+   ],
+   "note": "the ship rotates under a gold curved arrow"
+  },
+  {
+   "scene": "WindowEarth",
+   "at": "And there it",
+   "note": "close on Anders at the window; Earth slides into view, blue light grows on his face"
+  },
+  {
+   "scene": "EarthriseHero",
+   "at": "A blue and",
+   "note": "full-frame Earthrise, slow push in"
+  },
+  {
+   "scene": "AndersWow",
+   "at": "\"Oh my God,\"",
+   "note": "Anders points at the window, shocked; Lovell turns, delighted"
+  },
+  {
+   "scene": "BormanJoke",
+   "at": "Borman joked,",
+   "note": "Borman laughing, wagging a finger, the ring-bound flight plan floating beside him; Anders laughing"
+  },
+  {
+   "scene": "BlackWhiteShot",
+   "at": "Anders took one,",
+   "beats": {
+    "click": "one,"
+   },
+   "note": "long-lens camera at the window flashes; a black-and-white print slides in"
+  },
+  {
+   "scene": "FilmScramble",
+   "at": "Then: \"Hand me",
+   "card": [
+    "250 MM LENS",
+    "COLOR FILM"
+   ],
+   "note": "Lovell grabs at a cloud of tumbling film magazines"
+  },
+  {
+   "scene": "ColorClick",
+   "at": "Jim Lovell found",
+   "beats": {
+    "click": "Click."
+   },
+   "note": "Lovell tosses a gold-taped magazine to Anders; the camera flashes on 'Click'"
+  },
+  {
+   "scene": "EarthrisePrint",
+   "at": "That frame became",
+   "card": [
+    "\"EARTHRISE\"",
+    "DEC 24, 1968"
+   ],
+   "note": "the colour print develops from dark, gold rings behind"
+  },
+  {
+   "scene": "PhotoEverywhere",
+   "at": "It's often credited",
+   "note": "a sunny park: a crowd holds up placards of the Earthrise picture"
+  },
+  {
+   "scene": "AndersQuote",
+   "at": "Anders later said:",
+   "note": "Anders at a window, calm and smiling, the small Earth outside"
+  },
+  {
+   "scene": "TinyEarthWide",
+   "at": "and the most",
+   "note": "slow pull back: a vast grey Moon and one small blue Earth, the ship crossing"
+  },
+  {
+   "scene": "EndFrame",
+   "at": "Not bad, for",
+   "note": "the Earthrise again with the ship crossing; viewfinder corners snap and flash, looping to the opening"
+  }
+ ],
+ "sfx": [
+  {
+   "id": "whoosh",
+   "at": "On Christmas Eve,",
+   "offset": 0,
+   "volume": 0.2
+  },
+  {
+   "id": "impact",
+   "at": "Earth.",
+   "offset": 0,
+   "volume": 0.32
+  },
+  {
+   "id": "whoosh",
+   "at": "Three times, the",
+   "offset": -0.15,
+   "volume": 0.22
+  },
+  {
+   "id": "whoosh",
+   "at": "On the fourth",
+   "offset": -0.15,
+   "volume": 0.25
+  },
+  {
+   "id": "impact",
+   "at": "rising.",
+   "offset": 0,
+   "volume": 0.28
+  },
+  {
+   "id": "shutter",
+   "at": "one,",
+   "offset": 0,
+   "volume": 0.5
+  },
+  {
+   "id": "shutter",
+   "at": "Click.",
+   "offset": 0,
+   "volume": 0.55
+  },
+  {
+   "id": "impact",
+   "at": "Earthrise,",
+   "offset": 0,
+   "volume": 0.3
+  },
+  {
+   "id": "shutter",
+   "at": "Not bad,",
+   "offset": 1.2,
+   "volume": 0.4
+  }
+ ]
+}

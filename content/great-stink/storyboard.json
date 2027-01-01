@@ -1,0 +1,319 @@
+{
+ "id": "great-stink",
+ "title": "London went to war with a smell and beat cholera",
+ "format": "paradox",
+ "style": {
+  "grade": "dusk",
+  "captions": "boxed",
+  "transition": "cut",
+  "cards": "stamp",
+  "punch": 1.1
+ },
+ "voiceover": {
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261227_185619_14800646-f2f6-4168-af5e-849dfa4a4843.mp3",
+  "voice": "Sterling",
+  "tempo": 1.12,
+  "maxPause": 0.4
+ },
+ "music": {
+  "track": "thames_stink",
+  "volume": 0.16,
+  "endVolume": 0.4
+ },
+ "minSeconds": 61.5,
+ "narration": "In eighteen fifty-eight, London went to war with a smell... and beat cholera instead. That summer was blazing hot, and the River Thames was full of sewage. New flushing toilets sent waste straight into it. People called it the Great Stink. And right on the riverbank sat Parliament. MPs soaked their curtains in chloride of lime to block the smell. Most experts believed cholera spread through bad air. To them, the stink itself could kill. One doctor, John Snow, had shown it really spread through dirty water. Hardly anyone in power believed him, and that June, he died. Then Parliament panicked. A sewer bill became law in just eighteen days. Engineer Joseph Bazalgette built over eighty miles of giant brick tunnels, fed by eleven hundred miles of street sewers. Three hundred and eighteen million bricks. They were meant to carry the stink away. But they also kept sewage out of the drinking water. In eighteen sixty-six, cholera struck one last time... killing thousands in East London, where the sewers weren't finished. Those tunnels still work today. London got the right cure... for the wrong reason.",
+ "captionMap": [
+  {
+   "phrase": "eighteen fifty-eight,",
+   "text": "1858,"
+  },
+  {
+   "phrase": "eighteen days.",
+   "text": "18 days."
+  },
+  {
+   "phrase": "eleven hundred",
+   "text": "1,100"
+  },
+  {
+   "phrase": "Three hundred and eighteen million",
+   "text": "318 million"
+  },
+  {
+   "phrase": "eighteen sixty-six,",
+   "text": "1866,"
+  }
+ ],
+ "keywords": [
+  "1858,",
+  "smell...",
+  "cholera",
+  "Thames",
+  "toilets",
+  "Stink.",
+  "Parliament.",
+  "curtains",
+  "lime",
+  "air.",
+  "kill.",
+  "Snow,",
+  "water.",
+  "died.",
+  "panicked.",
+  "18 days.",
+  "Bazalgette",
+  "1,100",
+  "318 million",
+  "drinking",
+  "1866,",
+  "finished.",
+  "today.",
+  "wrong",
+  "reason."
+ ],
+ "shots": [
+  {
+   "scene": "StinkOpen",
+   "at": "In eighteen fifty-eight,",
+   "note": "wide Thames in summer heat haze from riverside wooden stairs and a wharf, brown low water, green stink wisps curling toward the Palace of Westminster; a top-hatted gent on the river stairs pinches his nose; slow push",
+   "card": [
+    "1858",
+    "LONDON"
+   ]
+  },
+  {
+   "scene": "CholeraBeat",
+   "at": "and beat cholera",
+   "note": "a magnified round lens over a glass of river water: comma-shaped cholera germs wriggle; on 'instead' a red stamp BEATEN slams and the germs scatter",
+   "beats": {
+    "stamp": "instead."
+   }
+  },
+  {
+   "scene": "BlazingSun",
+   "at": "That summer was",
+   "note": "a white-hot sun over London rooftops, a thermometer creeping up, heat shimmer; the river shrinks, exposing mudbanks and a sewer outfall pouring in",
+   "beats": {
+    "sewage": "sewage."
+   }
+  },
+  {
+   "scene": "FlushToilet",
+   "at": "New flushing toilets",
+   "note": "a plain Victorian water closet with a wooden seat and a high cistern; a hand pulls the chain, water rushes; a cutaway pipe carries it down and out to the river",
+   "beats": {
+    "pull": "flushing",
+    "out": "straight"
+   }
+  },
+  {
+   "scene": "BridgeCrowd",
+   "at": "People called it",
+   "note": "a crowded bridge over the Thames, people in bonnets and top hats holding handkerchiefs to their noses, a horse shaking its head; green wisps drifting up",
+   "card": [
+    "THE GREAT STINK",
+    "SUMMER 1858"
+   ]
+  },
+  {
+   "scene": "ParliamentRiver",
+   "at": "And right on",
+   "note": "the Gothic Palace of Westminster seen from the river, clock tower top in scaffolding; a big green stink cloud rolls slowly toward its windows"
+  },
+  {
+   "scene": "CurtainSoak",
+   "at": "MPs soaked their",
+   "note": "a tall-windowed committee room: two clerks dunk long curtains in a bucket marked CHLORIDE OF LIME and hang them dripping; an MP watches with a handkerchief over his nose",
+   "beats": {
+    "dunk": "soaked",
+    "hang": "block"
+   }
+  },
+  {
+   "scene": "MiasmaBelief",
+   "at": "Most experts believed",
+   "note": "three Victorian doctors in top hats point at a green cloud drawn like a diagram, arrows from the cloud into a man's nose; a sign reads BAD AIR",
+   "card": [
+    "MIASMA",
+    "THE 'BAD AIR' THEORY"
+   ]
+  },
+  {
+   "scene": "StinkKill",
+   "at": "To them, the",
+   "note": "night street: a green stink wisp snakes along the cobbles past a gas lamp and curls around a shuttered house; the lamp flickers",
+   "beats": {
+    "curl": "kill."
+   }
+  },
+  {
+   "scene": "SnowStudy",
+   "at": "One doctor, John",
+   "note": "a candlelit study: a clean-shaven doctor at a desk studies a street map marked with stacked black bars around one pump",
+   "card": [
+    "JOHN SNOW",
+    "DOCTOR, 1813-1858"
+   ]
+  },
+  {
+   "scene": "WaterPump",
+   "at": "had shown it",
+   "note": "a cast-iron street water pump in Soho; a cup fills; a magnified inset (not held by Snow) shows comma-shaped germs in the water",
+   "beats": {
+    "lens": "dirty"
+   }
+  },
+  {
+   "scene": "EmptyChair",
+   "at": "Hardly anyone in",
+   "note": "officials in top hats turn their backs and walk away; cut inside: the doctor's empty chair by the desk, his candle gutters out on 'died'",
+   "beats": {
+    "out": "died."
+   }
+  },
+  {
+   "scene": "PanicHall",
+   "at": "Then Parliament panicked.",
+   "note": "a corridor in Parliament: MPs rush past in a crowd, papers flying, handkerchiefs over faces"
+  },
+  {
+   "scene": "BillStamp",
+   "at": "A sewer bill",
+   "note": "a parliamentary bill on a table; calendar pages flip fast from 1 to 18; a red stamp slams LAW on the bill",
+   "card": [
+    "18 DAYS",
+    "BILL TO LAW"
+   ],
+   "beats": {
+    "flip": "law",
+    "stamp": "eighteen days."
+   }
+  },
+  {
+   "scene": "Bazalgette",
+   "at": "Engineer Joseph Bazalgette",
+   "note": "a construction trench: a slight, slim engineer with a big moustache and a rolled plan stands over a huge egg-shaped brick sewer being built, navvies laying bricks, a crane swinging",
+   "card": [
+    "80+ MILES",
+    "OF TUNNELS"
+   ]
+  },
+  {
+   "scene": "SewerLines",
+   "at": "fed by eleven",
+   "note": "a parchment map of London with the Thames; the new intercepting sewer lines draw themselves along both banks toward the east, hundreds of thin street sewers branch in",
+   "card": [
+    "1,100 MILES",
+    "OF STREET SEWERS"
+   ],
+   "beats": {
+    "branches": "eleven hundred"
+   }
+  },
+  {
+   "scene": "BrickPile",
+   "at": "Three hundred and",
+   "note": "a mountain of bricks stacking higher and higher beside workers, a counter ticking up; a cart of bricks rolls in",
+   "card": [
+    "318 MILLION",
+    "BRICKS"
+   ]
+  },
+  {
+   "scene": "TunnelFlow",
+   "at": "They were meant",
+   "note": "inside a finished brick tunnel lit by lanterns: dirty water flows away into the dark, green wisps are pulled along with it"
+  },
+  {
+   "scene": "CleanWater",
+   "at": "But they also",
+   "note": "a kitchen tap or street standpipe pours clear water into a glass; on 'drinking' a lens shows clean water, no germs",
+   "beats": {
+    "clear": "drinking"
+   }
+  },
+  {
+   "scene": "EastEnd1866",
+   "at": "In eighteen sixty-six,",
+   "note": "an East London street of narrow brick houses in grey light, a communal water-company standpipe (tap on a post) and open gutter, shutters closed, a doctor's bag on a step",
+   "card": [
+    "1866",
+    "LAST EPIDEMIC"
+   ]
+  },
+  {
+   "scene": "ConnectMap",
+   "at": "killing thousands in",
+   "note": "the parchment map again: the sewer network glows gold across most of London, but a broad area of the East End stays unlit and is circled red",
+   "beats": {
+    "circle": "finished."
+   }
+  },
+  {
+   "scene": "TunnelToday",
+   "at": "Those tunnels still",
+   "note": "the same brick tunnel today: a sewer worker in a hard hat, orange hi-vis and headlamp walks along a ledge, torch beam on the old bricks",
+   "card": [
+    "STILL IN USE",
+    "TODAY"
+   ]
+  },
+  {
+   "scene": "RightCure",
+   "at": "London got the",
+   "note": "the opening river view (wharf and river stairs) at dusk, the Thames calm, Palace of Westminster silhouetted, no stink; the gent lowers his handkerchief and smiles; on 'wrong reason' one last tiny green wisp puffs up",
+   "beats": {
+    "wisp": "wrong"
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "id": "impact",
+   "at": "beat cholera instead"
+  },
+  {
+   "id": "whoosh",
+   "at": "People called it"
+  },
+  {
+   "id": "wind",
+   "at": "And right on",
+   "volume": 0.3
+  },
+  {
+   "id": "impact",
+   "at": "To them, the"
+  },
+  {
+   "id": "whoosh",
+   "at": "Then Parliament panicked."
+  },
+  {
+   "id": "impact",
+   "at": "law in just"
+  },
+  {
+   "id": "stone_step",
+   "at": "Three hundred and",
+   "volume": 0.4
+  },
+  {
+   "id": "waves",
+   "at": "They were meant",
+   "volume": 0.3
+  },
+  {
+   "id": "impact",
+   "at": "sewers weren't finished."
+  },
+  {
+   "id": "whoosh",
+   "at": "Those tunnels still"
+  },
+  {
+   "id": "impact",
+   "at": "for the wrong"
+  }
+ ]
+}

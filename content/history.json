@@ -1,0 +1,633 @@
+{
+ "episodes": [
+  {
+   "slug": "armada",
+   "date": "2026-12-17",
+   "title": "The Spanish Armada lost to 8 burning ships and the weather",
+   "format": "paradox",
+   "style": {
+    "grade": "classic",
+    "captions": "pop",
+    "transition": "whip",
+    "cards": "gold",
+    "punch": 1
+   },
+   "music": "epic_naval",
+   "narrator": "Harrison",
+   "tone": "dramatic",
+   "era": "early modern",
+   "region": "Europe",
+   "setting": "night sea, storms, parchment maps",
+   "status": "scheduled",
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-49976868977/armada-v5.mp4",
+   "posts": [
+    {
+     "network": "tiktok",
+     "metricool_id": 473537187,
+     "scheduled": "2026-12-17T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6777569399453955784"
+    },
+    {
+     "network": "youtube",
+     "metricool_id": 473537187,
+     "scheduled": "2026-12-17T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6777569399453955784"
+    }
+   ],
+   "stats_72h": {
+    "network": "tiktok",
+    "views": 41,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "checked": "2026-12-25"
+   },
+   "stats_note": "Read 2026-12-21 (about 88 h after posting); Metricool showed the same 41 views on Dec 20, so its count may lag."
+  },
+  {
+   "slug": "mansa-musa",
+   "date": "2026-12-17",
+   "title": "Gold got cheap in Cairo for about 12 years. The cause was one visitor",
+   "format": "hidden-reason",
+   "style": {
+    "grade": "vivid",
+    "captions": "chunk",
+    "transition": "zoom",
+    "cards": "parchment",
+    "punch": 1.1
+   },
+   "music": "desert_caravan (new)",
+   "narrator": "Harrison",
+   "tone": "wry",
+   "era": "medieval",
+   "region": "Africa",
+   "setting": "Sahara caravan, Mali court, Cairo market by day, dusk ending",
+   "status": "scheduled",
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-50133264503/mansa-musa-v1.mp4",
+   "posts": [
+    {
+     "network": "tiktok",
+     "metricool_id": 473535389,
+     "scheduled": "2026-12-18T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6027008422837402111"
+    },
+    {
+     "network": "youtube",
+     "metricool_id": 473535389,
+     "scheduled": "2026-12-18T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6027008422837402111"
+    }
+   ],
+   "stats_72h": {
+    "network": "tiktok",
+    "views": 99,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "checked": "2026-12-25"
+   },
+   "networks_note": "TikTok and YouTube Shorts (owner approved the connected YouTube channel for this episode); no Instagram connected.",
+   "stats_note": "2026-12-21: TikTok views so far 99 (0 likes, comments, shares) per Metricool, unchanged from Dec 20; 72-hour mark not reached at this run."
+  },
+  {
+   "slug": "rosetta-stone",
+   "date": "2026-12-18",
+   "title": "This broken stone let us read hieroglyphs again",
+   "format": "one-object",
+   "style": {
+    "grade": "sepia",
+    "captions": "boxed",
+    "transition": "cut",
+    "cards": "stamp",
+    "punch": 0.9
+   },
+   "music": "dark_mystery",
+   "narrator": "Harrison",
+   "tone": "mysterious",
+   "era": "early modern",
+   "region": "Africa",
+   "setting": "Nile delta fort at Rashid 1799, Alexandria quay 1801, London and Paris studies by candlelight, Memphis temple 196 BC, museum glass today",
+   "status": "scheduled",
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-50375432367/rosetta-stone-v4.mp4",
+   "posts": [
+    {
+     "network": "tiktok",
+     "metricool_id": 475056920,
+     "scheduled": "2026-12-19T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-3451866983872247654"
+    }
+   ],
+   "stats_72h": {
+    "network": "tiktok",
+    "views": 102,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "checked": "2026-12-25"
+   },
+   "networks_note": "TikTok only: the brand's connected YouTube channel is the excluded one; no Instagram connected.",
+   "stats_note": "2026-12-21: TikTok views so far 102 (0 likes, comments, shares) per Metricool, unchanged from Dec 20; 72-hour mark not reached at this run."
+  },
+  {
+   "slug": "hachiko",
+   "date": "2026-12-19",
+   "title": "Shibuya got a statue of a dog. The dog came to see it",
+   "format": "unlikely-hero",
+   "style": {
+    "grade": "dusk",
+    "captions": "pop",
+    "transition": "slide",
+    "cards": "gold",
+    "punch": 0.8
+   },
+   "music": "tender_waiting (new)",
+   "narrator": "Sterling",
+   "tone": "dramatic",
+   "era": "modern",
+   "region": "Asia",
+   "setting": "1920s-30s Tokyo: wooden Shibuya station at dusk, electric and steam trains, tiled-roof streets, seasons turning, a foundry and wartime furnace, neon Shibuya today, a university campus under ginkgo trees",
+   "status": "scheduled",
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-50526271643/hachiko-v1.mp4",
+   "posts": [
+    {
+     "network": "tiktok",
+     "metricool_id": 476203437,
+     "scheduled": "2026-12-20T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-1032423563705627040"
+    }
+   ],
+   "stats_72h": {
+    "network": "tiktok",
+    "views": 83,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "checked": "2026-12-25"
+   },
+   "networks_note": "TikTok only: the brand's connected YouTube channel is the excluded one; no Instagram connected.",
+   "stats_note": "2026-12-21: published on TikTok Dec 20 18:00 PT; no stats in Metricool yet."
+  },
+  {
+   "slug": "moai-walked",
+   "date": "2026-12-20",
+   "title": "The islanders said their statues walked. Then a replica did",
+   "format": "myth-reality",
+   "style": {
+    "grade": "classic",
+    "captions": "chunk",
+    "transition": "zoom",
+    "cards": "stamp",
+    "punch": 1.0
+   },
+   "music": "island_walk (new)",
+   "narrator": "Harrison",
+   "tone": "mysterious",
+   "era": "medieval",
+   "region": "Oceania",
+   "setting": "Rapa Nui: coastal ahu by day, a starry mana night, sled-and-logs guess, the moai roads map, fallen road statues, a 2012 field test with a concrete copy, a kitchen fridge gag, a study desk, golden-hour coast",
+   "status": "scheduled",
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-50666921254/moai-walked-v2.mp4",
+   "posts": [
+    {
+     "network": "tiktok",
+     "metricool_id": 477680862,
+     "scheduled": "2026-12-21T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=4767143700292650075"
+    },
+    {
+     "network": "youtube",
+     "metricool_id": 477680862,
+     "scheduled": "2026-12-21T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=4767143700292650075"
+    }
+   ],
+   "stats_72h": {
+    "network": "tiktok",
+    "views": 48,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "checked": "2026-12-25"
+   },
+   "networks_note": "TikTok and YouTube Shorts: owner asked to post this episode to the connected YouTube channel (one-off exception to the RUN.md rule); no Instagram connected."
+  },
+  {
+   "slug": "inca-chasqui",
+   "date": "2026-12-21",
+   "title": "How the Inca emperor got fresh fish in the mountains",
+   "format": "map-race",
+   "style": {
+    "grade": "vivid",
+    "captions": "boxed",
+    "transition": "whip",
+    "cards": "parchment",
+    "punch": 1.1
+   },
+   "music": "andean_run (new)",
+   "narrator": "Harrison",
+   "tone": "triumphant",
+   "era": "early modern",
+   "region": "Americas",
+   "setting": "Inca Peru around 1500: high-altitude cobalt sky, snow peaks, fitted-stone Cusco terraces, thatched relay huts, stone road, a Pacific beach at dawn, coastal desert, a grass bridge over a canyon, a painted relief map of southern Peru; one Jesuit priest's writing desk by day; a museum case; golden-hour ridge ending",
+   "status": "scheduled",
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-50874926981/inca-chasqui-v1.mp4",
+   "posts": [
+    {
+     "network": "tiktok",
+     "metricool_id": 479154035,
+     "scheduled": "2026-12-22T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-5802666872573834385"
+    },
+    {
+     "network": "youtube",
+     "metricool_id": 479154035,
+     "scheduled": "2026-12-22T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-5802666872573834385"
+    }
+   ],
+   "stats_72h": {
+    "network": "tiktok",
+    "views": 88,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "checked": "2026-12-26",
+    "url": "https://www.tiktok.com/@uploadknowledge/video/7722313943087140127"
+   },
+   "networks_note": "TikTok and YouTube Shorts (approved channel UCi8oDinmbnVPe4XwDAzXGIA confirmed connected); no Instagram connected."
+  },
+  {
+   "slug": "first-christmas-card",
+   "date": "2026-12-22",
+   "title": "The first Christmas card was a way out of writing letters",
+   "format": "one-object",
+   "style": {
+    "grade": "sepia",
+    "captions": "pop",
+    "transition": "zoom",
+    "cards": "gold",
+    "punch": 1.0
+   },
+   "music": "victorian_card (new)",
+   "narrator": "Harrison",
+   "tone": "wry",
+   "era": "modern",
+   "region": "Europe",
+   "setting": "London, December 1843: snowy gaslit streets at night, warm candlelit interiors (a cluttered study, a skylit artist's studio, a lithographic print shop, a shop window), a post office counter, a temperance meeting; an 1880s parlour; a modern museum case and auction room for the ending",
+   "status": "scheduled",
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-51142923256/first-christmas-card-v1.mp4",
+   "posts": [
+    {
+     "network": "tiktok",
+     "metricool_id": 481089376,
+     "scheduled": "2026-12-23T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=92432413472735716"
+    },
+    {
+     "network": "youtube",
+     "metricool_id": 481089376,
+     "scheduled": "2026-12-23T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=92432413472735716"
+    }
+   ],
+   "stats_72h": {
+    "network": "tiktok",
+    "views": 50,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "checked": "2026-12-27",
+    "url": "https://www.tiktok.com/@uploadknowledge/video/7722685105856089375"
+   },
+   "networks_note": "TikTok and YouTube Shorts (approved channel UCi8oDinmbnVPe4XwDAzXGIA confirmed connected); no Instagram connected."
+  },
+  {
+   "slug": "earthrise",
+   "date": "2026-12-23",
+   "title": "They went to photograph the Moon. Earth stole the show.",
+   "format": "paradox",
+   "style": {
+    "grade": "vivid",
+    "captions": "chunk",
+    "transition": "slide",
+    "cards": "gold",
+    "punch": 0.9
+   },
+   "music": "lunar_wonder (new)",
+   "narrator": "Sterling",
+   "tone": "dramatic",
+   "era": "modern",
+   "region": "Americas",
+   "setting": "Lunar orbit, Christmas Eve 1968: black starfield, a grey cratered Moon scrolling below, the Apollo command and service module (no lunar module), a grey-panelled cabin with blinking switches and trapezoid windows, floating film magazines and a long-lens camera, a blueprint-grid route chart, a sunny late-1960s park with Earth placards for the legacy beat",
+   "status": "scheduled",
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-51411871004/earthrise-v1.mp4",
+   "posts": [
+    {
+     "network": "tiktok",
+     "metricool_id": 482973081,
+     "scheduled": "2026-12-24T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=1587437949100311972"
+    },
+    {
+     "network": "youtube",
+     "metricool_id": 482973081,
+     "scheduled": "2026-12-24T18:00:00-08:00",
+     "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=1587437949100311972"
+    }
+   ],
+   "stats_72h": {
+    "network": "tiktok",
+    "views": 55,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "checked": "2026-12-29",
+    "url": "https://www.tiktok.com/@uploadknowledge/video/7723056452998319373"
+   },
+   "networks_note": "TikTok and YouTube Shorts (approved channel UCi8oDinmbnVPe4XwDAzXGIA confirmed connected); no Instagram connected."
+  },
+  {
+   "slug": "ming-giraffe",
+   "date": "2026-12-24",
+   "status": "scheduled",
+   "format": "unlikely-hero",
+   "style": {
+    "grade": "classic",
+    "captions": "boxed",
+    "transition": "zoom",
+    "cards": "parchment",
+    "punch": 1.0
+   },
+   "music": "ming_court (new)",
+   "narrator": "Harrison",
+   "tone": "wry",
+   "era": "medieval",
+   "region": "Asia",
+   "setting": "Ming China, 1414: a red-pillared palace hall with gold dragons, lattice screens and incense haze by warm morning light; courtiers in long robes and winged black caps; a cloud-filled sky with a scaled golden qilin; a towering nine-masted treasure junk with red battened sails on a teal sea; a parchment map of the Indian Ocean (Malindi, Aden, Mecca, Bengal, China); a painter's studio with a silk scroll; a dusk harbour of moored ships; a modern museum case and a modern zoo for the ending",
+   "title": "China's court called a giraffe a creature from legend",
+   "stats_72h": {
+    "network": "tiktok",
+    "views": 86,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "checked": "2026-12-29",
+    "url": "https://www.tiktok.com/@uploadknowledge/video/7723427421621423391"
+   },
+   "scheduled_for": "2026-12-25T18:00:00-08:00",
+   "metricool_post_id": 484713276,
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-51652921519/ming-giraffe-v2.mp4",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=1860343093046691412",
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "slug": "great-emu-war",
+   "date": "2026-12-25",
+   "status": "scheduled",
+   "title": "In 1932, Australia sent machine guns after emus",
+   "format": "countdown",
+   "style": {
+    "grade": "vivid",
+    "captions": "pop",
+    "transition": "cut",
+    "cards": "stamp",
+    "punch": 1.1
+   },
+   "music": "outback_romp (new)",
+   "narrator": "Harrison",
+   "tone": "wry",
+   "era": "modern",
+   "region": "Oceania",
+   "setting": "Western Australian wheatbelt, November 1932: hard blue sky, golden wheat paddocks, red-brown dirt tracks, a tin-roofed farmhouse with a windmill, post-and-wire fences, a farm dam with gum trees at dusk, a 1930s flatbed truck with a gun mount kicking up dust; soldiers in khaki with slouch hats; newspapers on a breakfast table; an officer's tent desk under a hurricane lamp; a coat-of-arms ending against a clear sky, then a lone emu at golden hour in the empty paddock",
+   "post_date": null,
+   "scheduled_for": "2026-12-26T18:00:00-08:00",
+   "stats_72h": {
+    "network": "tiktok",
+    "views": 91,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "checked": "2026-12-30",
+    "url": "https://www.tiktok.com/@uploadknowledge/video/7723798301400681759"
+   },
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-51833508085/great-emu-war-v1.mp4",
+   "metricool_post_id": 485910485,
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=8412947929864291502",
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "slug": "cacao-money",
+   "date": "2026-12-26",
+   "status": "scheduled",
+   "title": "Why people in old Mexico forged cacao beans",
+   "format": "hidden-reason",
+   "style": {
+    "grade": "sepia",
+    "captions": "chunk",
+    "transition": "whip",
+    "cards": "parchment",
+    "punch": 1.0
+   },
+   "music": "maize_market (new)",
+   "narrator": "Harrison",
+   "tone": "mysterious",
+   "era": "early modern",
+   "region": "Americas",
+   "setting": "Central Mexico around 1500-1550: a night workshop lit by a clay oil lamp where a cheat shapes fake beans; a hot lowland cacao grove with pods growing straight from the trunks; a vast open-air market by bright morning light (reed-mat stalls in rows, canoes on a canal, two snow-capped volcanoes on the horizon, crowds in white cotton cloaks); market stalls of tamales, tomatoes, rabbits in baskets, turkeys; a judge's mat with a painted price sheet; a noble's terrace at dusk with a woman grinding on a metate and chocolate poured from jar to jar; a colonial arcade with Spanish silver on a market counter; a modern kitchen table with a chocolate bar for the ending",
+   "stats_72h": {
+    "network": "tiktok",
+    "views": 180,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "checked": "2026-12-31",
+    "url": "https://www.tiktok.com/@uploadknowledge/video/7724169286066965790"
+   },
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-51995804501/cacao-money-v2.mp4",
+   "metricool_post_id": 487193066,
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-6581192770741583174",
+   "scheduled": "2026-12-27T18:00:00-08:00",
+   "networks": [
+    "tiktok",
+    "youtube"
+   ],
+   "duration": 67.2
+  },
+  {
+   "slug": "great-stink",
+   "date": "2026-12-27",
+   "status": "scheduled",
+   "title": "London went to war with a smell and beat cholera",
+   "format": "paradox",
+   "style": {
+    "grade": "dusk",
+    "captions": "boxed",
+    "transition": "cut",
+    "cards": "stamp",
+    "punch": 1.1
+   },
+   "music": "thames_stink (new)",
+   "narrator": "Sterling",
+   "tone": "wry",
+   "era": "modern",
+   "region": "Europe",
+   "setting": "Victorian London, summer 1858: a blazing white sun and heat haze over a low, brown Thames with exposed mudbanks and green stink wisps; a riverside with warehouses and a crowded bridge of people holding handkerchiefs to their noses; the Gothic Palace of Westminster on the river (clock tower still in scaffolding); a committee room with tall windows and curtains being dunked in buckets; a doctor's study with a map and a street water pump; a busy chamber emptying in panic; a brick tunnel construction site with navvies and a huge egg-shaped brick sewer; a parchment map of London's new sewer lines; an East London street in 1866; a modern sewer worker with a headlamp in the same brick tunnel; a clean river at dusk for the ending",
+   "stats_72h": {
+    "network": "tiktok",
+    "views": 53,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "checked": "2027-01-01",
+    "url": "https://www.tiktok.com/@uploadknowledge/video/7724540894157819167"
+   },
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-52157165387/great-stink-v1.mp4",
+   "metricool_post_id": 488657613,
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=4522566823155879243",
+   "scheduled": "2026-12-28T18:00:00-08:00",
+   "networks": [
+    "tiktok",
+    "youtube"
+   ],
+   "duration": 62.6,
+   "publish_result": {
+    "tiktok": "published https://www.tiktok.com/@uploadknowledge/video/7724540894157819167",
+    "youtube": "ERROR: YouTube daily upload quota exceeded",
+    "checked": "2026-12-31"
+   }
+  },
+  {
+   "slug": "tulip-mania",
+   "date": "2026-12-28",
+   "status": "scheduled",
+   "title": "The Dutch tulip crash you know is mostly a story",
+   "format": "myth-reality",
+   "style": {
+    "grade": "classic",
+    "captions": "pop",
+    "transition": "whip",
+    "cards": "stamp",
+    "punch": 1.0
+   },
+   "music": "tulip_baroque (new)",
+   "narrator": "Harrison",
+   "tone": "wry",
+   "era": "early modern",
+   "region": "Europe",
+   "setting": "Dutch Republic, winter 1636-37: Haarlem's stepped-gable brick houses along a frozen canal with skaters under a pale grey-blue sky; a warm smoky tavern back room by candle and fire light where merchants in black with white ruff collars shake hands over chalked prices; a merchant's counting house with a bulb on a table and a sailor with a herring; flower-painting-style tulips (striped red-and-white) in a spring field with a windmill; a notary's office piled with ledgers and wax seals; a printing press turning out pamphlets; an 1841 London writer's desk with a quill and a printed book; a busy Amsterdam harbour of tall ships for the economy beat; a modern tulip field at golden hour for the ending",
+   "stats_72h": null,
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-52365750719/tulip-mania-v2.mp4",
+   "metricool_post_id": 490647449,
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=3847618355133890820",
+   "scheduled": "2026-12-29T18:00:00-08:00",
+   "networks": [
+    "tiktok",
+    "youtube"
+   ],
+   "duration": 67.1,
+   "publish_result": {
+    "tiktok": "published https://www.tiktok.com/@uploadknowledge/video/7724911572753206541",
+    "youtube": "ERROR: YouTube daily upload quota exceeded",
+    "checked": "2026-12-31"
+   }
+  },
+  {
+   "slug": "nazca-puquios",
+   "date": "2026-12-29",
+   "status": "scheduled",
+   "title": "The Nazca desert's giant spirals aren't art",
+   "format": "hidden-reason",
+   "style": {
+    "grade": "vivid",
+    "captions": "boxed",
+    "transition": "zoom",
+    "cards": "parchment",
+    "punch": 1.0
+   },
+   "music": "nazca_wells (new)",
+   "narrator": "Harrison",
+   "tone": "mysterious",
+   "era": "ancient",
+   "region": "Americas",
+   "setting": "Nazca desert, southern Peru: a blazing white noon sun over pale ochre desert and bare brown hills; a hummingbird geoglyph seen from above for the opening; a line of stone-lined spiral funnels stepping across a green valley edge; dry cracked riverbeds with heat shimmer; a cutaway cross-section of the ground (sand layers, a blue aquifer band, a low stone-lined tunnel); Nazca farmers in woven tunics with painted pottery; cotton and maize fields fed by a small reservoir; a dust-devil wind sweeping into a spiral; a 1990s archaeologist with a clipboard and measuring tape; a modern farmer in a straw hat opening a canal gate at golden hour",
+   "stats_72h": null,
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-52592409227/nazca-puquios-v2.mp4",
+   "metricool_post_id": 492714978,
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-7314464826298318594",
+   "scheduled": "2026-12-30T18:00:00-08:00",
+   "networks": [
+    "tiktok",
+    "youtube"
+   ],
+   "duration": 64.0,
+   "publish_result": {
+    "tiktok": "published https://www.tiktok.com/@uploadknowledge/video/7725283529684208927",
+    "youtube": "ERROR: Metricool Free plan: 4 YouTube videos a month",
+    "checked": "2026-12-31"
+   }
+  },
+  {
+   "slug": "ashurbanipal-library",
+   "status": "scheduled",
+   "date": "2026-12-30",
+   "scheduled_for": "2026-12-31T18:00:00-08:00",
+   "format": "countdown",
+   "style": {
+    "grade": "dusk",
+    "captions": "boxed",
+    "transition": "cut",
+    "cards": "parchment",
+    "punch": 1.0
+   },
+   "music": "nineveh_embers (new)",
+   "narrator": "Sterling",
+   "tone": "mysterious",
+   "era": "ancient",
+   "region": "Middle East",
+   "setting": "Nineveh, Assyria, 7th century BC to today: a magenta-orange dusk over the city mound on the Tigris (crenellated mud-brick walls, a palace with glazed frieze, palms in silhouette); a library room of wall niches stacked with clay tablets; a palace hall with carved stone reliefs and a gilded throne; scribes on reed mats; a close-up of a reed pressing wet clay; the city glowing and smoking at dusk (no fighting); a potter's kiln at dusk; collapsing mud-brick walls; a soil cross-section of the buried mound; a time-lapse of sun, moon and a shepherd over the grassy mound; a sunny 1850s dig with local workers and crates; a dim, daylit 1872 British Museum room with planks on trestles and grey window light (no gas lamps); a flood story drawn as a boat on a mountain and a bird over water; a museum case today",
+   "stats_72h": null,
+   "title": "A burned library we can still read",
+   "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-52824616450/ashurbanipal-library-v1.mp4",
+   "posts": [
+    {
+     "network": "tiktok"
+    },
+    {
+     "network": "youtube",
+     "channel": "UCi8oDinmbnVPe4XwDAzXGIA"
+    }
+   ],
+   "stats_note": "Held 2026-12-30 (Actions queue stalled); render 52824616450 finished later that day. 2026-12-31: qa.py PASS (68.8 s, -14.1 LUFS), contact sheet passed by eye, scheduled TikTok + YouTube Shorts for Dec 31 18:00 PT. YouTube may fail: the last three YouTube uploads errored (quota / Metricool Free plan 4 videos a month).",
+   "metricool_post_id": 496646576,
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-9075455152897439180"
+  },
+  {
+   "slug": "hevesy-nobel-medals",
+   "status": "planned",
+   "date": "2027-01-01",
+   "scheduled_for": null,
+   "format": "unlikely-hero",
+   "style": {
+    "grade": "noir",
+    "captions": "chunk",
+    "transition": "whip",
+    "cards": "stamp",
+    "punch": 1.0
+   },
+   "music": "copenhagen_flask (new)",
+   "narrator": "Harrison",
+   "tone": "triumphant",
+   "era": "modern",
+   "region": "Europe",
+   "setting": "Copenhagen, April 1940 to 1945, then Stockholm: a pre-dawn lab bench with an open velvet medal case; a physics institute laboratory with tiled lower walls, wooden benches, shelves of reagent bottles and a tall window onto red-brick gables and a copper-green spire; a cold grey cobbled street with troops in plain grey-green silhouettes (no insignia); a walled institute garden with a spade; a wood-panelled study for the two physicists; a generic 1930s office notice; parchment maps (Germany to Copenhagen, Copenhagen to Stockholm); the empty lab at night in moonlight; a spring-daylight doorway; a mint workshop with a screw press; a warm Stockholm study with snow outside",
+   "stats_72h": null,
+   "title": "Two Nobel Prizes hidden in a flask of acid"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "title": "London went to war with a smell and beat cholera",
+ "tiktok_title": "In 1858, London went to war with a smell... and beat cholera instead",
+ "youtube_title": "In 1858, London went to war with a smell and beat cholera instead #shorts",
+ "caption": "Parliament tried soaking its curtains first. Then it passed a law in 18 days. #history #victorian #london #greatstink #engineering",
+ "first_comment": "Bazalgette built his tunnels far bigger than London needed at the time, planning for the city to grow, and most are still in use. What's the worst smell you've ever lived near?",
+ "youtube_tags": [
+  "history",
+  "great stink",
+  "victorian london",
+  "london history",
+  "cholera",
+  "bazalgette",
+  "sewers",
+  "engineering history",
+  "shorts"
+ ],
+ "word_count": 185,
+ "hook_options": [
+  "In eighteen fifty-eight, London went to war with a smell... and beat cholera instead.",
+  "London's sewers were built to stop a smell. They stopped a killer instead.",
+  "In eighteen fifty-eight, Parliament soaked its curtains in chemicals because the river stank."
+ ],
+ "est_seconds": 66,
+ "factcheck": "independent agent: 49 claims (narration, 8 cards, 5 caption maps, 23 drawn shots, post text); all numbers PASS (18 days via Hansard 15 Jul-2 Aug 1858; 80+ miles; 1,100 miles; 318 million bricks; Snow d. 16 Jun 1858; 1866 last epidemic). Round 1 FIX: narration 'in a corner of East London not yet connected' understated 1866 (about 5,500 London deaths, ~3,900 in the East End) -> 'killing thousands in East London, where the sewers weren't finished'; card LAST OUTBREAK -> LAST EPIDEMIC; Snow drawn clean-shaven with stacked bars on his map; no stone embankment in 1858 (river stairs instead); wider East End circle. Round 2: all changed items PASS after one more drawing fix (1866 street shows a water-company standpipe, not a street pump). See factcheck.md.",
+ "credits": {
+  "higgsfield": 14.35,
+  "vidiq": 0,
+  "virlo": 0
+ },
+ "credits_note": "voiceover (Sterling, 3.45) + music thames_stink (10.9); no new sound effects to stay under the 15-credit cap",
+ "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-52157165387/great-stink-v1.mp4",
+ "render_run": 52157165387,
+ "duration": 62.6,
+ "qa": {
+  "pass": true,
+  "fails": [],
+  "notes": [
+   "duration 62.60s",
+   "loudness -14.0 LUFS",
+   "true peak -1.3 dBTP",
+   "black stretches: none",
+   "frozen picture at: none",
+   "caption words starting inside pauses: none",
+   "whisper transcript matches script.txt word for word (185/185)"
+  ],
+  "contact_sheet": "checked by eye: pass"
+ },
+ "posts": [
+  {
+   "network": "tiktok",
+   "metricool_id": 488657613,
+   "scheduled": "2026-12-28T18:00:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=4522566823155879243"
+  },
+  {
+   "network": "youtube",
+   "metricool_id": 488657613,
+   "scheduled": "2026-12-28T18:00:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=4522566823155879243"
+  }
+ ],
+ "networks_note": "TikTok and YouTube Shorts (approved channel UCi8oDinmbnVPe4XwDAzXGIA confirmed connected); no Instagram connected."
+}

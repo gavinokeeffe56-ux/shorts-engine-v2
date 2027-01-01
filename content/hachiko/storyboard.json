@@ -1,0 +1,298 @@
+{
+ "id": "hachiko",
+ "title": "Shibuya got a statue of a dog. The dog came to see it",
+ "format": "unlikely-hero",
+ "style": {
+  "grade": "dusk",
+  "captions": "pop",
+  "transition": "slide",
+  "cards": "gold",
+  "punch": 0.8
+ },
+ "voiceover": {
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261219_184248_b35c8e6f-dc99-467e-a723-181a702b3d09.mp3",
+  "voice": "Sterling",
+  "tempo": 1.08,
+  "maxPause": 0.48
+ },
+ "music": {
+  "track": "tender_waiting",
+  "volume": 0.16,
+  "endVolume": 0.4
+ },
+ "minSeconds": 61.5,
+ "narration": "In nineteen thirty-four, Shibuya Station got a bronze statue of a dog... and the dog was there to see it. His name was Hachiko. As a puppy, he came by train to a Tokyo professor, Hidesaburo Ueno. Every morning, Hachiko walked him to Shibuya Station. Every evening, he waited there to meet him. Then, in May nineteen twenty-five, the professor died suddenly at work. Hachiko was barely a year and a half old. He was passed between homes, but he kept returning to Shibuya, waiting for the evening trains. To commuters, he was just a stray. Then, in nineteen thirty-two, a newspaper told his story. Suddenly, he was famous. Two years later, they cast him in bronze. He waited nearly ten years, until he died in March nineteen thirty-five. Even his statue didn't last. During the war, it was melted down for metal. In nineteen forty-eight, the sculptor's son cast a new one. It still stands at Shibuya today. And in twenty fifteen, the professor's university built one more. In this one... the professor finally comes home.",
+ "captionMap": [
+  {
+   "phrase": "nineteen thirty-four,",
+   "text": "1934,"
+  },
+  {
+   "phrase": "nineteen twenty-five,",
+   "text": "1925,"
+  },
+  {
+   "phrase": "nineteen thirty-two,",
+   "text": "1932,"
+  },
+  {
+   "phrase": "nineteen thirty-five.",
+   "text": "1935."
+  },
+  {
+   "phrase": "nineteen forty-eight,",
+   "text": "1948,"
+  },
+  {
+   "phrase": "twenty fifteen,",
+   "text": "2015,"
+  },
+  {
+   "phrase": "ten years,",
+   "text": "10 years,"
+  }
+ ],
+ "keywords": [
+  "1934,",
+  "bronze",
+  "statue",
+  "dog...",
+  "there",
+  "hachiko.",
+  "puppy,",
+  "professor,",
+  "morning,",
+  "evening,",
+  "1925,",
+  "suddenly",
+  "stray.",
+  "1932,",
+  "newspaper",
+  "famous.",
+  "bronze.",
+  "10 years,",
+  "1935.",
+  "melted",
+  "1948,",
+  "son",
+  "2015,",
+  "home."
+ ],
+ "shots": [
+  {
+   "scene": "StatueUnveil",
+   "at": "In nineteen",
+   "card": [
+    "1934",
+    "SHIBUYA, TOKYO"
+   ]
+  },
+  {
+   "scene": "DogAtUnveil",
+   "at": "and the dog",
+   "beats": {
+    "see": "see it"
+   }
+  },
+  {
+   "scene": "HachikoPortrait",
+   "at": "His name"
+  },
+  {
+   "scene": "PuppyTrain",
+   "at": "As a puppy"
+  },
+  {
+   "scene": "ProfessorMeets",
+   "at": "to a Tokyo",
+   "card": [
+    "PROF. HIDESABURO UENO",
+    "TOKYO"
+   ]
+  },
+  {
+   "scene": "MorningWalk",
+   "at": "Every morning"
+  },
+  {
+   "scene": "EveningMeet",
+   "at": "Every evening",
+   "beats": {
+    "meet": "meet him"
+   }
+  },
+  {
+   "scene": "EmptyDesk",
+   "at": "Then, in May",
+   "card": [
+    "MAY 1925"
+   ]
+  },
+  {
+   "scene": "YoungAlone",
+   "at": "Hachiko was barely"
+  },
+  {
+   "scene": "PassedHomes",
+   "at": "He was passed"
+  },
+  {
+   "scene": "EveningTrains",
+   "at": "but he kept"
+  },
+  {
+   "scene": "CommutersRain",
+   "at": "To commuters"
+  },
+  {
+   "scene": "NewspaperSpin",
+   "at": "Then, in nineteen",
+   "card": [
+    "1932",
+    "A NEWSPAPER STORY"
+   ]
+  },
+  {
+   "scene": "FamousCrowd",
+   "at": "Suddenly, he"
+  },
+  {
+   "scene": "BronzePour",
+   "at": "Two years",
+   "beats": {
+    "bronze": "bronze"
+   }
+  },
+  {
+   "scene": "SeasonsWait",
+   "at": "He waited nearly",
+   "card": [
+    "NEARLY 10 YEARS"
+   ]
+  },
+  {
+   "scene": "LastNight",
+   "at": "until he died",
+   "card": [
+    "MARCH 1935"
+   ]
+  },
+  {
+   "scene": "StatueMelt",
+   "at": "Even his",
+   "beats": {
+    "melt": "melted"
+   }
+  },
+  {
+   "scene": "NewStatue",
+   "at": "In nineteen forty-eight",
+   "card": [
+    "1948",
+    "A NEW STATUE"
+   ]
+  },
+  {
+   "scene": "ShibuyaToday",
+   "at": "It still"
+  },
+  {
+   "scene": "CampusUnveil",
+   "at": "And in twenty",
+   "card": [
+    "2015",
+    "UNIVERSITY OF TOKYO"
+   ]
+  },
+  {
+   "scene": "Reunion",
+   "at": "In this one",
+   "beats": {
+    "home": "comes home"
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "id": "impact",
+   "at": "and the dog",
+   "offset": 0.1,
+   "volume": 0.35
+  },
+  {
+   "id": "train_arrive",
+   "at": "As a puppy",
+   "volume": 0.35
+  },
+  {
+   "id": "train_arrive",
+   "at": "Every evening",
+   "offset": -0.2,
+   "volume": 0.3
+  },
+  {
+   "id": "whoosh",
+   "at": "Then, in May",
+   "offset": -0.15,
+   "volume": 0.25
+  },
+  {
+   "id": "wind",
+   "at": "Hachiko was barely",
+   "volume": 0.25
+  },
+  {
+   "id": "train_arrive",
+   "at": "waiting for the evening",
+   "volume": 0.3
+  },
+  {
+   "id": "whoosh",
+   "at": "Then, in nineteen",
+   "offset": -0.15,
+   "volume": 0.28
+  },
+  {
+   "id": "bazaar",
+   "at": "Suddenly, he",
+   "volume": 0.25
+  },
+  {
+   "id": "ignite",
+   "at": "bronze.",
+   "volume": 0.3
+  },
+  {
+   "id": "wind",
+   "at": "until he died",
+   "volume": 0.3
+  },
+  {
+   "id": "fire_loop",
+   "at": "Even his",
+   "volume": 0.22
+  },
+  {
+   "id": "impact",
+   "at": "melted",
+   "volume": 0.35
+  },
+  {
+   "id": "whoosh",
+   "at": "In nineteen forty-eight",
+   "offset": -0.15,
+   "volume": 0.25
+  },
+  {
+   "id": "bazaar",
+   "at": "It still",
+   "volume": 0.2
+  },
+  {
+   "id": "impact",
+   "at": "comes home",
+   "offset": 0.2,
+   "volume": 0.3
+  }
+ ]
+}

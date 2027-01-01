@@ -1,0 +1,388 @@
+{
+ "id": "inca-chasqui",
+ "title": "How the Inca emperor got fresh fish in the mountains",
+ "format": "map-race",
+ "style": {
+  "grade": "vivid",
+  "captions": "boxed",
+  "transition": "whip",
+  "cards": "parchment",
+  "punch": 1.1
+ },
+ "voiceover": {
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261221_185003_95af5a5e-5bbb-473d-bbdf-4a2e14736f72.mp3",
+  "voice": "Harrison",
+  "tempo": 1.2,
+  "maxPause": 0.3
+ },
+ "music": {
+  "track": "andean_run",
+  "volume": 0.15,
+  "endVolume": 0.38
+ },
+ "minSeconds": 61.5,
+ "narration": "The Inca emperor lived two miles up in the Andes... and ate fresh fish from the sea. The ocean was over two hundred miles away. No horses. No wheels. So they ran a relay. Every few miles stood a hut, where young runners called chaskis kept watch, day and night. When the emperor craved fish, the clock started on the beach. One runner grabbed the catch and went. Near the next hut, he blew a shell trumpet. A new runner took the load, and he was gone. Nobody ran far. So everybody ran fast. Across the desert. Up into the mountains. Over canyons, on bridges woven from grass. Up to a hundred and fifty miles a day. A Spanish priest later described the result: very fresh fish... in less than two days. But fish was the side job. Mostly, chaskis carried news: messages learned by heart, and knotted cords called khipus. Over a thousand survive. Many knots are numbers. But if any of them tell a story... nobody can read it yet. The fish took two days. Five hundred years on... one message may still be on its way.",
+ "captionMap": [
+  {
+   "phrase": "two miles",
+   "text": "2 miles"
+  },
+  {
+   "phrase": "two hundred",
+   "text": "200"
+  },
+  {
+   "phrase": "a hundred and fifty miles",
+   "text": "150 miles"
+  },
+  {
+   "phrase": "two days.",
+   "text": "2 days."
+  },
+  {
+   "phrase": "a thousand",
+   "text": "1,000"
+  },
+  {
+   "phrase": "two days.",
+   "text": "2 days."
+  },
+  {
+   "phrase": "Five hundred years",
+   "text": "500 years"
+  }
+ ],
+ "keywords": [
+  "2 miles",
+  "fresh",
+  "fish",
+  "sea.",
+  "200",
+  "horses.",
+  "wheels.",
+  "relay.",
+  "hut,",
+  "chaskis",
+  "day",
+  "night.",
+  "clock",
+  "beach.",
+  "shell",
+  "trumpet.",
+  "gone.",
+  "far.",
+  "fast.",
+  "desert.",
+  "mountains.",
+  "grass.",
+  "150 miles",
+  "priest",
+  "2 days.",
+  "side",
+  "news:",
+  "heart,",
+  "khipus.",
+  "1,000",
+  "numbers.",
+  "story...",
+  "nobody",
+  "500 years",
+  "message"
+ ],
+ "shots": [
+  {
+   "scene": "EmperorPeaks",
+   "at": "The Inca emperor",
+   "card": [
+    "CUSCO",
+    "2 MILES UP"
+   ]
+  },
+  {
+   "scene": "FishFeast",
+   "at": "and ate fresh",
+   "beats": {
+    "sea": "sea."
+   }
+  },
+  {
+   "scene": "DistanceMap",
+   "at": "The ocean was",
+   "card": [
+    "200+ MILES",
+    "FROM THE SEA"
+   ]
+  },
+  {
+   "scene": "NoHorses",
+   "at": "No horses.",
+   "beats": {
+    "wheels": "wheels."
+   }
+  },
+  {
+   "scene": "RelayTeam",
+   "at": "So they ran"
+  },
+  {
+   "scene": "HutsMap",
+   "at": "Every few miles",
+   "card": [
+    "A HUT",
+    "EVERY FEW MILES"
+   ]
+  },
+  {
+   "scene": "NightWatch",
+   "at": "where young runners",
+   "beats": {
+    "night": "night."
+   }
+  },
+  {
+   "scene": "OrderMap",
+   "at": "When the emperor",
+   "card": [
+    "START",
+    "THE BEACH"
+   ],
+   "beats": {
+    "clock": "clock"
+   }
+  },
+  {
+   "scene": "BeachGrab",
+   "at": "One runner",
+   "beats": {
+    "went": "went."
+   }
+  },
+  {
+   "scene": "ShellTrumpet",
+   "at": "Near the next",
+   "beats": {
+    "blow": "blew"
+   }
+  },
+  {
+   "scene": "Handoff",
+   "at": "A new runner",
+   "beats": {
+    "gone": "gone."
+   }
+  },
+  {
+   "scene": "LegsMap",
+   "at": "Nobody ran",
+   "card": [
+    "SHORT LEGS"
+   ]
+  },
+  {
+   "scene": "RunFast",
+   "at": "So everybody"
+  },
+  {
+   "scene": "DesertMap",
+   "at": "Across the desert.",
+   "card": [
+    "THE DESERT"
+   ]
+  },
+  {
+   "scene": "ClimbMap",
+   "at": "Up into the",
+   "card": [
+    "THE ANDES"
+   ]
+  },
+  {
+   "scene": "GrassBridge",
+   "at": "Over canyons,",
+   "card": [
+    "THE CANYONS",
+    "GRASS BRIDGES"
+   ]
+  },
+  {
+   "scene": "SpeedMap",
+   "at": "Up to a hundred",
+   "card": [
+    "150 MILES",
+    "A DAY, AT BEST"
+   ]
+  },
+  {
+   "scene": "PriestWrites",
+   "at": "A Spanish priest"
+  },
+  {
+   "scene": "ArrivalMap",
+   "at": "very fresh fish",
+   "card": [
+    "FINISH: CUSCO",
+    "UNDER 2 DAYS"
+   ]
+  },
+  {
+   "scene": "SideJob",
+   "at": "But fish was"
+  },
+  {
+   "scene": "LearnedByHeart",
+   "at": "Mostly, chaskis"
+  },
+  {
+   "scene": "KhipuHero",
+   "at": "and knotted cords",
+   "card": [
+    "KHIPU"
+   ]
+  },
+  {
+   "scene": "MuseumCase",
+   "at": "Over a thousand survive."
+  },
+  {
+   "scene": "KnotNumbers",
+   "at": "Many knots"
+  },
+  {
+   "scene": "UnreadCords",
+   "at": "But if any",
+   "beats": {
+    "read": "read"
+   }
+  },
+  {
+   "scene": "TwoDaysMap",
+   "at": "The fish took",
+   "card": [
+    "2 DAYS"
+   ]
+  },
+  {
+   "scene": "StillRunning",
+   "at": "Five hundred years",
+   "beats": {
+    "way": "way."
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "id": "wind",
+   "at": "The Inca emperor",
+   "offset": 0,
+   "volume": 0.25
+  },
+  {
+   "id": "impact",
+   "at": "sea.",
+   "offset": 0,
+   "volume": 0.35
+  },
+  {
+   "id": "waves",
+   "at": "The ocean was",
+   "offset": 0,
+   "volume": 0.3
+  },
+  {
+   "id": "whoosh",
+   "at": "So they ran",
+   "offset": -0.15,
+   "volume": 0.25
+  },
+  {
+   "id": "wind",
+   "at": "where young",
+   "offset": 0,
+   "volume": 0.18
+  },
+  {
+   "id": "waves",
+   "at": "beach.",
+   "offset": 0,
+   "volume": 0.3
+  },
+  {
+   "id": "run_steps",
+   "at": "One runner",
+   "offset": 0,
+   "volume": 0.4
+  },
+  {
+   "id": "pututu",
+   "at": "blew a shell",
+   "offset": 0,
+   "volume": 0.45
+  },
+  {
+   "id": "whoosh",
+   "at": "he was gone.",
+   "offset": 0,
+   "volume": 0.3
+  },
+  {
+   "id": "run_steps",
+   "at": "So everybody",
+   "offset": 0,
+   "volume": 0.45
+  },
+  {
+   "id": "wind",
+   "at": "Across the desert.",
+   "offset": 0,
+   "volume": 0.22
+  },
+  {
+   "id": "rope_creak",
+   "at": "on bridges",
+   "offset": 0,
+   "volume": 0.35
+  },
+  {
+   "id": "whoosh",
+   "at": "Up to a hundred",
+   "offset": -0.15,
+   "volume": 0.25
+  },
+  {
+   "id": "impact",
+   "at": "less than",
+   "offset": 0,
+   "volume": 0.35
+  },
+  {
+   "id": "whoosh",
+   "at": "But fish was",
+   "offset": -0.15,
+   "volume": 0.22
+  },
+  {
+   "id": "impact",
+   "at": "Over a thousand survive.",
+   "offset": 0,
+   "volume": 0.25
+  },
+  {
+   "id": "whoosh",
+   "at": "But if any",
+   "offset": -0.15,
+   "volume": 0.22
+  },
+  {
+   "id": "pututu",
+   "at": "Five hundred years",
+   "offset": 0,
+   "volume": 0.18
+  },
+  {
+   "id": "run_steps",
+   "at": "on its way.",
+   "offset": 0,
+   "volume": 0.35
+  }
+ ]
+}

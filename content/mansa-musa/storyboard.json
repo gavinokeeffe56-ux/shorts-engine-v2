@@ -1,0 +1,341 @@
+{
+ "id": "mansa-musa",
+ "title": "Gold got cheap in Cairo. The cause was one visitor",
+ "voiceover": {
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261217_185409_265b5f68-baf0-4b25-812e-cce9a6a3e988.mp3",
+  "voice": "Harrison",
+  "tempo": 1.08
+ },
+ "music": {
+  "track": "desert_caravan",
+  "volume": 0.16,
+  "endVolume": 0.38
+ },
+ "minSeconds": 61.5,
+ "narration": "In thirteen twenty-four, gold suddenly got cheap in Cairo. And it stayed cheap for about twelve years. The cause wasn't a new mine. It wasn't a war. It was one visitor. Mansa Musa, king of Mali, was passing through on his way to Mecca. And his West African empire was famous for its... gold. He reportedly crossed the Sahara with tens of thousands of people, and camels loaded with gold dust. In Cairo, he started giving it away. Al-Umari, a historian who later lived there, wrote that no court official was left without a load of gold. His followers went shopping, and paid in gold. But gold is only valuable when it's rare. Before he arrived, one mithqal of gold was worth at least twenty-five silver dirhams. After, it fetched twenty-two, or less. When al-Umari wrote, about twelve years on, it still hadn't recovered. Then the twist. On the way home, the king with all that gold reportedly ran out of money... and had to borrow from Egyptian merchants, at high interest. He made gold cheap in an entire city... then had to borrow it back.",
+ "captionMap": [
+  {
+   "phrase": "thirteen twenty-four,",
+   "text": "1324,"
+  },
+  {
+   "phrase": "twelve years.",
+   "text": "12 years."
+  },
+  {
+   "phrase": "twenty-five",
+   "text": "25"
+  },
+  {
+   "phrase": "twenty-two,",
+   "text": "22,"
+  },
+  {
+   "phrase": "twelve years",
+   "text": "12 years"
+  }
+ ],
+ "keywords": [
+  "1324,",
+  "cheap",
+  "cairo.",
+  "12 years.",
+  "visitor.",
+  "musa,",
+  "mali,",
+  "mecca.",
+  "gold.",
+  "sahara",
+  "gold",
+  "dust.",
+  "away.",
+  "al-umari,",
+  "load",
+  "rare.",
+  "mithqal",
+  "25",
+  "22,",
+  "twist.",
+  "money...",
+  "borrow",
+  "interest.",
+  "back."
+ ],
+ "shots": [
+  {
+   "scene": "CairoGold",
+   "at": "In thirteen",
+   "card": [
+    "1324",
+    "CAIRO"
+   ],
+   "beats": {
+    "cheap": "got cheap"
+   }
+  },
+  {
+   "scene": "YearsPass",
+   "at": "And it stayed",
+   "card": [
+    "ABOUT 12 YEARS"
+   ]
+  },
+  {
+   "scene": "WrongGuesses",
+   "at": "The cause",
+   "beats": {
+    "mine": "a new mine",
+    "war": "a war"
+   }
+  },
+  {
+   "scene": "OneVisitor",
+   "at": "It was one"
+  },
+  {
+   "scene": "KingThrone",
+   "at": "Mansa Musa",
+   "card": [
+    "MANSA MUSA",
+    "KING OF MALI"
+   ]
+  },
+  {
+   "scene": "MapRoute",
+   "at": "was passing"
+  },
+  {
+   "scene": "GoldFields",
+   "at": "And his West",
+   "beats": {
+    "gold": "gold. He"
+   }
+  },
+  {
+   "scene": "Caravan",
+   "at": "He reportedly",
+   "card": [
+    "TENS OF THOUSANDS",
+    "BY SOME ACCOUNTS"
+   ]
+  },
+  {
+   "scene": "CamelGold",
+   "at": "and camels"
+  },
+  {
+   "scene": "GiveAway",
+   "at": "In Cairo, he",
+   "beats": {
+    "give": "giving it"
+   }
+  },
+  {
+   "scene": "Scribe",
+   "at": "Al-Umari, a",
+   "card": [
+    "AL-UMARI",
+    "HISTORIAN IN CAIRO"
+   ]
+  },
+  {
+   "scene": "Officials",
+   "at": "wrote that",
+   "beats": {
+    "load": "load of"
+   }
+  },
+  {
+   "scene": "Shopping",
+   "at": "His followers",
+   "beats": {
+    "pay": "paid in"
+   }
+  },
+  {
+   "scene": "RareCoin",
+   "at": "But gold",
+   "beats": {
+    "rare": "rare"
+   }
+  },
+  {
+   "scene": "ScaleBefore",
+   "at": "Before he",
+   "card": [
+    "1 MITHQAL OF GOLD",
+    "= 25+ SILVER DIRHAMS"
+   ]
+  },
+  {
+   "scene": "ScaleAfter",
+   "at": "After, it",
+   "card": [
+    "AFTER: 22 OR LESS"
+   ]
+  },
+  {
+   "scene": "ScribeLater",
+   "at": "When al-Umari"
+  },
+  {
+   "scene": "HomeDusk",
+   "at": "Then the twist"
+  },
+  {
+   "scene": "EmptySack",
+   "at": "the king with",
+   "beats": {
+    "empty": "ran out"
+   }
+  },
+  {
+   "scene": "Borrow",
+   "at": "and had to",
+   "card": [
+    "REPORTEDLY BORROWED",
+    "AT HIGH INTEREST"
+   ],
+   "beats": {
+    "sign": "high interest"
+   }
+  },
+  {
+   "scene": "Button",
+   "at": "He made gold",
+   "beats": {
+    "back": "borrow it"
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "id": "bazaar",
+   "at": "In thirteen",
+   "volume": 0.35
+  },
+  {
+   "id": "coins",
+   "at": "got cheap",
+   "volume": 0.55
+  },
+  {
+   "id": "whoosh",
+   "at": "The cause",
+   "offset": -0.15,
+   "volume": 0.3
+  },
+  {
+   "id": "impact",
+   "at": "a new mine",
+   "offset": 0.25,
+   "volume": 0.35
+  },
+  {
+   "id": "impact",
+   "at": "a war",
+   "offset": 0.15,
+   "volume": 0.35
+  },
+  {
+   "id": "wind",
+   "at": "It was one",
+   "volume": 0.4
+  },
+  {
+   "id": "impact",
+   "at": "visitor",
+   "volume": 0.45
+  },
+  {
+   "id": "whoosh",
+   "at": "Mansa Musa",
+   "offset": -0.15,
+   "volume": 0.3
+  },
+  {
+   "id": "coins",
+   "at": "gold. He",
+   "volume": 0.5
+  },
+  {
+   "id": "wind",
+   "at": "He reportedly",
+   "volume": 0.35
+  },
+  {
+   "id": "coins",
+   "at": "gold dust",
+   "volume": 0.45
+  },
+  {
+   "id": "bazaar",
+   "at": "In Cairo, he",
+   "volume": 0.3
+  },
+  {
+   "id": "coins",
+   "at": "a load",
+   "volume": 0.5
+  },
+  {
+   "id": "bazaar",
+   "at": "His followers",
+   "volume": 0.35
+  },
+  {
+   "id": "coins",
+   "at": "paid in",
+   "volume": 0.5
+  },
+  {
+   "id": "impact",
+   "at": "rare",
+   "volume": 0.35
+  },
+  {
+   "id": "coins",
+   "at": "twenty-five",
+   "volume": 0.45
+  },
+  {
+   "id": "impact",
+   "at": "twenty-two",
+   "volume": 0.5
+  },
+  {
+   "id": "whoosh",
+   "at": "Then the twist",
+   "offset": -0.15,
+   "volume": 0.35
+  },
+  {
+   "id": "wind",
+   "at": "On the way",
+   "volume": 0.35
+  },
+  {
+   "id": "impact",
+   "at": "ran out",
+   "volume": 0.5
+  },
+  {
+   "id": "impact",
+   "at": "high interest",
+   "volume": 0.4
+  },
+  {
+   "id": "coins",
+   "at": "borrow it",
+   "volume": 0.5
+  }
+ ],
+ "format": "hidden-reason",
+ "style": {
+  "grade": "vivid",
+  "captions": "chunk",
+  "transition": "zoom",
+  "cards": "parchment",
+  "punch": 1.1
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "hevesy-nobel-medals",
+ "idea": "In April 1940, as German troops marched into Copenhagen, George de Hevesy dissolved the gold Nobel medals of Max von Laue and James Franck in aqua regia at Niels Bohr's institute; the orange solution sat on a shelf, undisturbed, until after the war, when the gold was recovered and the medals recast. He won his own Nobel Prize (Chemistry 1943, received 1944) in Sweden.",
+ "format": "unlikely-hero",
+ "style": {
+  "grade": "noir",
+  "captions": "chunk",
+  "transition": "whip",
+  "cards": "stamp",
+  "punch": 1.0
+ },
+ "music": "NEW: copenhagen_flask - instrumental 1940s noir chamber piece: muted pizzicato strings, low clarinet motif, ticking-clock percussion, brushed snare, celesta glints like glassware, ~88 bpm, resolving warm in the final third; leaves room for a narrator",
+ "narrator": "Harrison",
+ "tone": "triumphant",
+ "era": "modern",
+ "region": "Europe",
+ "setting": "Copenhagen, April 1940 to 1945, then Stockholm: a pre-dawn lab bench with an open velvet medal case; a physics institute laboratory with tiled lower walls, wooden benches, shelves of reagent bottles and a tall window onto red-brick gables and a copper-green spire; a cold grey cobbled street with troops in plain grey-green silhouettes (no insignia); a walled institute garden with a spade; a wood-panelled study for the two physicists; a generic 1930s office notice; parchment maps (Germany to Copenhagen, Copenhagen to Stockholm); the empty lab at night in moonlight; a spring-daylight doorway; a mint workshop with a screw press; a warm Stockholm study with snow outside",
+ "reasons": {
+  "idea": "Exploit the strongest new signal that passes the variety rules: an animated Instagram reel on this story ran at 123.8x its creator's median (virality 30.2), one signal only, so it is a hint, not a trend. The two-signal dancing plague (1518) was barred today because early modern Europe (tulip-mania) is in the last 3 era-region pairs; it is queued first for tomorrow. Modern Europe is not in the last 3 pairs (ancient Americas, ancient Middle East, early modern Europe), and 4 of the last 7 stay outside Europe.",
+  "format": "Unlikely hero (exploit): 0.98x median over 2 episodes, top half of 7 formats; hidden-reason (1.62) and countdown (1.06) are barred as the last two formats and map-race (1.02) does not fit. The unexpected hero is a flask of acid on a shelf, with the chemist's own prize as recognition.",
+  "grade": "Noir (explore): never tried on the channel; cool, desaturated and high-contrast suits a wartime secret. Dusk is barred after ashurbanipal-library; sepia (1.29) would be the exploit pick. The orange solution is drawn extra saturated so it still reads under noir.",
+  "captions": "Chunk (exploit): best caption style at 1.11x median; the last two were boxed, so boxed was barred (no three in a row).",
+  "transition": "Whip (exploit): best transition at 1.20x median.",
+  "cards": "Stamp (exploit-second): 0.93x; parchment (1.32) is the top card style but suits ancient stories and maps; a red stamp suits 1940s dates and a forbidden rule. Full look noir/chunk/whip/stamp is new within the last 7.",
+  "music": "Explore: new copenhagen_flask bed (pizzicato, clarinet, ticking clock, celesta); no 20th-century noir track in the library yet.",
+  "narrator": "Harrison (exploit): 1.01x median vs Sterling 0.80x; the last episode was Sterling.",
+  "tone": "Triumphant: a quiet, tense trick that pays off twice (the medals come back; the chemist wins his own prize). The last two tones were mysterious.",
+  "setting": "First 20th-century European lab world on the channel: grey northern spring light, tiled lab, copper spire; the last three were a Dutch winter, the Nazca desert and Assyrian dusk.",
+  "learning": "11 episodes now have 72-hour TikTok stats (median 86 views; cacao-money best at 180). Format averages: hidden-reason 1.62, countdown 1.06, map-race 1.02, unlikely-hero 0.98, one-object 0.88, paradox 0.56, myth-reality 0.56. Grade: sepia 1.29, vivid 0.97, dusk 0.97, classic 0.68 (noir untried). Captions: chunk 1.11, boxed 1.07, pop 0.77. Transition: whip 1.20, cut 1.12, zoom 0.82, slide 0.80. Cards: parchment 1.32, stamp 0.93, gold 0.67. Paradox and myth-reality sit at 0.56x (above half the median, fewer than 4 episodes), so no format is retired. Exploit on format, captions, transition and narrator; explore on grade and music."
+ }
+}

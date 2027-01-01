@@ -1,0 +1,87 @@
+name: Render episode
+
+# Full pipeline for one storyboard in content/<episode>/:
+# voiceover (sped up, normalised) -> whisper.cpp word timing aligned to the script ->
+# sound library download -> Remotion render (2D scenes + a WebGL 3D shot) ->
+# final loudness pass to -14 LUFS -> public release asset + renders branch for QA.
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: Episode folder under content/
+        default: armada
+      output_name:
+        description: Output file name (no extension)
+        default: armada-v1
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    defaults:
+      run:
+        working-directory: video
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: video/package-lock.json
+
+      - name: Install ffmpeg and build tools
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg build-essential
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Cache whisper.cpp and model
+        uses: actions/cache@v4
+        with:
+          path: video/.whisper
+          key: whisper-1.5.5-small.en-v2
+
+      - name: Prepare audio, word timing and props
+        run: node engine/prepare.mjs "${{ inputs.episode }}"
+
+      - name: Render
+        run: |
+          npx remotion render Episode out/raw.mp4 --props=out/props.json \
+            --concurrency=4 --crf=18 --gl=swangle --timeout=120000 --log=info
+
+      - name: Final loudness pass (-14 LUFS, true peak -1.5)
+        run: |
+          ffmpeg -y -loglevel error -i out/raw.mp4 -c:v copy \
+            -af "loudnorm=I=-14:TP=-1.5:LRA=11" -ar 48000 -c:a aac -b:a 192k \
+            "out/${{ inputs.output_name }}.mp4"
+          ffmpeg -hide_banner -nostats -i "out/${{ inputs.output_name }}.mp4" -af ebur128 -f null - 2>&1 | tail -12
+          ffprobe -v error -show_entries format=duration -of csv=p=0 "out/${{ inputs.output_name }}.mp4"
+
+      - name: Contact sheet for QA (one frame every 2 s)
+        run: |
+          ffmpeg -y -loglevel error -i "out/${{ inputs.output_name }}.mp4" \
+            -vf "fps=1/2,scale=216:-1,tile=8x4" -frames:v 1 "out/${{ inputs.output_name }}-sheet.jpg"
+
+      - name: Publish as release asset (public URL)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="render-${{ github.run_id }}"
+          gh release create "$TAG" "out/${{ inputs.output_name }}.mp4" "out/${{ inputs.output_name }}-sheet.jpg" out/words.json \
+            --title "${{ inputs.output_name }}" --notes "Episode ${{ inputs.episode }}, run ${{ github.run_id }}" --prerelease
+          echo "URL: https://github.com/${{ github.repository }}/releases/download/$TAG/${{ inputs.output_name }}.mp4"
+
+      - name: Push to renders branch (for Claude QA)
+        run: |
+          git config user.name "shorts-engine-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout --orphan renders-tmp
+          git rm -rq --cached . || true
+          git add -f "out/${{ inputs.output_name }}.mp4" "out/${{ inputs.output_name }}-sheet.jpg" out/words.json out/words-raw.json out/props.json
+          git commit -qm "render ${{ inputs.output_name }} (${{ github.run_id }})"
+          git push -fq origin HEAD:renders

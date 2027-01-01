@@ -1,0 +1,24 @@
+{
+  "slug": "moai-walked",
+  "idea": "Rapa Nui (Easter Island) tradition says the moai walked; outsiders assumed sleds and log rollers, but road statues (D-shaped bases, forward lean, no eye sockets yet), a 2012 rope-walking experiment and a 2025 physics study suggest the islanders were describing it right",
+  "format": "myth-reality",
+  "style": {"grade": "classic", "captions": "chunk", "transition": "zoom", "cards": "stamp", "punch": 1.0},
+  "music": "NEW: island_walk - mysterious Pacific feel, deep log drums and slit-drum pulse, low woodwind, about 90 bpm, leaves room for a narrator, builds to a warm, confident lift at the end",
+  "narrator": "Harrison",
+  "tone": "mysterious",
+  "era": "medieval",
+  "region": "Oceania",
+  "setting": "Rapa Nui, roughly 1200-1600: bright Pacific daylight, wind over gold-green grass, volcanic cones, the Rano Raraku quarry slope with half-carved statues, coastal stone platforms (ahu) with statues facing inland, dirt roads; a starry night for the mana legend; a 2012 field experiment in sunny grassland; a cosy modern kitchen for one gag; golden-hour ending. No sea battles, no desert, no city, no candlelit study.",
+  "reasons": {
+    "idea": "Explore: discovery data is thin again (Virlo not connected, vidIQ at 7 credits, under its 10-credit floor; collector sees one account). The one fresh hint is legend framing (historyhit's 'where did the legend of King Arthur begin?' at 2.2x), which fits a 'the legend was right' story. Moai-walked rescored to 65 with that hint and passes every variety rule; Inca chasqui (64) stays next.",
+    "format": "Explore: myth-reality has never been used and differs from the last two (one-object, unlikely-hero).",
+    "grade": "Exploit: classic keeps the island's natural greens and blues bright; it cannot repeat dusk and was last used 4 episodes ago.",
+    "captions": "Exploit: chunk (2-3 words, gold keyword) suits a fast, number-heavy explainer; last two were boxed and pop.",
+    "transition": "Explore: zoom (punch through) fits a run of clue reveals.",
+    "cards": "Explore: stamp cards read like verdicts, right for a myth-versus-evidence story (only used once).",
+    "music": "Explore: no library bed fits a Pacific island mystery (naval, mystery, storm, caravan, tender piano); a new log-drum track later episodes can reuse.",
+    "narrator": "Exploit: back to Harrison (the channel's main voice) after one Sterling test.",
+    "setting": "Oceania is a new region and medieval Oceania a new era-region pair; bright daylight island breaks from dusk Tokyo.",
+    "learning": "Fewer than 10 episodes have 72-hour stats, so no exploit/explore scoring yet."
+  }
+}

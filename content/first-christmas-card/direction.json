@@ -1,0 +1,24 @@
+{
+  "slug": "first-christmas-card",
+  "idea": "Henry Cole's 1843 card: made to escape a pile of Christmas letters, it flopped, showed a child drinking wine, started a habit sent by the millions, and a one-shilling card later sold for about 20,000 pounds",
+  "format": "one-object",
+  "style": {"grade": "sepia", "captions": "pop", "transition": "zoom", "cards": "gold", "punch": 1.0},
+  "music": "NEW: victorian_card - warm, wry Victorian Christmas: music box and celesta, pizzicato strings, soft sleigh bells, gentle tuba, about 100 bpm, leaves room for a narrator",
+  "narrator": "Harrison",
+  "tone": "wry",
+  "era": "modern",
+  "region": "Europe",
+  "setting": "London, December 1843: snowy gaslit streets at night, warm candlelit interiors (a cluttered study, a skylit artist's studio, a lithographic print shop, a shop window), a post office counter, a temperance meeting; an 1880s parlour; a modern museum case and auction room for the ending",
+  "reasons": {
+    "idea": "Exploit seasonal timing: posts Dec 23. Scout scored it 69 (top), above great-emu-war (62). Evidence is a seasonal hint only: historyhit's medieval-feast clip at 5.55x and solstice clip at 3.81x its median (one account, not a two-signal trend). Virlo not connected; vidIQ at 7 credits (floor 10).",
+    "format": "Exploit one-object: the card is in the first and last shots; last used 4 episodes ago (rosetta-stone), not in the last 2 (myth-reality, map-race).",
+    "grade": "Sepia for an aged Victorian look; previous episode was vivid.",
+    "captions": "Pop: last two were chunk and boxed; a wry story with short punchlines suits one word at a time.",
+    "transition": "Zoom punches into the card for the reveals (centre panel, the child with wine).",
+    "cards": "Gold for a festive feel; full look sepia/pop/zoom/gold is new within the last 7.",
+    "music": "Explore: nothing in the library is festive or wry; a Victorian Christmas bed is reusable each December.",
+    "narrator": "Exploit Harrison (3rd in a row after Sterling's test); Sterling can return next.",
+    "setting": "First Victorian and first snowy-city setting; modern Europe is a new era-region pair and 5 of the last 7 are outside Europe.",
+    "learning": "Fewer than 10 episodes have 72-hour stats, so no exploit/explore scoring yet."
+  }
+}

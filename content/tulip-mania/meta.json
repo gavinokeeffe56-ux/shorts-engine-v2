@@ -1,0 +1,65 @@
+{
+ "title": "The Dutch tulip crash you know is mostly a story",
+ "tiktok_title": "Everything you've heard about the Dutch tulip crash is mostly a story",
+ "youtube_title": "The Dutch tulip crash you know is mostly a story #shorts",
+ "caption": "A tulip bulb for the price of a house? That part is real. Most of the legend is another story. #history #tulipmania #dutchhistory #goldenage #mythbusting",
+ "first_comment": "One of the highest bulb prices reliably recorded was 5,200 guilders, for an Admirael van Enkhuizen sold at an auction in Alkmaar on February 5, 1637, held for a family of orphaned children. What's the most you'd ever pay for one flower?",
+ "youtube_tags": [
+  "history",
+  "tulip mania",
+  "tulipmania",
+  "dutch golden age",
+  "dutch history",
+  "economic history",
+  "history myths",
+  "charles mackay",
+  "shorts"
+ ],
+ "word_count": 189,
+ "hook_options": [
+  "Everything you've heard about the Dutch tulip crash... is mostly a story.",
+  "In sixteen thirty-seven, a tulip bulb cost as much as a house. That part's true. The rest isn't.",
+  "The most famous financial crash in history... barely ruined anyone."
+ ],
+ "est_seconds": 66,
+ "factcheck": "independent agent: 39 items (narration, 6 top cards, caption mapping, 16 drawn shots, titles, caption, first comment). 36 PASS in round 1. FIX: 'the courts stayed out of it' -> 'the courts wouldn't enforce the deals' (Garber: no contracts upheld, but towns tried settlements); caption 'The rest of the legend' -> 'Most of the legend' (the collapse was real); first comment 'The highest price' -> 'One of the highest bulb prices'. Drawing notes adopted (sailor on the quay per Mackay, historian drawn as a woman, Mackay young, one falling collar, unlabelled tavern sale). Round 2: all PASS. See factcheck.md.",
+ "credits": {
+  "higgsfield": 14.5,
+  "vidiq": 0,
+  "virlo": 0
+ },
+ "credits_note": "voiceover (Harrison) + music tulip_baroque; no new sound effects",
+ "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-52365750719/tulip-mania-v2.mp4",
+ "render_run": 52365750719,
+ "duration": 67.1,
+ "qa": {
+  "pass": true,
+  "fails": [],
+  "notes": [
+   "duration 67.10s",
+   "loudness -14.0 LUFS",
+   "true peak -1.5 dBTP",
+   "black stretches: none",
+   "frozen picture at: none",
+   "caption words starting inside pauses: none",
+   "whisper transcript matches script.txt word for word (189/189)"
+  ],
+  "contact_sheet": "checked by eye: pass",
+  "history": "v1 (run 52364467784) passed qa.py but ran 69.9 s, over the 68 s target; v2 sped the voice to tempo 1.2 with 0.3 s max pauses and moved the Mackay pages clear of the top card"
+ },
+ "posts": [
+  {
+   "network": "tiktok",
+   "metricool_id": 490647449,
+   "scheduled": "2026-12-29T18:00:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=3847618355133890820"
+  },
+  {
+   "network": "youtube",
+   "metricool_id": 490647449,
+   "scheduled": "2026-12-29T18:00:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=3847618355133890820"
+  }
+ ],
+ "networks_note": "TikTok and YouTube Shorts (approved channel UCi8oDinmbnVPe4XwDAzXGIA confirmed connected); no Instagram connected."
+}

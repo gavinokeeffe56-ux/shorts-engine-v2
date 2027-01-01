@@ -1,0 +1,31 @@
+{
+ "slug": "tulip-mania",
+ "idea": "The famous Dutch tulip-mania story (1636-37: bulbs for the price of houses, chimney sweeps speculating, a sailor jailed for eating a bulb, merchants ruined, the economy shaken) is mostly a myth. Prices did soar and crash in February 1637, but archival research (Anne Goldgar) found buyers were mostly merchants and master craftsmen, deals were promises in taverns that buyers refused to honour, courts stayed out, almost nobody was bankrupted and the Dutch economy kept growing. The ruin stories come from moralising 1637 pamphlets and songs, retold as fact by Charles Mackay in 1841. History's favourite story about crowds believing anything is one we all believed.",
+ "format": "myth-reality",
+ "style": {
+  "grade": "classic",
+  "captions": "pop",
+  "transition": "whip",
+  "cards": "stamp",
+  "punch": 1.0
+ },
+ "music": "NEW: tulip_baroque - instrumental Dutch Golden Age chamber piece: plucked lute and harpsichord with a recorder melody, playful and a little pompous at first, a sudden drop to a sparse low-strings pause, then a light, knowing reprise; about 105 bpm, leaves room for a narrator",
+ "narrator": "Harrison",
+ "tone": "wry",
+ "era": "early modern",
+ "region": "Europe",
+ "setting": "Dutch Republic, winter 1636-37: Haarlem's stepped-gable brick houses along a frozen canal with skaters under a pale grey-blue sky; a warm smoky tavern back room by candle and fire light where merchants in black with white ruff collars shake hands over chalked prices; a merchant's counting house with a bulb on a table and a sailor with a herring; flower-painting-style tulips (striped red-and-white) in a spring field with a windmill; a notary's office piled with ledgers and wax seals; a printing press turning out pamphlets; an 1841 London writer's desk with a quill and a printed book; a busy Amsterdam harbour of tall ships for the economy beat; a modern tulip field at golden hour for the ending",
+ "reasons": {
+  "idea": "Collector showed only one-account seasonal hints again (historyhit feast 6.98x, King Arthur 4.79x, solstice 4.58x); Virlo not connected and vidIQ at 7 credits (floor 10), so evergreen from the queue. Higher queue ideas fail rules or risk: nazca-puquios and quanzhou-zayton are pitched as hidden-reason (used by cacao-money, last 2 episodes) and puquio dating is disputed; timbuktu-manuscripts leans on a 2012 armed-conflict story; turtle-ship is a war story whose payoff is 'we don't really know'. tulip-bulbs-sailor (54) has a clean myth-to-evidence turn and strong sources (Goldgar's archival study, reviews, Smithsonian, History Today). Evergreen, no trend data.",
+  "format": "Myth vs Reality (explore-lean): last used 6 episodes ago (moai-walked); not either of the last two formats (paradox, hidden-reason).",
+  "grade": "Classic: true colours for the striped tulips and Dutch-painting light; previous episode was dusk. Noir would grey out the flowers.",
+  "captions": "Pop: one big word at a time for a wry, punchy debunk; the last two were boxed and chunk.",
+  "transition": "Whip: brisk whips suit the myth montage and the quick back-and-forth of 'real / not real'. Full look classic/pop/whip/stamp is new within the last 7.",
+  "cards": "Stamp: MYTH and REAL verdict stamps are the format's natural device.",
+  "music": "Explore: no baroque/Dutch track in the library; a lute-and-harpsichord bed is reusable for later 1600s European stories.",
+  "narrator": "Harrison: Sterling voiced the last episode; Harrison is the channel's default voice.",
+  "tone": "Wry: a debunk that never mocks people in the past, only the retelling.",
+  "setting": "Early modern Europe: not among the last 3 era-region pairs (modern Europe, early modern Americas, modern Oceania). With this episode 3 of the last 7 are in Europe, 4 outside. Winter Dutch canals and taverns are new (last episode was summer Victorian London).",
+  "learning": "Fewer than 10 episodes have 72-hour stats, so no exploit/explore scoring yet."
+ }
+}

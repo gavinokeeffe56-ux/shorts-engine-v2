@@ -1,0 +1,24 @@
+{
+  "slug": "hachiko",
+  "idea": "Hachiko, the Akita who kept waiting at Shibuya Station for nearly ten years after his owner died in 1925, became famous in 1932, attended the unveiling of his own bronze statue in 1934; the statue was melted down in the war, recast in 1948, and in 2015 the professor's university built a statue of the two reunited",
+  "format": "unlikely-hero",
+  "style": {"grade": "dusk", "captions": "pop", "transition": "slide", "cards": "gold", "punch": 0.8},
+  "music": "NEW: tender_waiting - slow bittersweet piano with soft koto and warm strings, about 70 bpm, leaves room for a narrator, gentle lift at the end",
+  "narrator": "Sterling",
+  "tone": "dramatic",
+  "era": "modern",
+  "region": "Asia",
+  "setting": "1920s-30s Tokyo: a small wooden Shibuya station with a tiled roof, electric trains, paper lanterns and shop signs, evening light; seasons passing (cherry blossom, summer rain, autumn ginkgo, snow); a 1934 unveiling crowd; wartime furnace glow; a 1948 workshop; a neon Shibuya night today; a university campus under ginkgo trees. Dusk palette: magenta-orange evenings, warm windows, no sea, no desert, no candlelit study.",
+  "reasons": {
+    "idea": "Explore: discovery data is thin again (Virlo not connected, vidIQ at 7 credits, under its 10-credit floor), but the collector's one repeated hint is animal history (historyhit's dog-origins clip held an 8.8x outlier for a third day). Hachiko is the top queued idea and passes every variety rule.",
+    "format": "Explore: unlikely-hero has not been used yet and differs from the last two (hidden-reason, one-object).",
+    "grade": "Explore: dusk suits a story of evenings at a station and an ending; it cannot repeat sepia, and it is its first use.",
+    "captions": "Explore: pop (one word at a time) suits a slower, emotional read; the last two were chunk and boxed.",
+    "transition": "Explore: slide (vertical) fits a story of years passing; first use.",
+    "cards": "Exploit: gold cards read clearly on dark dusk frames; the full look (dusk, pop, slide, gold) is new.",
+    "music": "Explore: no library bed fits a tender story (naval, mystery, storm, caravan), so a new bittersweet piano track that later episodes can reuse.",
+    "narrator": "Explore: three Harrison episodes in a row, so test Sterling (deep, measured) on a sincere story, as the rotation rule allows.",
+    "setting": "Modern East Asia breaks from early-modern Egypt and medieval Africa; first Asia episode, keeping the non-Europe share high.",
+    "learning": "Fewer than 10 episodes have 72-hour stats, so no exploit/explore scoring yet."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "earthrise",
+  "idea": "Apollo 8, Christmas Eve 1968: sent to photograph the Moon, the crew missed three Earthrises with the windows facing the surface; on orbit four a planned roll put Earth in Anders' window, Borman joked it wasn't scheduled, Lovell found the colour film, and Earthrise became one of the most famous photos in history",
+  "format": "paradox",
+  "style": {
+    "grade": "vivid",
+    "captions": "chunk",
+    "transition": "slide",
+    "cards": "gold",
+    "punch": 0.9
+  },
+  "music": "NEW: lunar_wonder - instrumental 1960s space-age awe: analog synth pads, soft felt piano, celesta, about 76 bpm, a hush mid-way, warm string swell at the end, leaves room for a narrator",
+  "narrator": "Sterling",
+  "tone": "dramatic",
+  "era": "modern",
+  "region": "Americas",
+  "setting": "Lunar orbit, Christmas Eve 1968: black starfield, a grey cratered Moon scrolling below, the Apollo command and service module (no lunar module), a grey-panelled cabin with blinking switches and trapezoid windows, floating film magazines and a long-lens camera, a blueprint-grid route chart, a sunny late-1960s park with Earth placards for the legacy beat",
+  "reasons": {
+    "idea": "Exploit seasonal timing: posts Dec 24, the 58th anniversary of the photo (taken Dec 24, 1968). Evidence is a seasonal hint only: historyhit's medieval-feast clip at 5.94x and solstice clip at 3.89x its median (one account, not a two-signal trend). Virlo not connected; vidIQ at 7 credits (floor 10). Evergreen and strongly sourceable (NASA flight transcript).",
+    "format": "Paradox (a Moon mission's most famous photo is of Earth); not used in the last 2 (map-race, one-object), last used 7 episodes ago (armada).",
+    "grade": "Vivid so the blue Earth pops against black space and grey Moon; previous episode was sepia.",
+    "captions": "Chunk: last two were boxed and pop.",
+    "transition": "Slide (vertical) echoes the Earth rising over the horizon.",
+    "cards": "Gold; full look vivid/chunk/slide/gold is new within the last 7.",
+    "music": "Explore: nothing in the library suits space-age wonder; lunar_wonder is reusable for future space-history episodes.",
+    "narrator": "Switch to Sterling after 3 Harrison episodes (moai, inca, christmas card), per the alternate-every-3-4 rule; his measured voice suits awe.",
+    "setting": "First space setting on the channel; modern Americas is not among the last 3 era-region pairs (medieval Oceania, early-modern Americas, modern Europe); 6 of the last 7 are outside Europe.",
+    "learning": "Fewer than 10 episodes have 72-hour stats, so no exploit/explore scoring yet."
+  }
+}

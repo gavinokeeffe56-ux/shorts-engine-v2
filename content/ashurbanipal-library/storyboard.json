@@ -1,0 +1,345 @@
+{
+ "id": "ashurbanipal-library",
+ "title": "A burned library we can still read",
+ "format": "countdown",
+ "style": {
+  "grade": "dusk",
+  "captions": "boxed",
+  "transition": "cut",
+  "cards": "parchment",
+  "punch": 1.0
+ },
+ "voiceover": {
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3IcIh3SFQBb0AyeqhfSzBumbxwv/hf_20261230_185306_d212a5f7-e262-4b35-bde2-c32452a0bfe6.mp3",
+  "voice": "Sterling",
+  "tempo": 1.1,
+  "maxPause": 0.4
+ },
+ "music": {
+  "track": "nineveh_embers",
+  "volume": 0.16,
+  "endVolume": 0.4
+ },
+ "minSeconds": 61.5,
+ "narration": "In six hundred twelve BC, a king's library burned... and it took three lucky breaks for us to read it today. The king was Ashurbanipal of Assyria, who boasted he could read the hardest ancient texts. So he collected them: medicine, omens, prayers, letters, epic poems. Mostly pressed with a reed into wet clay. Then Nineveh fell to its enemies, and the palaces burned. Lucky break one: the fire. Clay doesn't burn... heat can bake it harder, like pottery in a kiln. Lucky break two: the ruins. Buried in the rubble, the broken tablets lay hidden for nearly twenty-five centuries. From the eighteen fifties, over thirty thousand pieces were dug up. Lucky break three: a reader. In eighteen seventy-two, a self-taught former engraver named George Smith studied one broken piece. It told of a great flood, a boat stuck on a mountain, and a bird sent to find dry land. It was part of the Epic of Gilgamesh, among the oldest stories ever written. By one account, he got so excited he started undressing. Paper burns. Clay bakes. The fire that ended this library... was its first lucky break.",
+ "captionMap": [
+  {
+   "phrase": "six hundred twelve",
+   "text": "612"
+  },
+  {
+   "phrase": "three",
+   "text": "3"
+  },
+  {
+   "phrase": "twenty-five",
+   "text": "25"
+  },
+  {
+   "phrase": "eighteen fifties,",
+   "text": "1850s,"
+  },
+  {
+   "phrase": "thirty thousand",
+   "text": "30,000"
+  },
+  {
+   "phrase": "eighteen seventy-two,",
+   "text": "1872,"
+  }
+ ],
+ "keywords": [
+  "burned...",
+  "3",
+  "Ashurbanipal",
+  "clay.",
+  "Nineveh",
+  "fire.",
+  "burn...",
+  "kiln.",
+  "ruins.",
+  "25",
+  "30,000",
+  "reader.",
+  "1872,",
+  "flood,",
+  "mountain,",
+  "Gilgamesh,",
+  "undressing.",
+  "burns.",
+  "bakes.",
+  "first"
+ ],
+ "sfx": [
+  {
+   "id": "fire_loop",
+   "at": "library burned",
+   "volume": 0.35
+  },
+  {
+   "id": "impact",
+   "at": "three lucky"
+  },
+  {
+   "id": "whoosh",
+   "at": "The king was"
+  },
+  {
+   "id": "whoosh",
+   "at": "So he collected"
+  },
+  {
+   "id": "fire_loop",
+   "at": "Then Nineveh fell",
+   "volume": 0.4
+  },
+  {
+   "id": "ignite",
+   "at": "Lucky break one",
+   "volume": 0.5
+  },
+  {
+   "id": "impact",
+   "at": "Clay doesn't"
+  },
+  {
+   "id": "fire_loop",
+   "at": "heat can bake",
+   "volume": 0.3
+  },
+  {
+   "id": "thunder",
+   "at": "Lucky break two",
+   "volume": 0.4
+  },
+  {
+   "id": "impact",
+   "at": "the ruins"
+  },
+  {
+   "id": "wind",
+   "at": "for nearly twenty-five",
+   "volume": 0.3
+  },
+  {
+   "id": "stone_step",
+   "at": "From the eighteen",
+   "volume": 0.4
+  },
+  {
+   "id": "whoosh",
+   "at": "Lucky break three"
+  },
+  {
+   "id": "waves",
+   "at": "It told of",
+   "volume": 0.4
+  },
+  {
+   "id": "wind",
+   "at": "and a bird",
+   "volume": 0.25
+  },
+  {
+   "id": "impact",
+   "at": "Epic of Gilgamesh"
+  },
+  {
+   "id": "whoosh",
+   "at": "he got so"
+  },
+  {
+   "id": "ignite",
+   "at": "Paper burns",
+   "volume": 0.5
+  },
+  {
+   "id": "impact",
+   "at": "Clay bakes"
+  },
+  {
+   "id": "impact",
+   "at": "first lucky"
+  }
+ ],
+ "shots": [
+  {
+   "scene": "NinevehDusk",
+   "at": "In six hundred",
+   "note": "dusk over the Assyrian city of Nineveh on its mound by the Tigris: mud-brick walls, a palace with crenellated towers and a glazed frieze, warm light in the gateway; palms in silhouette",
+   "card": [
+    "612 BC",
+    "NINEVEH, ASSYRIA"
+   ]
+  },
+  {
+   "scene": "LibraryFire",
+   "at": "a king's library",
+   "note": "inside a library room: wall niches stacked with clay tablets; orange firelight, smoke and embers rolling in (no people)"
+  },
+  {
+   "scene": "ThreeTablets",
+   "at": "and it took",
+   "note": "three clay tablets in a row on a table, each lighting up with a gold number in turn",
+   "card": [
+    "3 LUCKY BREAKS"
+   ],
+   "beats": {
+    "three": "lucky"
+   }
+  },
+  {
+   "scene": "MuseumCase",
+   "at": "for us to",
+   "note": "today: a broken clay tablet in a museum glass case; a visitor leans in to read the label"
+  },
+  {
+   "scene": "KingThrone",
+   "at": "The king was",
+   "note": "Assyrian palace hall with carved stone reliefs: the king on a gilded throne (long curled beard, tall banded royal headdress), guards with staffs either side"
+  },
+  {
+   "scene": "KingReads",
+   "at": "who boasted he",
+   "note": "close on the king holding a clay tablet up to read it, proud"
+  },
+  {
+   "scene": "ScribesCopy",
+   "at": "So he collected",
+   "note": "scribes in long robes on reed mats copy tablets; icons pop up on each word: herb (medicine), star (omens), raised hands (prayers), sealed letter (letters), hero (epic poems)",
+   "beats": {
+    "medicine": "medicine,",
+    "omens": "omens,",
+    "prayers": "prayers,",
+    "letters": "letters,",
+    "epic": "epic"
+   }
+  },
+  {
+   "scene": "ReedPress",
+   "at": "Mostly pressed with",
+   "note": "close-up: a hand presses a cut reed into a wet clay tablet; wedge marks appear row by row"
+  },
+  {
+   "scene": "CityBurns",
+   "at": "Then Nineveh fell",
+   "note": "wide view of the city on its mound at dusk: an orange glow, flames and smoke rising over the palace roofs, reflected in the river (no fighting shown)"
+  },
+  {
+   "scene": "TabletFlames",
+   "at": "Lucky break one:",
+   "note": "a clay tablet sits amid flames; the flames die down and the tablet is still there, darker, harder, slightly cracked",
+   "card": [
+    "BREAK 1",
+    "THE FIRE"
+   ],
+   "beats": {
+    "survive": "burn"
+   }
+  },
+  {
+   "scene": "KilnBake",
+   "at": "heat can bake",
+   "note": "a domed potter's kiln glowing at dusk, pots beside it; a tablet in front glows red then cools darker"
+  },
+  {
+   "scene": "WallsFall",
+   "at": "Lucky break two:",
+   "note": "tablets already broken and scattered on a floor below the niches; bricks, rubble and dust pour down over them",
+   "card": [
+    "BREAK 2",
+    "THE RUINS"
+   ],
+   "beats": {
+    "fall": "ruins."
+   }
+  },
+  {
+   "scene": "MoundSection",
+   "at": "Buried in the",
+   "note": "cross-section of the mound: soil layers, a dark band of rubble and broken tablets inside, grass growing on top"
+  },
+  {
+   "scene": "TimeLapse",
+   "at": "for nearly twenty-five",
+   "note": "the same grassy mound in time-lapse: sun and moon race overhead, the grass turns green and gold, a shepherd and sheep amble over",
+   "card": [
+    "~2,500 YEARS",
+    "UNDERGROUND"
+   ]
+  },
+  {
+   "scene": "Dig1850s",
+   "at": "From the eighteen",
+   "note": "an 1850s dig on the mound: local workers with picks and baskets in a trench, an excavator with a notebook on the rim, wooden crates filling with tablet pieces",
+   "card": [
+    "30,000+",
+    "PIECES FOUND"
+   ]
+  },
+  {
+   "scene": "Fragment",
+   "at": "Lucky break three:",
+   "note": "a single broken clay fragment on a plank in a shaft of grey window light, dust motes",
+   "card": [
+    "BREAK 3",
+    "A READER"
+   ]
+  },
+  {
+   "scene": "SmithStudy",
+   "at": "In eighteen seventy-two,",
+   "note": "a dim, daylit upper-floor British Museum room with grey window light (no gas lamps): a bearded man in his early 30s at planks on trestles covered in tablet fragments, studying one with a magnifying glass",
+   "card": [
+    "1872",
+    "BRITISH MUSEUM, LONDON"
+   ]
+  },
+  {
+   "scene": "FloodBoat",
+   "at": "It told of",
+   "note": "the story on the tablet: rain over flood waters; a big boat with a house on deck settles on a mountain top as the water drops",
+   "beats": {
+    "boat": "boat"
+   }
+  },
+  {
+   "scene": "BirdFlight",
+   "at": "and a bird",
+   "note": "a bird flies out from the boat on the mountain over the water, looking for land"
+  },
+  {
+   "scene": "GilgameshTablet",
+   "at": "It was part",
+   "note": "the broken tablet glows; a parchment label rises: EPIC OF GILGAMESH",
+   "beats": {
+    "name": "Gilgamesh,"
+   }
+  },
+  {
+   "scene": "SmithUndress",
+   "at": "By one account,",
+   "note": "the bearded reader leaps up laughing and his jacket flies off; two colleagues stare in shock (comic, no nudity)",
+   "beats": {
+    "jump": "excited"
+   }
+  },
+  {
+   "scene": "PaperClay",
+   "at": "Paper burns. Clay",
+   "note": "split frame: on the left a paper sheet burns away; on the right a clay tablet glows in the fire and hardens",
+   "beats": {
+    "paper": "Paper",
+    "clay": "Clay bakes."
+   }
+  },
+  {
+   "scene": "FinalFire",
+   "at": "The fire that",
+   "note": "dusk glow over Nineveh dissolves to the tablet safe in its museum case, a visitor smiling",
+   "beats": {
+    "lucky": "first"
+   }
+  }
+ ]
+}

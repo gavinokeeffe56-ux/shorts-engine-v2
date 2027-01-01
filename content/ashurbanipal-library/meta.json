@@ -1,0 +1,65 @@
+{
+ "title": "A burned library we can still read",
+ "tiktok_title": "In 612 BC a king's library burned, and it took three lucky breaks for us to read it",
+ "youtube_title": "A king's library burned in 612 BC. Three lucky breaks saved it #shorts",
+ "caption": "A king's library burned in 612 BC. That wasn't the end of it. #history #ancienthistory #mesopotamia #archaeology #gilgamesh",
+ "first_comment": "In 1873 a London newspaper paid for George Smith to dig at Nineveh himself. Within a week he found a new flood fragment, later shown to come from an even older flood epic. Would you have gone?",
+ "youtube_tags": [
+  "history",
+  "ancient history",
+  "ashurbanipal",
+  "nineveh",
+  "library of ashurbanipal",
+  "assyria",
+  "mesopotamia",
+  "gilgamesh",
+  "clay tablets",
+  "archaeology",
+  "shorts"
+ ],
+ "hook_options": [
+  "In six hundred twelve BC, a king's library burned... and it took three lucky breaks for us to read it today.",
+  "A library burned to the ground in 612 BC... and the fire is one reason we can still read it.",
+  "The oldest library you can still read was saved by three accidents."
+ ],
+ "hook_scores": "10 hooks scored on specificity, curiosity gap, stakes, 2-second clarity and opening picture (max 25): '612 BC library burned... three lucky breaks' 22; 'burned... fire is one reason we can read it' 21 (fact-check would need 'helped'); 'saved by three accidents' 19 (no date or place); 'Paper burns. Clay bakes.' 18; 'a king who boasted he could read' 17; 'the flood story found in a museum drawer' 17; 'a banknote engraver found the oldest epic' 16; '30,000 broken pieces of a library' 16; 'why fire was good for this library' 15; 'Assyria's greatest treasure' 13.",
+ "word_count": 189,
+ "est_seconds": 64,
+ "factcheck": "independent agent, 2 rounds. Round 1 (16 narration claims, 8 cards, 6 caption maps, 23 shots, 5 post items): 7 FIX - 'All pressed' -> 'Mostly pressed' (wax writing boards too); 'it hardens' -> 'heat can bake it harder' (scholars hedge: NatGeo 'may have'); 'Buried under fallen walls' -> 'Buried in the rubble' (BM: library was sifted, smashed and dumped); 'self-taught engraver' -> 'self-taught former engraver'; button 'is why we can still read it' overclaimed (now 'was its first lucky break'); the 1872 room must not be gaslit (BM trustees banned gas; dim second-floor room, planks on trestles); first comment: the 1873 fragment is from Atrahasis, an older flood epic, not Gilgamesh. Round 2: all 9 changed items PASS. See factcheck.md.",
+ "credits": {
+  "higgsfield": 14.2,
+  "vidiq": 0,
+  "virlo": 0
+ },
+ "credits_note": "voiceover 3.3 (Sterling, 1,087 characters) + music nineveh_embers 10.9 (both priced with estimate_audio_cost first); no new SFX (library reused).",
+ "render_run": 52824616450,
+ "qa": {
+  "pass": true,
+  "fails": [],
+  "notes": [
+   "duration 68.80s",
+   "loudness -14.1 LUFS",
+   "true peak -1.5 dBTP",
+   "black stretches: none",
+   "frozen picture at: none",
+   "caption words starting inside pauses: none"
+  ],
+  "contact_sheet": "passed by eye 2026-12-31 (library shelves read as clay tablets on edge, captions clear, no cropping)"
+ },
+ "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-52824616450/ashurbanipal-library-v1.mp4",
+ "duration": 68.8,
+ "posts": [
+  {
+   "network": "tiktok",
+   "metricool_post_id": 496646576,
+   "scheduled": "2026-12-31T18:00:00-08:00",
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-9075455152897439180"
+  },
+  {
+   "network": "youtube",
+   "metricool_post_id": 496646576,
+   "scheduled": "2026-12-31T18:00:00-08:00",
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=-9075455152897439180"
+  }
+ ]
+}
