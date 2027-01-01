@@ -433,3 +433,18 @@ export const Motes: React.FC<{frame: number; x0: number; x1: number; y0: number;
     })}
   </g>
 );
+
+// Soft dark band behind the caption zone (y 1220-1400) for pale interiors, so white captions stay legible.
+export const CaptionShade: React.FC<{id: string; strength?: number}> = ({id, strength = 0.5}) => (
+  <g>
+    <defs>
+      <linearGradient id={`cs-${id}`} x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stopColor="#000" stopOpacity="0" />
+        <stop offset="0.35" stopColor="#000" stopOpacity={strength} />
+        <stop offset="0.7" stopColor="#000" stopOpacity={strength} />
+        <stop offset="1" stopColor="#000" stopOpacity="0" />
+      </linearGradient>
+    </defs>
+    <rect x={-100} y={1120} width={1280} height={420} fill={`url(#cs-${id})`} />
+  </g>
+);

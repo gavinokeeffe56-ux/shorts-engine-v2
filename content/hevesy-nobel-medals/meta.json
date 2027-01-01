@@ -25,5 +25,11 @@
  ],
  "hook_scores": "10 hooks scored on specificity, curiosity gap, stakes, 2-second clarity and opening picture (max 25): 'two Nobel Prizes vanished... hiding place was a flask of acid' 22; 'best hiding place was a flask of orange acid' 20 (no date or stakes); 'dissolved two Nobel Prizes to save them' 20 (closest to the trigger video's line, so not used); 'the Nazis searched for gold and missed a flask' 18 (a search is disputed in sources); 'two gold medals, one shelf, five years' 17; 'the chemist who made two Nobel Prizes disappear' 17; 'why a Nobel Prize turned orange' 16; 'gold you could pour' 15; 'Niels Bohr's strangest hiding place' 15 (Bohr's role varies by source); 'a chemistry trick that beat an army' 13 (overclaims).",
  "word_count": 189,
- "est_seconds": 67
+ "est_seconds": 67,
+ "render_v1": {
+  "run": 53184548392,
+  "qa": "pass",
+  "duration": 74.8,
+  "why_not_shipped": "74.8 s is over the 61-68 s target (Harrison read slower than 2.8 words/s, with long mid-sentence pauses); white captions hard to read over the pale lab walls"
+ }
 }

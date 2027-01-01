@@ -26,6 +26,7 @@ import {
   WallClock,
   WindowView,
   handAt,
+  CaptionShade,
 } from "../../components/Copenhagen";
 import {INK, fonts, palette} from "../../style/theme";
 import {Cam, H, Svg, W, clamp, easeOut, lerp, type SceneProps} from "../armada/kit";
@@ -87,6 +88,7 @@ export const FlaskReveal: React.FC<SceneProps> = ({dur}) => {
           <Shelf x={-60} y={1000} w={1200} seed="fr2" skip={[400, 700]} />
           <Shelf x={-60} y={1440} w={1200} seed="fr3" />
           <Flask x={540} y={1000} s={1.05} level={0.66} seed="fr" />
+          <CaptionShade id="FlaskReveal" />
         </Svg>
         <Glow x={540} y={880} r={380} color="#FF7A10" intensity={glow + 0.25} />
         <Glow x={200} y={200} r={600} color="#FFE7B0" intensity={0.3} />
@@ -398,6 +400,7 @@ export const HevesyLab: React.FC<SceneProps> = ({dur}) => {
               ))}
             </g>
           )}
+          <CaptionShade id="HevesyLab" />
         </Svg>
         <Glow x={800} y={450} r={520} color="#E8F0FF" intensity={0.4} />
       </Cam>

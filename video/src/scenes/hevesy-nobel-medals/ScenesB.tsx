@@ -5,7 +5,7 @@ import {Character, blinkAt, breathe, walkPose} from "../../components/Character"
 import {Glow, Vignette} from "../../components/Finish";
 import {ParchmentMap} from "../../components/ParchmentMap";
 import {SnowFall} from "../../components/Dutch";
-import {Bench, CP, Flask, HEVESY, HEVESY_SUIT, LabRoom, MarchColumn, Medal, Motes, Parcel, Shelf, WindowView, handAt} from "../../components/Copenhagen";
+import {Bench, CP, Flask, HEVESY, HEVESY_SUIT, LabRoom, MarchColumn, Medal, Motes, Parcel, Shelf, WindowView, handAt, CaptionShade} from "../../components/Copenhagen";
 import {INK, palette} from "../../style/theme";
 import {Cam, H, Svg, W, clamp, easeOut, lerp, type SceneProps} from "../armada/kit";
 
@@ -31,6 +31,7 @@ export const WindowMarch: React.FC<SceneProps> = ({dur}) => {
           <Bench x={-60} y={1060} w={620} h={300} />
           <Character x={230} y={1300} scale={1.3} outfit={HEVESY} expression="determined" blink={blinkAt(f, 3)} look={0.7} pose={{armFrontUpper: 60, armFrontLower: 50, armBackUpper: 40, armBackLower: 40, bob, headTilt: 10}} />
           <Flask x={470} y={1040} s={0.8} liquid={CP.orange} level={0.56} bubbles={0.4} frame={f} seed="wmf" />
+          <CaptionShade id="WindowMarch" />
         </Svg>
         <Glow x={470} y={950} r={280} color="#FF7A10" intensity={0.6} />
         <Glow x={770} y={450} r={420} color="#DDE6F0" intensity={0.3} />
@@ -55,6 +56,7 @@ export const ShelfPlainSight: React.FC<SceneProps> = ({dur}) => {
           <Flask x={670} y={900} s={0.55} level={0.66} seed="spf" />
           {/* labels of ordinary jars */}
           <rect x={-100} y={1200} width={W + 200} height={900} fill="#8A7A64" />
+          <CaptionShade id="ShelfPlainSight" />
         </Svg>
         <Glow x={670} y={840} r={200} color="#FF7A10" intensity={0.5} />
       </AbsoluteFill>
@@ -175,6 +177,7 @@ export const ReturnDoor: React.FC<SceneProps> = ({dur}) => {
           <path d={`M 340 1300 L ${340 + 480 * open} 1700 L ${340 + 200 * open} 1920 L 40 1920 L 40 1300 Z`} fill="#FFF4D0" opacity={0.35 * open} />
           <path d={`M 40 560 L ${40 + 300 * (1 - open * 0.8)} ${560 - 40 * open} L ${40 + 300 * (1 - open * 0.8)} ${1300 + 40 * open} L 40 1300 Z`} fill={CP.wood} stroke={INK} strokeWidth={8} strokeLinejoin="round" />
           <Character x={x} y={1300} scale={1.3} outfit={HEVESY_SUIT} holding="briefcase" expression={walking ? "neutral" : "shocked"} blink={blinkAt(f, 5)} look={walking ? 0.3 : 0.8} pose={pose} />
+          <CaptionShade id="ReturnDoor" />
         </Svg>
         <Glow x={190} y={900} r={460} color="#FFF0C0" intensity={0.6 * open} />
       </Cam>
@@ -257,6 +260,7 @@ export const GoldPrecipitate: React.FC<SceneProps> = ({dur}) => {
           <g transform={`translate(${lerp(box, 0, 1, 1300, 760)} 1090)`}>
             <Parcel x={0} y={0} s={0.9} label="STOCKHOLM" glint={box} />
           </g>
+          <CaptionShade id="GoldPrecipitate" />
         </Svg>
         <Glow x={420} y={1040} r={380} color="#FFC850" intensity={0.3 + settle * 0.3} />
       </Cam>

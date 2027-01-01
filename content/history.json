@@ -478,7 +478,15 @@
    "era": "modern",
    "region": "Europe",
    "setting": "Victorian London, summer 1858: a blazing white sun and heat haze over a low, brown Thames with exposed mudbanks and green stink wisps; a riverside with warehouses and a crowded bridge of people holding handkerchiefs to their noses; the Gothic Palace of Westminster on the river (clock tower still in scaffolding); a committee room with tall windows and curtains being dunked in buckets; a doctor's study with a map and a street water pump; a busy chamber emptying in panic; a brick tunnel construction site with navvies and a huge egg-shaped brick sewer; a parchment map of London's new sewer lines; an East London street in 1866; a modern sewer worker with a headlamp in the same brick tunnel; a clean river at dusk for the ending",
-   "stats_72h": null,
+   "stats_72h": {
+    "network": "tiktok",
+    "views": 53,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "checked": "2027-01-01",
+    "url": "https://www.tiktok.com/@uploadknowledge/video/7724540894157819167"
+   },
    "video_url": "https://github.com/gavinokeeffe56-ux/shorts-engine-v2/releases/download/render-52157165387/great-stink-v1.mp4",
    "metricool_post_id": 488657613,
    "planner": "https://app.metricool.com/planner/calendar?blogId=7177371&openWithPostUuid=4522566823155879243",
